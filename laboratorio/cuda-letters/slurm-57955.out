@@ -1,0 +1,7 @@
+=== Compiling ===
+cuda-letters.cu(110): error: identifier "__synchthreads" is undefined
+
+1 error detected in the compilation of "cuda-letters.cu".
+=== CUDA program starts ===
+/var/spool/slurmd/job57955/slurm_script: line 29: the-war-of-the-worlds.txt: No such file or directory
+=== End of Job ===
