@@ -26,7 +26,7 @@
 ## Default values
 PROG=./omp-matmul       # name of the executable
 PROB_SIZE=2048          # problem size; you may want to change this
-MAX_CORES=`cat /proc/cpuinfo | grep processor | wc -l` # number of (logical) cores
+MAX_CORES=`cat /proc/cpuinfo | grep processor | wc -l` # number of (logical) cores: greppo tutte le righe che contengono "processor" e conta quante sono === quanti core ha il sistema
 OMP_SCHEDULE=${OMP_SCHEDULE:-static} # use static loop scheduling by default
 NREPS=5                 # number of replications.
 
@@ -59,7 +59,7 @@ while [[ $# -gt 0 ]]; do
     esac
 done
 
-# print header
+# print header === data provenance
 echo "# Demo strong scaling"
 echo "# Test date: `date`"
 echo "# host `uname -a`"
@@ -78,10 +78,10 @@ done
 echo
 
 # run tests
-for p in `seq $MAX_CORES`; do
+for p in `seq $MAX_CORES`; do   //: iterate over the number of threads, from 1 to MAX_CORES
     echo -n -e "$p"
-    for rep in `seq $NREPS`; do
-        EXEC_TIME="$( OMP_NUM_THREADS=$p "$PROG" $PROB_SIZE | grep "Execution time" | sed 's/Execution time //' )"
+    for rep in `seq $NREPS`; do  //: for each number of threads, repeat the test NREPS times
+        EXEC_TIME="$( OMP_NUM_THREADS=$p "$PROG" $PROB_SIZE | grep "Execution time" | sed 's/Execution time //' )"  //: execute the program with OMP_NUM_THREADS set to p, and extract the execution time from the output
         echo -n -e "\t${EXEC_TIME}"
     done
     echo
