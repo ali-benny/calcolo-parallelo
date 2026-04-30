@@ -1,0 +1,6 @@
+=== Compiling ===
+=== CUDA program starts ===
+DIMACS sp with 100 nodes and 4932 edges
+Execution time 0.428
+d[0,99] = 16.000000
+=== End of Job ===

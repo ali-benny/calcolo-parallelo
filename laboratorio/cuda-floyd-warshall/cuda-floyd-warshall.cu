@@ -168,7 +168,7 @@ Execute with:
 
 ***/
 
-#include "hpc.h"
+#include "../../ParComp2526/hpc.h"
 #include <stdlib.h>
 #include <stdio.h>
 #include <string.h>
@@ -176,15 +176,15 @@ Execute with:
 #include <assert.h>
 
 typedef struct {
-    int src, dst;
-    float w;
+    int src, dst;   //: id nodi
+    float w;    //: peso dell'arco
 } edge_t;
 
 /* A graph is represented as an array of edges. */
 typedef struct {
     int n; /* number of nodes */
     int m; /* length of the edges array */
-    edge_t *edges; /* array of edges */
+    edge_t *edges; /* array of edges */ //: lista di archi
 } graph_t;
 
 /**
@@ -254,6 +254,7 @@ void load_dimacs(FILE *f, graph_t* g)
  * j` of the array. To access this element, you simply write
  * `A[IDX(i,j,width)]`.
  */
+__device__ __host__
 int IDX(int i, int j, int width)
 {
     assert((i >= 0) && (i < width));
@@ -261,6 +262,12 @@ int IDX(int i, int j, int width)
     return i * width + j;
 }
 
+/**
+ * Relax the distance from node `u` to node `v` using node `k` as
+ * intermediate node. This function is used to simplify the code of the
+ * Floyd-Warshall algorithm.
+ */
+__device__
 void fw_relax(float *d, int *p, int u, int v, int k, int n)
 {
     if (d[IDX(u,k,n)] + d[IDX(k,v,n)] < d[IDX(u,v,n)]) {
@@ -269,6 +276,59 @@ void fw_relax(float *d, int *p, int u, int v, int k, int n)
     }
 }
 
+/**
+ * Kernel 0: compute $d_{kk}$.
+ ** params **
+    * `d` is the matrix of distances sul device
+    * `p` is the matrix of predecessors sul device
+ */
+__global__
+void fw_relax0(float *d, int *p, int k, int n)
+{
+    fw_relax(d, p, k, k, k, n);
+}
+
+/**
+ * Kernel 1
+ */
+__global__
+void fw_relax1(float *d, int *p, int k, int n)
+{
+    // for (int i=0; i<n; i++) {   // assumo di creare almeno n cuda thread
+    //     if (i == k) continue;
+    //     fw_relax(d, p, k, i, k, n);
+    //     fw_relax(d, p, i, k, k, n);
+    // }
+
+    const int i = threadIdx.x + blockIdx.x * blockDim.x;
+    if (i < n && i != k) {
+        fw_relax(d, p, k, i, k, n);
+        fw_relax(d, p, i, k, k, n);
+    }
+}
+
+/**
+ * Kernel 2
+ */
+__global__
+void fw_relax2(float *d, int *p, int k, int n)
+{
+    // for (int u=0; u<n; u++) {
+    //     if (u == k) continue;
+    //     /* u != k here */
+    //     for (int v=0; v<n; v++) {
+    //         if (v == k) continue;
+    //         /* (u != k) && (v != k here) */
+    //         fw_relax(d, p, u, v, k, n);
+    //     }
+    // }
+
+    const int u = threadIdx.y + blockIdx.y * blockDim.y; // ogni thread si occupa di una riga della matrice
+    const int v = threadIdx.x + blockIdx.x * blockDim.x; // ogni thread si occupa di una colonna della matrice
+    if (u < n && v < n && u != k && v != k) {
+        fw_relax(d, p, u, v, k, n);
+    }
+}
 
 /**
  * The Floyd-Warshall algorithm for all-pair shortest paths.  `g` is
@@ -290,11 +350,17 @@ int floyd_warshall( const graph_t *g, float *d, int *p )
     const int n = g->n;
     const int m = g->m;
 
+    float *d_d; // matrice delle distanze sul device
+    int *d_p;   // matrice dei predecessori sul device
+
+    cudaSafeCall( cudaMalloc((void**)&d_d, n*n*sizeof(float)) );
+    cudaSafeCall( cudaMalloc((void**)&d_p, n*n*sizeof(int)) );
+
     /* [TODO]: The following nested loops can be transformed
        into a 2D kernel. */
     for (int u=0; u<n; u++) {
         for (int v=0; v<n; v++) {
-            d[IDX(u,v,n)] = (u == v ? 0 : HUGE_VALF);
+            d[IDX(u,v,n)] = (u == v ? 0 : HUGE_VALF);   // HUGE_VALF === infinito
             p[IDX(u,v,n)] = -1;
         }
     }
@@ -306,31 +372,34 @@ int floyd_warshall( const graph_t *g, float *d, int *p )
         p[IDX(e->src,e->dst,n)] = e->src;
     }
 
+    cudaMemcpy(d_d, d, n*n*sizeof(float), cudaMemcpyHostToDevice);
+    cudaMemcpy(d_p, p, n*n*sizeof(int), cudaMemcpyHostToDevice);
+
+    const int BLKDIM = 1024;
+    const int BLKDIM2D = 32; // 32*32 = 1024
+    const dim3 GRID((n + BLKDIM2D - 1) / BLKDIM2D, (n + BLKDIM2D - 1) / BLKDIM2D);
+    const dim3 BLOCK(BLKDIM2D, BLKDIM2D);
+
     for (int k=0; k<n; k++) {
-        /* [TODO]: the following function call should be transformed
+        /* the following function call should be transformed
            into a kernel launch using one thread in one block. */
-        fw_relax(d, p, k, k, k, n);
+        fw_relax0<<<1,1>>>(d_d, d_p, k, n); cudaCheckError();
 
-        /* [TODO]: the following loop should be transformed into a 1D
+        /* the following loop should be transformed into a 1D
            kernel. */
-        for (int i=0; i<n; i++) {
-            if (i == k) continue;
-            fw_relax(d, p, k, i, k, n);
-            fw_relax(d, p, i, k, k, n);
-        }
+        /* devo definire i cuda thread in un array */
+        fw_relax1<<<(n + BLKDIM - 1) / BLKDIM, BLKDIM>>>(d_d, d_p, k, n); cudaCheckError();
 
-        /* [TODO]: the following nested loops should be transformed
+        /* the following nested loops should be transformed
            into a 2D kernel. */
-        for (int u=0; u<n; u++) {
-            if (u == k) continue;
-            /* u != k here */
-            for (int v=0; v<n; v++) {
-                if (v == k) continue;
-                /* (u != k) && (v != k here) */
-                fw_relax(d, p, u, v, k, n);
-            }
-        }
+        fw_relax2<<<GRID, BLOCK>>>(d_d, d_p, k, n); cudaCheckError();
     }
+
+    cudaMemcpy(d, d_d, n*n*sizeof(float), cudaMemcpyDeviceToHost);
+    cudaMemcpy(p, d_p, n*n*sizeof(int), cudaMemcpyDeviceToHost);
+
+    cudaFree(d_d);
+    cudaFree(d_p);
 
     /* Check for self-loops of negative cost. Of one is found, there
        are negative-weight cycles and return 1.
@@ -390,7 +459,7 @@ int main( int argc, char* argv[] )
         return EXIT_FAILURE;
     }
 
-    load_dimacs(stdin, &g);
+    load_dimacs(filein, &g);
 
     fclose(filein);
 
