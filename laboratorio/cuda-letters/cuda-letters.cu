@@ -85,7 +85,7 @@ documentation](https://docs.nvidia.com/cuda/cuda-programming-guide/05-appendices
 
 ***/
 
-#include "hpc.h"
+#include "../../ParComp2526/hpc.h"
 
 #include <stdio.h>
 #include <stdlib.h>
@@ -95,6 +95,39 @@ documentation](https://docs.nvidia.com/cuda/cuda-programming-guide/05-appendices
 
 #define ALPHA_SIZE 26
 
+__device__ int d_hist[ALPHA_SIZE]; /* histogram in device memory */
+
+__global__ void hist_kernel(const char *text, int len)
+{
+    const int i = threadIdx.x + blockIdx.x * blockDim.x;
+    __shared__ int local_hist[ALPHA_SIZE]; /* local histogram in shared memory */
+
+    // initialize local histogram
+    if (threadIdx.x < ALPHA_SIZE) { // i primi 26 thread di ogni blocco inizializzano a 0 i contatori del loro istogramma locale
+        local_hist[threadIdx.x] = 0;
+    }
+
+    __syncthreads(); //: tutti i thread del blocco devono aver inizializzato il loro istogramma locale prima di poterlo usare
+
+    if (i < len) {
+    // for (int i=0; i < len; i++) {
+        char c = text[i];
+        if ((c >= 'a' && c <= 'z') || (c >= 'A' && c <= 'Z')) { // devo usare '' e non "" per i codice ascii e non stringhe
+            if (c >= 'A' && c <= 'Z')
+                c = (c - 'A') + 'a';    //: c è il codice ascii di una lettera maiuscola, lo trasformo in minuscolo
+            
+            // d_hist[ c - 'a' ]++; //! non posso farlo -> genererebbe race condition
+            atomicAdd(&local_hist[c - 'a'], 1); //: incremento in modo atomico il contatore del carattere c | 1 è il valore da aggiungere al contatore, in questo caso 1
+        }
+    }
+    __syncthreads();
+
+    // facendo così idealmente, il guadagno è che viene diviso per il numero di blocchi il numero di operazioni atomiche su memoria globale, che sono più costose rispetto a quelle su memoria condivisa
+    if (threadIdx.x < ALPHA_SIZE) { // i primi 26 thread di ogni blocco accumulano i valori del loro istogramma locale in quello globale
+        atomicAdd(&d_hist[threadIdx.x], local_hist[threadIdx.x]);
+    }
+}
+
 /**
  * Count occurrences of letters 'a'..'z' in `text`; uppercase
  * characters are transformed to lowercase, and all other symbols are
@@ -103,6 +136,8 @@ documentation](https://docs.nvidia.com/cuda/cuda-programming-guide/05-appendices
  */
 int make_hist( const char *text, int hist[ALPHA_SIZE] )
 {
+    char *d_text; /* text in device memory */
+
     const size_t len = strlen(text);
     int nlet = 0; /* total number of alphabetic characters processed */
     /* [TODO] Parallelize this function */
@@ -111,6 +146,11 @@ int make_hist( const char *text, int hist[ALPHA_SIZE] )
     for (int j=0; j<ALPHA_SIZE; j++) {
         hist[j] = 0;
     }
+
+    cudaMalloc((void **)&d_text, len+1);
+    cudaMemcpy(d_text, text, len+1, cudaMemcpyHostToDevice);
+    cudaMemcpyToSymbol(d_hist, hist, ALPHA_SIZE*sizeof(int));
+
     /* Count occurrences. Note: you can not use `isalpha()` and
        `tolower()` inside a kernel; you can substitute
 
@@ -121,13 +161,22 @@ int make_hist( const char *text, int hist[ALPHA_SIZE] )
        tolower(c) with (if (c >= 'A' && c <= 'Z') { c = (c - 'A') + 'a'; }
 
     */
-    for (int i=0; i < len; i++) {
-        const char c = text[i];
-        if (isalpha(c)) {
-            nlet++;
-            hist[ tolower(c) - 'a' ]++;
-        }
+    // for (int i=0; i < len; i++) {
+    //     const char c = text[i];
+    //     if (isalpha(c)) {
+    //         nlet++;
+    //         hist[ tolower(c) - 'a' ]++;
+    //     }
+    // }
+
+    hist_kernel<<<(len + 1024 - 1)/1024, 1024>>>(d_text, len); cudaCheckError();
+
+    cudaMemcpyFromSymbol(hist, d_hist, ALPHA_SIZE*sizeof(int));
+    for (int i = 0; i < ALPHA_SIZE; i++) {
+        nlet += hist[i];
     }
+    cudaFree(d_text);
+
     return nlet;
 }
 
