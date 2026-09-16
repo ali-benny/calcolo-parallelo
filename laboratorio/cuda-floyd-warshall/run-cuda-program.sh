@@ -26,6 +26,6 @@ echo "=== Compiling ==="
 nvcc cuda-floyd-warshall.cu -o cuda-program
 
 echo "=== CUDA program starts ==="
-./cuda-program graph10.gr
+./cuda-program graph2000.gr
 
 echo "=== End of Job ==="
