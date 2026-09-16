@@ -76,6 +76,7 @@ void autocorrelate( void )
 
     /* Compute the mean. */
     float mean = 0.0f;
+#pragma omp parallel for reduction(+:mean)
     for (int i=0; i<nvalues; i++) {
         mean += signal[i];
     }
@@ -83,13 +84,16 @@ void autocorrelate( void )
 
     /* Compute the variance. */
     float var = 0.0f;
+#pragma omp parallel for reduction(+:var)
     for (int i=0; i<nvalues; i++) {
         var += (signal[i] - mean)*(signal[i] - mean) / nvalues;
     }
 
     /* Compute the lag-h autocorrelation. */
+#pragma omp parallel
     for (int h=0; h<maxshifts; h++) {
         float ac = 0.0f; /* autocovariance */
+#pragma omp for reduction(+:ac)
         for (int i=0; i < nvalues; i++) {
             ac += (signal[i] - mean)*(signal[(i+h)%nvalues] - mean) / nvalues;
         }

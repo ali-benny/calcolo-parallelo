@@ -1,3 +1,5 @@
 *.pdf
 *.exe
 *.o
+*.txt
+*.eps
