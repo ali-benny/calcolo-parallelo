@@ -1,0 +1,12 @@
+
+-----* Test omp with 1 threads completed *-----
+-- Compiling omp10 -- Execution time 9.573
+-- Compiling omp11 -- Execution time 9.644
+-- Compiling omp12 -- Execution time 9.616
+-- Compiling omp13 -- Execution time 9.607
+-- Compiling omp14 -- Execution time 9.590
+-- Compiling omp15 -- Execution time 9.597
+-- Compiling omp16 -- Execution time 9.582
+-- Compiling omp17 -- Execution time 9.616
+-- Compiling omp18 -- Execution time 9.584
+-- Compiling omp19 -- Execution time 9.644
