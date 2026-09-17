@@ -35,3 +35,14 @@
 -- Compiling omp48 -- Execution time 3.032
 -- Compiling omp49 -- Execution time 2.902
 
+-----* Test omp with 8 threads completed *-----
+-- Compiling omp80 -- Execution time 3.365
+-- Compiling omp81 -- Execution time 3.466
+-- Compiling omp82 -- Execution time 3.469
+-- Compiling omp83 -- Execution time 3.443
+-- Compiling omp84 -- Execution time 3.473
+-- Compiling omp85 -- Execution time 3.242
+-- Compiling omp86 -- Execution time 3.440
+-- Compiling omp87 -- Execution time 3.371
+-- Compiling omp88 -- Execution time 3.270
+-- Compiling omp89 -- Execution time 3.102
