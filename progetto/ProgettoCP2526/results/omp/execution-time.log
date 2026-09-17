@@ -22,3 +22,15 @@
 -- Compiling omp27 -- Execution time 4.921
 -- Compiling omp28 -- Execution time 4.863
 -- Compiling omp29 -- Execution time 4.836
+
+-----* Test omp with 3 threads completed *-----
+-- Compiling omp30 -- Execution time 3.432
+-- Compiling omp31 -- Execution time 3.457
+-- Compiling omp32 -- Execution time 3.302
+-- Compiling omp33 -- Execution time 3.240
+-- Compiling omp34 -- Execution time 3.495
+-- Compiling omp35 -- Execution time 3.279
+-- Compiling omp36 -- Execution time 3.720
+-- Compiling omp37 -- Execution time 3.356
+-- Compiling omp38 -- Execution time 3.371
+-- Compiling omp39 -- Execution time 3.516
