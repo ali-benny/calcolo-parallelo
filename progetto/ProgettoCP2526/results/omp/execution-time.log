@@ -10,3 +10,15 @@
 -- Compiling omp17 -- Execution time 9.616
 -- Compiling omp18 -- Execution time 9.584
 -- Compiling omp19 -- Execution time 9.644
+
+-----* Test omp with 2 threads completed *-----
+-- Compiling omp20 -- Execution time 4.928
+-- Compiling omp21 -- Execution time 4.851
+-- Compiling omp22 -- Execution time 5.083
+-- Compiling omp23 -- Execution time 4.877
+-- Compiling omp24 -- Execution time 4.954
+-- Compiling omp25 -- Execution time 5.042
+-- Compiling omp26 -- Execution time 4.999
+-- Compiling omp27 -- Execution time 4.921
+-- Compiling omp28 -- Execution time 4.863
+-- Compiling omp29 -- Execution time 4.836
