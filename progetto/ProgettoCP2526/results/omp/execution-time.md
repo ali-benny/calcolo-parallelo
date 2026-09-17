@@ -46,3 +46,15 @@
 -- Compiling omp87 -- Execution time 3.371
 -- Compiling omp88 -- Execution time 3.270
 -- Compiling omp89 -- Execution time 3.102
+
+-----* Test omp with 16 threads completed *-----
+-- Compiling omp160 -- Execution time 3.501
+-- Compiling omp161 -- Execution time 3.506
+-- Compiling omp162 -- Execution time 3.217
+-- Compiling omp163 -- Execution time 3.122
+-- Compiling omp164 -- Execution time 3.205
+-- Compiling omp165 -- Execution time 3.340
+-- Compiling omp166 -- Execution time 3.241
+-- Compiling omp167 -- Execution time 3.537
+-- Compiling omp168 -- Execution time 4.052
+-- Compiling omp169 -- Execution time 3.289
