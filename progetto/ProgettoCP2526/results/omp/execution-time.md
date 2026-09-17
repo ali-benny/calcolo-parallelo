@@ -1,0 +1,11 @@
+-- Compiling omp10 -- Execution time 9.592
+-- Compiling omp11 -- Execution time 9.762
+-- Compiling omp12 -- Execution time 9.627
+-- Compiling omp13 -- Execution time 9.620
+-- Compiling omp14 -- Execution time 9.698
+-- Compiling omp15 -- Execution time 9.593
+-- Compiling omp16 -- Execution time 9.607
+-- Compiling omp17 -- Execution time 9.753
+-- Compiling omp18 -- Execution time 9.613
+-- Compiling omp19 -- Execution time 9.617
+
