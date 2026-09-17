@@ -6,8 +6,12 @@
 #
 # per ottenere una immagine "out1M.png"
 
+# Commentato per produrre direttamente una immagine in formato
+# .png senza passare dall'Encapsulated Postsccript.
 set term postscript eps color size 6,4
 set output "out1M.eps"
+set term png size 1920,1280 lw 2
+set output "out1M.png"
 set multiplot layout 3,1
 set lmargin at screen .1
 
