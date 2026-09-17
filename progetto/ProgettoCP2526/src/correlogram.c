@@ -28,11 +28,15 @@
  * ./correlogram input [output [maxshifts]]
  *
  ****************************************************************************/
+#if _XOPEN_SOURCE < 600
+#define _XOPEN_SOURCE 600
+#endif
 
 #include <stdio.h>
 #include <stdlib.h>
 #include <unistd.h>
 #include <assert.h>
+#include "lib/hpc.h"
 
 float *signal = NULL;   /* (array of `nvalues` elements). */
 int nvalues = 0;
@@ -76,7 +80,6 @@ void autocorrelate( void )
 
     /* Compute the mean. */
     float mean = 0.0f;
-#pragma omp parallel for reduction(+:mean)
     for (int i=0; i<nvalues; i++) {
         mean += signal[i];
     }
@@ -84,16 +87,13 @@ void autocorrelate( void )
 
     /* Compute the variance. */
     float var = 0.0f;
-#pragma omp parallel for reduction(+:var)
     for (int i=0; i<nvalues; i++) {
         var += (signal[i] - mean)*(signal[i] - mean) / nvalues;
     }
 
     /* Compute the lag-h autocorrelation. */
-#pragma omp parallel
     for (int h=0; h<maxshifts; h++) {
         float ac = 0.0f; /* autocovariance */
-#pragma omp for reduction(+:ac)
         for (int i=0; i < nvalues; i++) {
             ac += (signal[i] - mean)*(signal[(i+h)%nvalues] - mean) / nvalues;
         }
@@ -139,13 +139,16 @@ int main( int argc, char *argv[] )
         fprintf(stderr, "FATAL: can not create \"%s\"", outputf_name);
         return EXIT_FAILURE;
     }
-
+    
     read_signal(inputf);
+    const double tstart = omp_get_wtime();
     autocorrelate();
+    const double elapsed = omp_get_wtime() - tstart;
     store(outputf);
 
     fclose(inputf);
     fclose(outputf);
+    printf("Execution time %.3f\n", elapsed);
     free(signal);
     free(coef);
     return EXIT_SUCCESS;
