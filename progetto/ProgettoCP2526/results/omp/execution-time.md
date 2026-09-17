@@ -70,3 +70,15 @@
 -- Compiling omp327 -- Execution time 3.014
 -- Compiling omp328 -- Execution time 3.210
 -- Compiling omp329 -- Execution time 3.088
+
+-----* Test omp with 64 threads completed *-----
+-- Compiling omp640 -- Execution time 3.480
+-- Compiling omp641 -- Execution time 3.381
+-- Compiling omp642 -- Execution time 3.127
+-- Compiling omp643 -- Execution time 3.374
+-- Compiling omp644 -- Execution time 3.222
+-- Compiling omp645 -- Execution time 3.503
+-- Compiling omp646 -- Execution time 3.340
+-- Compiling omp647 -- Execution time 3.224
+-- Compiling omp648 -- Execution time 3.426
+-- Compiling omp649 -- Execution time 3.097
