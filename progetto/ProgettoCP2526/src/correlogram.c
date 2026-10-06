@@ -141,9 +141,9 @@ int main( int argc, char *argv[] )
     }
     
     read_signal(inputf);
-    const double tstart = omp_get_wtime();
+    const double tstart = hpc_gettime();
     autocorrelate();
-    const double elapsed = omp_get_wtime() - tstart;
+    const double elapsed = hpc_gettime() - tstart;
     store(outputf);
 
     fclose(inputf);
