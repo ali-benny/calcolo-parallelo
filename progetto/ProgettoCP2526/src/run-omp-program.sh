@@ -32,10 +32,6 @@ export OMP_NUM_THREADS=$1
 
 echo -n "-- Compiling ${2} -- "
 gcc -std=c99 -Wall -Wpedantic -fopenmp correlogram-OMP.c -o correlogramOut
-gcc -std=c99 -Wall -Wpedantic gen.c -o gen -lm
-
-# echo "-- Generating input data --"
-./gen 2 1000000 data1M
 
 # echo "-- Running OpenMP program with $OMP_NUM_THREADS threads --"
 ./correlogramOut data1M_noisy.txt out1M.txt 2048
