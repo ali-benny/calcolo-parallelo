@@ -1,48 +1,22 @@
-
------* Test omp with 1 threads completed *-----
--- Compiling omp10 -- Execution time 9.573
--- Compiling omp11 -- Execution time 9.644
--- Compiling omp12 -- Execution time 9.616
--- Compiling omp13 -- Execution time 9.607
--- Compiling omp14 -- Execution time 9.590
--- Compiling omp15 -- Execution time 9.597
--- Compiling omp16 -- Execution time 9.582
--- Compiling omp17 -- Execution time 9.616
--- Compiling omp18 -- Execution time 9.584
--- Compiling omp19 -- Execution time 9.644
+-- Accuracy: [ERROR] out1M.txt non trovato! --
+-- Compiling omp20 -- Execution time 4.878
+-- Accuracy: Max Error: 1.000000e+00 | MAE: 6.460248e-02 | RMSE: 8.235750e-02 --
+-- Compiling omp21 -- Execution time 4.919
+-- Accuracy: Max Error: 1.000000e+00 | MAE: 6.460248e-02 | RMSE: 8.235750e-02 --
+-- Compiling omp22 -- Execution time 4.907
+-- Accuracy: Max Error: 1.000000e+00 | MAE: 6.460248e-02 | RMSE: 8.235750e-02 --
+-- Compiling omp23 -- Execution time 4.873
+-- Accuracy: Max Error: 1.000000e+00 | MAE: 6.460248e-02 | RMSE: 8.235750e-02 --
+-- Compiling omp24 -- Execution time 4.852
+-- Accuracy: Max Error: 1.000000e+00 | MAE: 6.460248e-02 | RMSE: 8.235750e-02 --
+-- Compiling omp25 -- Execution time 4.875
+-- Accuracy: Max Error: 1.000000e+00 | MAE: 6.460248e-02 | RMSE: 8.235750e-02 --
+-- Compiling omp26 -- Execution time 4.853
+-- Accuracy: Max Error: 1.000000e+00 | MAE: 6.460248e-02 | RMSE: 8.235750e-02 --
+-- Compiling omp27 -- Execution time 4.932
+-- Accuracy: Max Error: 1.000000e+00 | MAE: 6.460248e-02 | RMSE: 8.235750e-02 --
+-- Compiling omp28 -- Execution time 4.864
+-- Accuracy: Max Error: 1.000000e+00 | MAE: 6.460248e-02 | RMSE: 8.235750e-02 --
+-- Compiling omp29 -- Execution time 4.846
 
 -----* Test omp with 2 threads completed *-----
--- Compiling omp20 -- Execution time 4.928
--- Compiling omp21 -- Execution time 4.851
--- Compiling omp22 -- Execution time 5.083
--- Compiling omp23 -- Execution time 4.877
--- Compiling omp24 -- Execution time 4.954
--- Compiling omp25 -- Execution time 5.042
--- Compiling omp26 -- Execution time 4.999
--- Compiling omp27 -- Execution time 4.921
--- Compiling omp28 -- Execution time 4.863
--- Compiling omp29 -- Execution time 4.836
-
------* Test omp with 3 threads completed *-----
--- Compiling omp30 -- Execution time 3.432
--- Compiling omp31 -- Execution time 3.457
--- Compiling omp32 -- Execution time 3.302
--- Compiling omp33 -- Execution time 3.240
--- Compiling omp34 -- Execution time 3.495
--- Compiling omp35 -- Execution time 3.279
--- Compiling omp36 -- Execution time 3.720
--- Compiling omp37 -- Execution time 3.356
--- Compiling omp38 -- Execution time 3.371
--- Compiling omp39 -- Execution time 3.516
-
------* Test omp with 4 threads completed *-----
--- Compiling omp40 -- Execution time 2.933
--- Compiling omp41 -- Execution time 4.390
--- Compiling omp42 -- Execution time 4.437
--- Compiling omp43 -- Execution time 4.530
--- Compiling omp44 -- Execution time 2.886
--- Compiling omp45 -- Execution time 3.356
--- Compiling omp46 -- Execution time 3.102
--- Compiling omp47 -- Execution time 3.612
--- Compiling omp48 -- Execution time 4.287
--- Compiling omp49 -- Execution time 3.016
