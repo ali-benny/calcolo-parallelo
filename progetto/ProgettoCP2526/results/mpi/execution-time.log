@@ -1,0 +1,12 @@
+
+-----* Test mpi with 2 threads completed *-----
+-- Compiling mpi20 -- Execution time 1.968
+-- Compiling mpi21 -- Execution time 2.111
+-- Compiling mpi22 -- Execution time 2.112
+-- Compiling mpi23 -- Execution time 1.954
+-- Compiling mpi24 -- Execution time 2.063
+-- Compiling mpi25 -- Execution time 3.477
+-- Compiling mpi26 -- Execution time 1.982
+-- Compiling mpi27 -- Execution time 2.034
+-- Compiling mpi28 -- Execution time 2.004
+-- Compiling mpi29 -- Execution time 2.096
