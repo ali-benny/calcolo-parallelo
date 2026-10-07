@@ -9,7 +9,7 @@
 -- Accuracy: Max Error: 5.000000e-05 | MAE: 1.062988e-06 | RMSE: 1.988370e-06 --
 -- Compiling omp14 -- Execution time 6.216
 
------* Test omp with 2 threads completed *-----
+-----* Test omp with 2 threads > #pragma omp parallel for schedule(static) *-----
 -- Accuracy: Max Error: 3.060000e-04 | MAE: 1.658105e-05 | RMSE: 2.149194e-05 --
 -- Compiling omp20 -- Execution time 3.290
 -- Accuracy: Max Error: 3.060000e-04 | MAE: 1.658105e-05 | RMSE: 2.149194e-05 --
@@ -30,3 +30,23 @@
 -- Compiling omp28 -- Execution time 3.190
 -- Accuracy: Max Error: 3.060000e-04 | MAE: 1.658105e-05 | RMSE: 2.149194e-05 --
 -- Compiling omp29 -- Execution time 3.114
+
+-----* Test omp with 2 threads > #pragma omp parallel shared + single *-----
+-- Accuracy: Max Error: 4.400000e-05 | MAE: 1.643262e-05 | RMSE: 2.037512e-05 --
+-- Compiling omp20 -- Execution time 4.462
+-- Accuracy: Max Error: 4.400000e-05 | MAE: 1.643262e-05 | RMSE: 2.037512e-05 --
+-- Compiling omp21 -- Execution time 4.517
+-- Accuracy: Max Error: 4.400000e-05 | MAE: 1.643262e-05 | RMSE: 2.037512e-05 --
+-- Compiling omp23 -- Execution time 4.558
+-- Accuracy: Max Error: 4.400000e-05 | MAE: 1.643262e-05 | RMSE: 2.037512e-05 --
+-- Compiling omp24 -- Execution time 4.597
+-- Accuracy: [ERROR] out1M.txt non trovato! --
+-- Compiling omp25 -- Execution time 4.554
+-- Accuracy: Max Error: 4.400000e-05 | MAE: 1.643262e-05 | RMSE: 2.037512e-05 --
+-- Compiling omp26 -- Execution time 4.543
+-- Accuracy: Max Error: 4.400000e-05 | MAE: 1.643262e-05 | RMSE: 2.037512e-05 --
+-- Compiling omp27 -- Execution time 4.591
+-- Accuracy: Max Error: 4.400000e-05 | MAE: 1.643262e-05 | RMSE: 2.037512e-05 --
+-- Compiling omp28 -- Execution time 4.934
+-- Accuracy: Max Error: 4.400000e-05 | MAE: 1.643262e-05 | RMSE: 2.037512e-05 --
+-- Compiling omp29 -- Execution time 4.528
