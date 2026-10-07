@@ -1,34 +1,21 @@
-
------* Test mpi with 2 threads completed *-----
--- Compiling mpi20 -- Execution time 1.968
--- Compiling mpi21 -- Execution time 2.111
--- Compiling mpi22 -- Execution time 2.112
--- Compiling mpi23 -- Execution time 1.954
--- Compiling mpi24 -- Execution time 2.063
--- Compiling mpi25 -- Execution time 3.477
--- Compiling mpi26 -- Execution time 1.982
--- Compiling mpi27 -- Execution time 2.034
--- Compiling mpi28 -- Execution time 2.004
--- Compiling mpi29 -- Execution time 2.096
--- Accuracy: [ERROR] out1M.txt non trovato! --
--- Compiling mpi20 -- Execution time 2.067
--- Accuracy: Max Error: 0.000000e+00 | MAE: 0.000000e+00 | RMSE: 0.000000e+00 --
--- Compiling mpi21 -- Execution time 2.067
--- Accuracy: Max Error: 0.000000e+00 | MAE: 0.000000e+00 | RMSE: 0.000000e+00 --
--- Compiling mpi22 -- Execution time 2.056
--- Accuracy: Max Error: 0.000000e+00 | MAE: 0.000000e+00 | RMSE: 0.000000e+00 --
--- Compiling mpi23 -- Execution time 2.110
--- Accuracy: Max Error: 0.000000e+00 | MAE: 0.000000e+00 | RMSE: 0.000000e+00 --
--- Compiling mpi24 -- Execution time 2.143
--- Accuracy: Max Error: 0.000000e+00 | MAE: 0.000000e+00 | RMSE: 0.000000e+00 --
--- Compiling mpi25 -- Execution time 2.093
--- Accuracy: Max Error: 0.000000e+00 | MAE: 0.000000e+00 | RMSE: 0.000000e+00 --
--- Compiling mpi26 -- Execution time 1.997
--- Accuracy: Max Error: 0.000000e+00 | MAE: 0.000000e+00 | RMSE: 0.000000e+00 --
--- Compiling mpi27 -- Execution time 1.974
--- Accuracy: Max Error: 0.000000e+00 | MAE: 0.000000e+00 | RMSE: 0.000000e+00 --
--- Compiling mpi28 -- Execution time 2.147
--- Accuracy: Max Error: 0.000000e+00 | MAE: 0.000000e+00 | RMSE: 0.000000e+00 --
--- Compiling mpi29 -- Execution time 2.057
-
------* Test mpi with 2 threads completed *-----
+-----* Test mpi with 1 threads completed *-----
+Accuracy: MaxError: 0.000000e+00 | MAE: 0.000000e+00 | RMSE: 0.000000e+00 --
+-- Compiling mpi10 -- Execution time 7.152
+Accuracy: MaxError: 0.000000e+00 | MAE: 0.000000e+00 | RMSE: 0.000000e+00 --
+-- Compiling mpi11 -- Execution time 7.115
+Accuracy: MaxError: 0.000000e+00 | MAE: 0.000000e+00 | RMSE: 0.000000e+00 --
+-- Compiling mpi12 -- Execution time 7.156
+Accuracy: MaxError: 0.000000e+00 | MAE: 0.000000e+00 | RMSE: 0.000000e+00 --
+-- Compiling mpi13 -- Execution time 7.148
+Accuracy: MaxError: 0.000000e+00 | MAE: 0.000000e+00 | RMSE: 0.000000e+00 --
+-- Compiling mpi14 -- Execution time 7.129
+Accuracy: MaxError: 0.000000e+00 | MAE: 0.000000e+00 | RMSE: 0.000000e+00 --
+-- Compiling mpi15 -- Execution time 7.273
+Accuracy: MaxError: 0.000000e+00 | MAE: 0.000000e+00 | RMSE: 0.000000e+00 --
+-- Compiling mpi16 -- Execution time 7.165
+Accuracy: MaxError: 0.000000e+00 | MAE: 0.000000e+00 | RMSE: 0.000000e+00 --
+-- Compiling mpi17 -- Execution time 7.083
+Accuracy: MaxError: 0.000000e+00 | MAE: 0.000000e+00 | RMSE: 0.000000e+00 --
+-- Compiling mpi18 -- Execution time 7.154
+Accuracy: MaxError: 0.000000e+00 | MAE: 0.000000e+00 | RMSE: 0.000000e+00 --
+-- Compiling mpi19 -- Execution time 7.117
