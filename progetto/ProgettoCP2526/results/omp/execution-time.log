@@ -261,22 +261,22 @@ Accuracy: MaxError: 5.700000e-05 | MAE: 2.189697e-05 | RMSE: 2.712069e-05 --
 
 -----* Test omp with 1 threads completed *-----
 Accuracy: MaxError: 5.000000e-05 | MAE: 1.062988e-06 | RMSE: 1.988370e-06 --
--- Compiling omp10 -- Execution time 6.219
+-- Compiling omp10 -- Execution time 6.165
 Accuracy: MaxError: 5.000000e-05 | MAE: 1.062988e-06 | RMSE: 1.988370e-06 --
--- Compiling omp11 -- Execution time 6.205
+-- Compiling omp11 -- Execution time 6.209
 Accuracy: MaxError: 5.000000e-05 | MAE: 1.062988e-06 | RMSE: 1.988370e-06 --
--- Compiling omp12 -- Execution time 6.207
+-- Compiling omp12 -- Execution time 6.200
 Accuracy: MaxError: 5.000000e-05 | MAE: 1.062988e-06 | RMSE: 1.988370e-06 --
--- Compiling omp13 -- Execution time 6.224
+-- Compiling omp13 -- Execution time 6.223
 Accuracy: MaxError: 5.000000e-05 | MAE: 1.062988e-06 | RMSE: 1.988370e-06 --
--- Compiling omp14 -- Execution time 6.215
-Accuracy: [ERROR] out1M.txt non trovato! --
--- Compiling omp15 -- Execution time 6.212
-Accuracy: [ERROR] out1M.txt non trovato! --
--- Compiling omp16 -- Execution time 6.184
-Accuracy: [ERROR] out1M.txt non trovato! --
--- Compiling omp17 -- Execution time 6.242
+-- Compiling omp14 -- Execution time 6.198
 Accuracy: MaxError: 5.000000e-05 | MAE: 1.062988e-06 | RMSE: 1.988370e-06 --
--- Compiling omp18 -- Execution time 6.227
+-- Compiling omp15 -- Execution time 6.179
 Accuracy: MaxError: 5.000000e-05 | MAE: 1.062988e-06 | RMSE: 1.988370e-06 --
--- Compiling omp19 -- Execution time 6.196
+-- Compiling omp16 -- Execution time 6.226
+Accuracy: MaxError: 5.000000e-05 | MAE: 1.062988e-06 | RMSE: 1.988370e-06 --
+-- Compiling omp17 -- Execution time 6.216
+Accuracy: MaxError: 5.000000e-05 | MAE: 1.062988e-06 | RMSE: 1.988370e-06 --
+-- Compiling omp18 -- Execution time 6.215
+Accuracy: MaxError: 5.000000e-05 | MAE: 1.062988e-06 | RMSE: 1.988370e-06 --
+-- Compiling omp19 -- Execution time 6.203
