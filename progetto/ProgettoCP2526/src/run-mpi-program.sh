@@ -5,7 +5,7 @@
 #SBATCH --output slurm-%j.out
 #SBATCH --partition=rtx2080
 
-# export SLURM_NTASKS=$1
+export SLURM_NTASKS=$1
 
 echo -n "-- Compiling ${2} -- "
 mpicc correlogram-MPI.c -o correlogramOut

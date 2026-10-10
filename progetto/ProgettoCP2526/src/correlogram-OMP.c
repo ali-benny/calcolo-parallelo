@@ -94,15 +94,55 @@ void autocorrelate( void )
     }
 
     /* Compute the lag-h autocorrelation. */
+
+    // -- v1 --
+//     float ac;
+// #pragma omp parallel shared(ac, signal, mean, var, coef, nvalues, maxshifts)
+//     for (int h=0; h<maxshifts; h++) {
+// #pragma omp single
+// {
+//         ac = 0.0f; /* autocovariance */
+// }
+// #pragma omp for reduction(+:ac)
+//         for (int i=0; i < nvalues; i++) {
+//             ac += (signal[i] - mean)*(signal[(i+h)%nvalues] - mean) / nvalues;
+//         }
+// #pragma omp single
+// {
+//         coef[h] = ac / var;
+// }
+//     }
+
+    // -- v2 --
+// #pragma omp parallel for schedule(static)
+//     for (int h = 0; h < maxshifts; h++) {
+//         float ac = 0.0f;
+//         for (int i = 0; i < nvalues; i++) {
+//             int idx = i + h;
+//             if (idx >= nvalues) idx -= nvalues;
+//             ac += (signal[i] - mean) * (signal[idx] - mean);
+//         }
+//         coef[h] = (ac / nvalues) / var;
+//     }
+
+// -- v3 --
     float ac;
-#pragma omp parallel
-    for (int h=0; h<maxshifts; h++) {
+#pragma omp parallel shared(ac, signal, mean, var, coef, nvalues, maxshifts)
+    for (int h=0; h < maxshifts; h++) {
+#pragma omp single
+{
         ac = 0.0f; /* autocovariance */
+}
 #pragma omp for reduction(+:ac)
         for (int i=0; i < nvalues; i++) {
-            ac += (signal[i] - mean)*(signal[(i+h)%nvalues] - mean) / nvalues;
+            int ih = i + h;
+            if (ih >= nvalues) ih -= nvalues;
+            ac += (signal[i] - mean)*(signal[ih] - mean);
         }
-        coef[h] = ac / var;
+#pragma omp single
+{
+        coef[h] = (ac / nvalues) / var;
+}
     }
 }
 

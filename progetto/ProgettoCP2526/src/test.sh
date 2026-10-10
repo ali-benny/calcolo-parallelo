@@ -12,35 +12,46 @@ fi
 
 SERIAL_OUT="../results/serial_out1M.txt"
 
-# Assicurati che i dati di input esistano
+mkdir -p ../results/$1
+\rm -f correlogramOut out1M.* slurm-*.out
+
+# Assicurati che i dati di input esistano (tramite Slurm)
 if [ ! -f "data1M_noisy.txt" ]; then
-    echo "-----* Generating input data *-----"
-    gcc -std=c99 -Wall -Wpedantic -O2 gen.c -o gen -lm
-    ./gen 2 1000000 data1M
+    echo "-----* Generating input data via Slurm *-----"
+    \rm -f slurm-*.out
+    sbatch --wait gen-compile.sh
+    cat slurm-*.out
+    \rm -f slurm-*.out
 fi
 
-# Ottieni e mantieni i risultati della versione seriale di riferimento
+# Ottieni e mantieni i risultati della versione seriale di riferimento (tramite Slurm)
 if [ ! -f "$SERIAL_OUT" ]; then
-    echo "-----* Computing serial reference results *-----"
-    gcc -std=c99 -Wall -Wpedantic -O2 correlogram.c -o correlogram_serial -lm
-    ./correlogram_serial data1M_noisy.txt "$SERIAL_OUT" 2048
-    \rm -f correlogram_serial
+    echo "-----* Computing serial reference results via Slurm *-----"
+    \rm -f slurm-*.out
+    sbatch --wait run-serial-program.sh
+    cat slurm-*.out
+    \rm -f slurm-*.out
     echo "-----* Serial reference saved in $SERIAL_OUT *-----"
 fi
 
 out=("${1}${2}"{0..9})
 \rm -f correlogramOut out1M.* slurm-*.out
 
-mkdir -p ../results/$1
-
+echo -e "\n-----* Test $1 with $2 threads completed *-----" | tee -a ../results/$1/execution-time.log
 for i in "${out[@]}"
 do
 	echo "-----* Test $i *-----"
 	sbatch --wait run-$1-program.sh $2 $i
 
+	# Attesa sincronizzazione filesystem NFS/cluster per out1M.txt
+	for _ in {1..10}; do
+		[ -f "out1M.txt" ] && break
+		sleep 0.3
+	done
+
 	# Calcolo metriche numeriche di accuratezza rispetto ai risultati seriali
 	if [ ! -f "out1M.txt" ]; then
-		echo -e "\e[31m[ERROR]\e[0m out1M.txt non trovato!"
+		ACCURACY="[ERROR] out1M.txt non trovato!"
 	else
 		ACCURACY=$(awk '
 			NR==FNR { a[NR]=$1; next }
@@ -55,27 +66,30 @@ do
 				if (count > 0) {
 					mae = sum_err / count;
 					rmse = sqrt(sum_sq_err / count);
-					printf "Max Error: %.6e | MAE: %.6e | RMSE: %.6e", max_err, mae, rmse;
+					printf "MaxError: %.6e | MAE: %.6e | RMSE: %.6e", max_err, mae, rmse;
 				} else {
 					printf "N/A (nessun dato confrontato)";
 				}
 			}
 		' "$SERIAL_OUT" out1M.txt)
-		echo "-- Accuracy: $ACCURACY --"
 	fi
 
-	# Generate Output
-	if [[ "$i" == *0 ]]; then
-		gnuplot plot.gp
-		mv out1M.png ../results/$1/$i.png
+	echo "Accuracy: $ACCURACY --" | tee -a ../results/$1/execution-time.log
+
+	# Stampa il log dell'esecuzione corrente e salvalo nel log
+	if ls slurm-*.out 1> /dev/null 2>&1; then
+		cat slurm-*.out | tee -a ../results/$1/execution-time.log
+		\rm -f slurm-*.out
 	fi
-	cat slurm-*.out
+
+	# Generate Plot al primo test del gruppo
+	if [[ "$i" == *0 ]] && [ -f "out1M.txt" ]; then
+		gnuplot plot.gp
+		[ -f "out1M.png" ] && mv out1M.png ../results/$1/$i.png
+	fi
+
 	\rm -f correlogramOut out1M.* 
 done
-
-echo -e "\n-----* Test $1 with $2 threads completed *-----" | tee -a ../results/$1/execution-time.log
-cat slurm-*.out | tee -a ../results/$1/execution-time.log
-rm -f slurm-*.out
 
 echo "-----* Committing Results *-----"
 git add ../results
