@@ -217,11 +217,25 @@ Accuracy: MaxError: 4.700000e-05 | MAE: 1.643994e-05 | RMSE: 2.038699e-05 --
 -- Compiling omp29 -- Execution time 3.178
 
 -----* Test omp with 1 threads completed > v3 *-----
-Accuracy: MaxError: 5.000000e-05 | MAE: 1.062988e-06 | RMSE: 1.988370e-06 --
--- Compiling omp17 -- Execution time 6.204
-Accuracy: MaxError: 5.000000e-05 | MAE: 1.062988e-06 | RMSE: 1.988370e-06 --
--- Compiling omp18 -- Execution time 6.211
 
 -----* Test omp with 1 threads completed *-----
 Accuracy: [ERROR] out1M.txt non trovato! --
--- Compiling omp10 -- Execution time 6.227
+-- Compiling omp10 -- Execution time 6.242
+Accuracy: [ERROR] out1M.txt non trovato! --
+-- Compiling omp11 -- Execution time 6.204
+Accuracy: [ERROR] out1M.txt non trovato! --
+-- Compiling omp12 -- Execution time 6.206
+Accuracy: [ERROR] out1M.txt non trovato! --
+-- Compiling omp13 -- Execution time 6.207
+Accuracy: [ERROR] out1M.txt non trovato! --
+-- Compiling omp14 -- Execution time 6.209
+Accuracy: [ERROR] out1M.txt non trovato! --
+-- Compiling omp15 -- Execution time 6.217
+Accuracy: [ERROR] out1M.txt non trovato! --
+-- Compiling omp16 -- Execution time 6.180
+Accuracy: [ERROR] out1M.txt non trovato! --
+-- Compiling omp17 -- Execution time 6.208
+Accuracy: [ERROR] out1M.txt non trovato! --
+-- Compiling omp18 -- Execution time 6.212
+Accuracy: [ERROR] out1M.txt non trovato! --
+-- Compiling omp19 -- Execution time 6.233
