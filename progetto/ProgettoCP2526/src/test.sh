@@ -13,7 +13,6 @@ fi
 SERIAL_OUT="../results/serial_out1M.txt"
 
 mkdir -p ../results/$1
-\rm -f correlogramOut out1M.* slurm-*.out
 
 # Assicurati che i dati di input esistano (tramite Slurm)
 if [ ! -f "data1M_noisy.txt" ]; then
@@ -35,24 +34,17 @@ if [ ! -f "$SERIAL_OUT" ]; then
 fi
 
 out=("${1}${2}"{0..9})
-\rm -f correlogramOut out1M.* slurm-*.out
+\rm -f correlogramOut slurm-*.out
 
 echo -e "\n-----* Test $1 with $2 threads completed *-----" | tee -a ../results/$1/execution-time.log
 for i in "${out[@]}"
 do
 	echo "-----* Test $i *-----"
+	\rm -f slurm-*.out
 	sbatch --wait run-$1-program.sh $2 $i
 
-	# Attesa sincronizzazione filesystem NFS/cluster per out1M.txt
-	for _ in {1..10}; do
-		[ -f "out1M.txt" ] && break
-		sleep 0.3
-	done
-
-	# Calcolo metriche numeriche di accuratezza rispetto ai risultati seriali
-	if [ ! -f "out1M.txt" ]; then
-		ACCURACY="[ERROR] out1M.txt non trovato!"
-	else
+	# Calcolo accuratezza numerica rispetto ai risultati seriali
+	if [ -f "out1M.txt" ] && [ -f "$SERIAL_OUT" ]; then
 		ACCURACY=$(awk '
 			NR==FNR { a[NR]=$1; next }
 			{
@@ -68,28 +60,34 @@ do
 					rmse = sqrt(sum_sq_err / count);
 					printf "MaxError: %.6e | MAE: %.6e | RMSE: %.6e", max_err, mae, rmse;
 				} else {
-					printf "N/A (nessun dato confrontato)";
+					printf "N/A";
 				}
 			}
 		' "$SERIAL_OUT" out1M.txt)
+		echo "Accuracy: $ACCURACY --" | tee -a ../results/$1/execution-time.log
+	else
+		echo "Accuracy: [ERROR] out1M.txt non trovato! --" | tee -a ../results/$1/execution-time.log
 	fi
 
-	echo "Accuracy: $ACCURACY --" | tee -a ../results/$1/execution-time.log
-
-	# Stampa il log dell'esecuzione corrente e salvalo nel log
+	# Stampa il log dell'esecuzione corrente
 	if ls slurm-*.out 1> /dev/null 2>&1; then
 		cat slurm-*.out | tee -a ../results/$1/execution-time.log
 		\rm -f slurm-*.out
 	fi
 
-	# Generate Plot al primo test del gruppo
+	# Generate Output al primo test del gruppo
 	if [[ "$i" == *0 ]] && [ -f "out1M.txt" ]; then
 		gnuplot plot.gp
 		[ -f "out1M.png" ] && mv out1M.png ../results/$1/$i.png
 	fi
 
-	\rm -f correlogramOut out1M.* 
+	# NOTA: non rimuoviamo out1M.txt tra un'iterazione e l'altra per non invalidare la cache NFS.
+	# Verrà semplicemente sovrascritto al test successivo.
+	\rm -f correlogramOut
 done
+
+# Pulizia finale dopo tutte le iterazioni
+\rm -f correlogramOut
 
 echo "-----* Committing Results *-----"
 git add ../results
