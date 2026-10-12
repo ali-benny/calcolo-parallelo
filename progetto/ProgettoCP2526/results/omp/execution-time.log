@@ -217,25 +217,24 @@ Accuracy: MaxError: 4.700000e-05 | MAE: 1.643994e-05 | RMSE: 2.038699e-05 --
 -- Compiling omp29 -- Execution time 3.178
 
 -----* Test omp with 1 threads completed > v3 *-----
-
 -----* Test omp with 1 threads completed *-----
+Accuracy: [ERROR] out1M.txt non trovato! --
+-- Compiling omp10 -- Execution time 6.190
 Accuracy: MaxError: 5.000000e-05 | MAE: 1.062988e-06 | RMSE: 1.988370e-06 --
--- Compiling omp10 -- Execution time 6.217
-Accuracy: [ERROR] out1M.txt non trovato! --
--- Compiling omp11 -- Execution time 6.236
-Accuracy: [ERROR] out1M.txt non trovato! --
--- Compiling omp12 -- Execution time 6.208
-Accuracy: [ERROR] out1M.txt non trovato! --
--- Compiling omp13 -- Execution time 6.258
-Accuracy: [ERROR] out1M.txt non trovato! --
--- Compiling omp14 -- Execution time 6.244
-Accuracy: [ERROR] out1M.txt non trovato! --
--- Compiling omp15 -- Execution time 6.208
-Accuracy: [ERROR] out1M.txt non trovato! --
--- Compiling omp16 -- Execution time 6.267
-Accuracy: [ERROR] out1M.txt non trovato! --
--- Compiling omp17 -- Execution time 6.205
-Accuracy: [ERROR] out1M.txt non trovato! --
--- Compiling omp18 -- Execution time 6.196
-Accuracy: [ERROR] out1M.txt non trovato! --
--- Compiling omp19 -- Execution time 6.246
+-- Compiling omp11 -- Execution time 6.215
+Accuracy: MaxError: 5.000000e-05 | MAE: 1.062988e-06 | RMSE: 1.988370e-06 --
+-- Compiling omp12 -- Execution time 6.240
+Accuracy: MaxError: 5.000000e-05 | MAE: 1.062988e-06 | RMSE: 1.988370e-06 --
+-- Compiling omp13 -- Execution time 6.205
+Accuracy: MaxError: 5.000000e-05 | MAE: 1.062988e-06 | RMSE: 1.988370e-06 --
+-- Compiling omp14 -- Execution time 6.208
+Accuracy: MaxError: 5.000000e-05 | MAE: 1.062988e-06 | RMSE: 1.988370e-06 --
+-- Compiling omp15 -- Execution time 6.213
+Accuracy: MaxError: 5.000000e-05 | MAE: 1.062988e-06 | RMSE: 1.988370e-06 --
+-- Compiling omp16 -- Execution time 6.218
+Accuracy: MaxError: 5.000000e-05 | MAE: 1.062988e-06 | RMSE: 1.988370e-06 --
+-- Compiling omp17 -- Execution time 6.247
+Accuracy: MaxError: 5.000000e-05 | MAE: 1.062988e-06 | RMSE: 1.988370e-06 --
+-- Compiling omp18 -- Execution time 6.199
+Accuracy: MaxError: 5.000000e-05 | MAE: 1.062988e-06 | RMSE: 1.988370e-06 --
+-- Compiling omp19 -- Execution time 6.213
