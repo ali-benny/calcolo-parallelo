@@ -262,3 +262,75 @@ Accuracy: MaxError: 5.800000e-05 | MAE: 2.191064e-05 | RMSE: 2.713678e-05 --
 -- Compiling omp48 -- Execution time 2.420
 Accuracy: MaxError: 5.800000e-05 | MAE: 2.190869e-05 | RMSE: 2.713426e-05 --
 -- Compiling omp49 -- Execution time 1.777
+
+-----* Test omp with 1 threads completed *-----
+Accuracy: MaxError: 5.800000e-05 | MAE: 2.190869e-05 | RMSE: 2.713426e-05 --
+-- Compiling omp10 -- correlogram-OMP.c: In function ‘autocorrelate’:
+correlogram-OMP.c:156:19: error: ‘centered’ undeclared (first use in this function)
+  156 |             ac += centered[i] * centered[i + h];
+      |                   ^~~~~~~~
+correlogram-OMP.c:156:19: note: each undeclared identifier is reported only once for each function it appears in
+/var/spool/slurmd/job72994/slurm_script: line 37: ./correlogramOut: No such file or directory
+Accuracy: MaxError: 5.800000e-05 | MAE: 2.190869e-05 | RMSE: 2.713426e-05 --
+-- Compiling omp11 -- correlogram-OMP.c: In function ‘autocorrelate’:
+correlogram-OMP.c:156:19: error: ‘centered’ undeclared (first use in this function)
+  156 |             ac += centered[i] * centered[i + h];
+      |                   ^~~~~~~~
+correlogram-OMP.c:156:19: note: each undeclared identifier is reported only once for each function it appears in
+/var/spool/slurmd/job72995/slurm_script: line 37: ./correlogramOut: No such file or directory
+Accuracy: MaxError: 5.800000e-05 | MAE: 2.190869e-05 | RMSE: 2.713426e-05 --
+-- Compiling omp12 -- correlogram-OMP.c: In function ‘autocorrelate’:
+correlogram-OMP.c:156:19: error: ‘centered’ undeclared (first use in this function)
+  156 |             ac += centered[i] * centered[i + h];
+      |                   ^~~~~~~~
+correlogram-OMP.c:156:19: note: each undeclared identifier is reported only once for each function it appears in
+/var/spool/slurmd/job72997/slurm_script: line 37: ./correlogramOut: No such file or directory
+Accuracy: MaxError: 5.800000e-05 | MAE: 2.190869e-05 | RMSE: 2.713426e-05 --
+-- Compiling omp13 -- correlogram-OMP.c: In function ‘autocorrelate’:
+correlogram-OMP.c:156:19: error: ‘centered’ undeclared (first use in this function)
+  156 |             ac += centered[i] * centered[i + h];
+      |                   ^~~~~~~~
+correlogram-OMP.c:156:19: note: each undeclared identifier is reported only once for each function it appears in
+/var/spool/slurmd/job72998/slurm_script: line 37: ./correlogramOut: No such file or directory
+Accuracy: MaxError: 5.800000e-05 | MAE: 2.190869e-05 | RMSE: 2.713426e-05 --
+-- Compiling omp14 -- correlogram-OMP.c: In function ‘autocorrelate’:
+correlogram-OMP.c:156:19: error: ‘centered’ undeclared (first use in this function)
+  156 |             ac += centered[i] * centered[i + h];
+      |                   ^~~~~~~~
+correlogram-OMP.c:156:19: note: each undeclared identifier is reported only once for each function it appears in
+/var/spool/slurmd/job72999/slurm_script: line 37: ./correlogramOut: No such file or directory
+Accuracy: MaxError: 5.800000e-05 | MAE: 2.190869e-05 | RMSE: 2.713426e-05 --
+-- Compiling omp15 -- correlogram-OMP.c: In function ‘autocorrelate’:
+correlogram-OMP.c:156:19: error: ‘centered’ undeclared (first use in this function)
+  156 |             ac += centered[i] * centered[i + h];
+      |                   ^~~~~~~~
+correlogram-OMP.c:156:19: note: each undeclared identifier is reported only once for each function it appears in
+/var/spool/slurmd/job73001/slurm_script: line 37: ./correlogramOut: No such file or directory
+Accuracy: MaxError: 5.800000e-05 | MAE: 2.190869e-05 | RMSE: 2.713426e-05 --
+-- Compiling omp16 -- correlogram-OMP.c: In function ‘autocorrelate’:
+correlogram-OMP.c:156:19: error: ‘centered’ undeclared (first use in this function)
+  156 |             ac += centered[i] * centered[i + h];
+      |                   ^~~~~~~~
+correlogram-OMP.c:156:19: note: each undeclared identifier is reported only once for each function it appears in
+/var/spool/slurmd/job73003/slurm_script: line 37: ./correlogramOut: No such file or directory
+Accuracy: MaxError: 5.800000e-05 | MAE: 2.190869e-05 | RMSE: 2.713426e-05 --
+-- Compiling omp17 -- correlogram-OMP.c: In function ‘autocorrelate’:
+correlogram-OMP.c:156:19: error: ‘centered’ undeclared (first use in this function)
+  156 |             ac += centered[i] * centered[i + h];
+      |                   ^~~~~~~~
+correlogram-OMP.c:156:19: note: each undeclared identifier is reported only once for each function it appears in
+/var/spool/slurmd/job73004/slurm_script: line 37: ./correlogramOut: No such file or directory
+Accuracy: MaxError: 5.800000e-05 | MAE: 2.190869e-05 | RMSE: 2.713426e-05 --
+-- Compiling omp18 -- correlogram-OMP.c: In function ‘autocorrelate’:
+correlogram-OMP.c:156:19: error: ‘centered’ undeclared (first use in this function)
+  156 |             ac += centered[i] * centered[i + h];
+      |                   ^~~~~~~~
+correlogram-OMP.c:156:19: note: each undeclared identifier is reported only once for each function it appears in
+/var/spool/slurmd/job73005/slurm_script: line 37: ./correlogramOut: No such file or directory
+Accuracy: MaxError: 5.800000e-05 | MAE: 2.190869e-05 | RMSE: 2.713426e-05 --
+-- Compiling omp19 -- correlogram-OMP.c: In function ‘autocorrelate’:
+correlogram-OMP.c:156:19: error: ‘centered’ undeclared (first use in this function)
+  156 |             ac += centered[i] * centered[i + h];
+      |                   ^~~~~~~~
+correlogram-OMP.c:156:19: note: each undeclared identifier is reported only once for each function it appears in
+/var/spool/slurmd/job73006/slurm_script: line 37: ./correlogramOut: No such file or directory
