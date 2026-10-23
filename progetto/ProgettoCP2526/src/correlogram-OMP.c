@@ -87,31 +87,31 @@ void autocorrelate( void )
     mean /= nvalues;
 
     /* Compute the variance. */
-//     float var = 0.0f;
-// #pragma omp parallel for reduction(+:var)
-//     for (int i=0; i<nvalues; i++) {
-//         var += (signal[i] - mean)*(signal[i] - mean) / nvalues;
-//     }
+    float var = 0.0f;
+#pragma omp parallel for reduction(+:var)
+    for (int i=0; i<nvalues; i++) {
+        var += (signal[i] - mean)*(signal[i] - mean) / nvalues;
+    }
 
     /* Compute the lag-h autocorrelation. */
 
     // -- v1 --
-//     float ac;
-// #pragma omp parallel shared(ac, signal, mean, var, coef, nvalues, maxshifts)
-//     for (int h=0; h<maxshifts; h++) {
-// #pragma omp single
-// {
-//         ac = 0.0f; /* autocovariance */
-// }
-// #pragma omp for reduction(+:ac)
-//         for (int i=0; i < nvalues; i++) {
-//             ac += (signal[i] - mean)*(signal[(i+h)%nvalues] - mean) / nvalues;
-//         }
-// #pragma omp single
-// {
-//         coef[h] = ac / var;
-// }
-//     }
+    float ac;
+#pragma omp parallel shared(ac, signal, mean, var, coef, nvalues, maxshifts)
+    for (int h=0; h<maxshifts; h++) {
+#pragma omp single
+{
+        ac = 0.0f; /* autocovariance */
+}
+#pragma omp for reduction(+:ac)
+        for (int i=0; i < nvalues; i++) {
+            ac += (signal[i] - mean)*(signal[(i+h)%nvalues] - mean) / nvalues;
+        }
+#pragma omp single
+{
+        coef[h] = ac / var;
+}
+    }
 
     // -- v2 --
 // #pragma omp parallel for schedule(static)
@@ -165,43 +165,43 @@ void autocorrelate( void )
 //         for (int i = 0; i < limit; i++) {
 //             ac += centered[i] * centered[i + h];
 //         }
-// 
+
 //         /* Ciclo 2: parte con wrap-around */
 //         for (int i = limit; i < nvalues; i++) {
 //             ac += centered[i] * centered[i + h - nvalues];
 //         }
-// 
+
 //         coef[h] = (ac / nvalues) / var;
 //     }
 //     free(centered);
 
     // -- v5 --
-    float var = 0.0f;
-#pragma omp parallel for reduction(+:var)
-    for (int i = 0; i < nvalues; i++) {
-        signal[i] -= mean;               /* Modifica in-place del segnale */
-        var += signal[i] * signal[i];
-    }
-    var /= nvalues;
+//     float var = 0.0f;
+// #pragma omp parallel for reduction(+:var)
+//     for (int i = 0; i < nvalues; i++) {
+//         signal[i] -= mean;               /* Modifica in-place del segnale */
+//         var += signal[i] * signal[i];
+//     }
+//     var /= nvalues;
 
-    /* 3. Calcolo dell'autocorrelazione circolare senza branch e senza extra malloc */
-#pragma omp parallel for schedule(static)
-    for (int h = 0; h < maxshifts; h++) {
-        float ac = 0.0f;
-        int limit = nvalues - h;
+//     /* 3. Calcolo dell'autocorrelazione circolare senza branch e senza extra malloc */
+// #pragma omp parallel for schedule(static)
+//     for (int h = 0; h < maxshifts; h++) {
+//         float ac = 0.0f;
+//         int limit = nvalues - h;
 
-        /* Primo ciclo: indici da i+h non superano nvalues */
-        for (int i = 0; i < limit; i++) {
-            ac += signal[i] * signal[i + h];
-        }
+//         /* Primo ciclo: indici da i+h non superano nvalues */
+//         for (int i = 0; i < limit; i++) {
+//             ac += signal[i] * signal[i + h];
+//         }
 
-        /* Secondo ciclo: gestisce il wrap-around circolare (da i+h-nvalues) */
-        for (int i = limit; i < nvalues; i++) {
-            ac += signal[i] * signal[i + h - nvalues];
-        }
+//         /* Secondo ciclo: gestisce il wrap-around circolare (da i+h-nvalues) */
+//         for (int i = limit; i < nvalues; i++) {
+//             ac += signal[i] * signal[i + h - nvalues];
+//         }
 
-        coef[h] = (ac / nvalues) / var;
-    }
+//         coef[h] = (ac / nvalues) / var;
+//     }
 }
 
 /**
