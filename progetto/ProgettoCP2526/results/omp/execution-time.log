@@ -263,7 +263,7 @@ Accuracy: MaxError: 5.800000e-05 | MAE: 2.190283e-05 | RMSE: 2.712627e-05 --
 Accuracy: MaxError: 5.800000e-05 | MAE: 2.190869e-05 | RMSE: 2.713417e-05 --
 -- Compiling omp49 -- Execution time 1.804
 
------* Test omp with 1 threads completed *-----
+-----* Test omp with 1 threads completed > v2 *-----
 Accuracy: MaxError: 5.000000e-05 | MAE: 1.062988e-06 | RMSE: 1.988370e-06 --
 -- Compiling omp10 -- Execution time 6.248
 Accuracy: MaxError: 5.000000e-05 | MAE: 1.062988e-06 | RMSE: 1.988370e-06 --
@@ -285,7 +285,7 @@ Accuracy: MaxError: 5.000000e-05 | MAE: 1.062988e-06 | RMSE: 1.988370e-06 --
 Accuracy: MaxError: 5.000000e-05 | MAE: 1.062988e-06 | RMSE: 1.988370e-06 --
 -- Compiling omp19 -- Execution time 6.186
 
------* Test omp with 2 threads completed *-----
+-----* Test omp with 2 threads completed > v2 *-----
 Accuracy: MaxError: 3.060000e-04 | MAE: 1.658105e-05 | RMSE: 2.149194e-05 --
 -- Compiling omp20 -- Execution time 3.125
 Accuracy: MaxError: 3.060000e-04 | MAE: 1.658105e-05 | RMSE: 2.149194e-05 --
@@ -307,7 +307,7 @@ Accuracy: MaxError: 3.060000e-04 | MAE: 1.658105e-05 | RMSE: 2.149194e-05 --
 Accuracy: MaxError: 3.060000e-04 | MAE: 1.658105e-05 | RMSE: 2.149194e-05 --
 -- Compiling omp29 -- Execution time 3.163
 
------* Test omp with 3 threads completed *-----
+-----* Test omp with 3 threads completed > v2 *-----
 Accuracy: MaxError: 3.730000e-04 | MAE: 2.092041e-05 | RMSE: 2.700513e-05 --
 -- Compiling omp30 -- Execution time 2.097
 Accuracy: MaxError: 3.730000e-04 | MAE: 2.092041e-05 | RMSE: 2.700513e-05 --
@@ -329,7 +329,7 @@ Accuracy: MaxError: 3.730000e-04 | MAE: 2.092041e-05 | RMSE: 2.700513e-05 --
 Accuracy: MaxError: 3.730000e-04 | MAE: 2.092041e-05 | RMSE: 2.700513e-05 --
 -- Compiling omp39 -- Execution time 2.079
 
------* Test omp with 4 threads completed *-----
+-----* Test omp with 4 threads completed > v2 *-----
 Accuracy: MaxError: 3.910000e-04 | MAE: 2.209082e-05 | RMSE: 2.849676e-05 --
 -- Compiling omp40 -- Execution time 1.749
 Accuracy: MaxError: 3.910000e-04 | MAE: 2.209082e-05 | RMSE: 2.849676e-05 --
@@ -350,3 +350,25 @@ Accuracy: MaxError: 3.910000e-04 | MAE: 2.209082e-05 | RMSE: 2.849676e-05 --
 -- Compiling omp48 -- Execution time 1.753
 Accuracy: MaxError: 3.910000e-04 | MAE: 2.209375e-05 | RMSE: 2.849906e-05 --
 -- Compiling omp49 -- Execution time 1.705
+
+-----* Test omp with 1 threads completed *-----
+Accuracy: MaxError: 0.000000e+00 | MAE: 0.000000e+00 | RMSE: 0.000000e+00 --
+-- Compiling omp10 -- Execution time 8.922
+Accuracy: MaxError: 0.000000e+00 | MAE: 0.000000e+00 | RMSE: 0.000000e+00 --
+-- Compiling omp11 -- Execution time 8.912
+Accuracy: MaxError: 0.000000e+00 | MAE: 0.000000e+00 | RMSE: 0.000000e+00 --
+-- Compiling omp12 -- Execution time 8.921
+Accuracy: MaxError: 0.000000e+00 | MAE: 0.000000e+00 | RMSE: 0.000000e+00 --
+-- Compiling omp13 -- Execution time 8.935
+Accuracy: MaxError: 0.000000e+00 | MAE: 0.000000e+00 | RMSE: 0.000000e+00 --
+-- Compiling omp14 -- Execution time 8.904
+Accuracy: MaxError: 0.000000e+00 | MAE: 0.000000e+00 | RMSE: 0.000000e+00 --
+-- Compiling omp15 -- Execution time 8.980
+Accuracy: MaxError: 0.000000e+00 | MAE: 0.000000e+00 | RMSE: 0.000000e+00 --
+-- Compiling omp16 -- Execution time 8.940
+Accuracy: MaxError: 0.000000e+00 | MAE: 0.000000e+00 | RMSE: 0.000000e+00 --
+-- Compiling omp17 -- Execution time 8.924
+Accuracy: MaxError: 0.000000e+00 | MAE: 0.000000e+00 | RMSE: 0.000000e+00 --
+-- Compiling omp18 -- Execution time 8.935
+Accuracy: MaxError: 0.000000e+00 | MAE: 0.000000e+00 | RMSE: 0.000000e+00 --
+-- Compiling omp19 -- Execution time 8.952
