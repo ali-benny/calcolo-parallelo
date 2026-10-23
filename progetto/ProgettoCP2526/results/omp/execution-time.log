@@ -87,7 +87,7 @@ Accuracy: MaxError: 3.910000e-04 | MAE: 2.206641e-05 | RMSE: 2.846712e-05 --
 Accuracy: MaxError: 3.910000e-04 | MAE: 2.206641e-05 | RMSE: 2.846712e-05 --
 -- Compiling omp49 -- Execution time 1.765
 
------* Test omp with 1 threads completed *-----
+-----* Test omp with 1 threads completed > v4 *-----
 Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
 -- Compiling omp10 -- Execution time 5.144
 Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
@@ -109,7 +109,7 @@ Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
 Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
 -- Compiling omp19 -- Execution time 5.136
 
------* Test omp with 2 threads completed *-----
+-----* Test omp with 2 threads completed > v4 *-----
 Accuracy: MaxError: 2.900000e-04 | MAE: 1.555518e-05 | RMSE: 2.019300e-05 --
 -- Compiling omp20 -- Execution time 2.704
 Accuracy: MaxError: 2.900000e-04 | MAE: 1.555518e-05 | RMSE: 2.019300e-05 --
@@ -130,3 +130,23 @@ Accuracy: MaxError: 2.900000e-04 | MAE: 1.555518e-05 | RMSE: 2.019300e-05 --
 -- Compiling omp28 -- Execution time 2.573
 Accuracy: MaxError: 2.900000e-04 | MAE: 1.555518e-05 | RMSE: 2.019300e-05 --
 -- Compiling omp29 -- Execution time 2.566
+
+-----* Test omp with 3 threads completed > v4 *-----
+Accuracy: MaxError: 3.800000e-04 | MAE: 2.135400e-05 | RMSE: 2.755454e-05 --
+-- Compiling omp30 -- Execution time 1.751
+Accuracy: MaxError: 3.800000e-04 | MAE: 2.135400e-05 | RMSE: 2.755454e-05 --
+-- Compiling omp31 -- Execution time 1.774
+Accuracy: MaxError: 3.800000e-04 | MAE: 2.135400e-05 | RMSE: 2.755454e-05 --
+-- Compiling omp32 -- Execution time 1.719
+Accuracy: MaxError: 3.800000e-04 | MAE: 2.135400e-05 | RMSE: 2.755454e-05 --
+-- Compiling omp33 -- Execution time 1.739
+Accuracy: MaxError: 3.800000e-04 | MAE: 2.135400e-05 | RMSE: 2.755454e-05 --
+-- Compiling omp34 -- Execution time 1.845
+Accuracy: MaxError: 3.800000e-04 | MAE: 2.135400e-05 | RMSE: 2.755454e-05 --
+-- Compiling omp35 -- Execution time 1.739
+Accuracy: MaxError: 3.800000e-04 | MAE: 2.135400e-05 | RMSE: 2.755454e-05 --
+-- Compiling omp36 -- Execution time 1.713
+Accuracy: MaxError: 3.800000e-04 | MAE: 2.135400e-05 | RMSE: 2.755454e-05 --
+-- Compiling omp37 -- Execution time 1.740
+Accuracy: MaxError: 3.800000e-04 | MAE: 2.135400e-05 | RMSE: 2.755454e-05 --
+-- Compiling omp39 -- Execution time 1.721
