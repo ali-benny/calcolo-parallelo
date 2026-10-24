@@ -66,3 +66,15 @@ Accuracy: MaxError: 0.000000e+00 | MAE: 0.000000e+00 | RMSE: 0.000000e+00 --
 Accuracy: MaxError: 0.000000e+00 | MAE: 0.000000e+00 | RMSE: 0.000000e+00 --
 Accuracy: MaxError: 0.000000e+00 | MAE: 0.000000e+00 | RMSE: 0.000000e+00 --
 Accuracy: MaxError: 0.000000e+00 | MAE: 0.000000e+00 | RMSE: 0.000000e+00 --
+
+-----* Test mpi with 16 threads completed *-----
+Accuracy: MaxError: 0.000000e+00 | MAE: 0.000000e+00 | RMSE: 0.000000e+00 --
+Accuracy: MaxError: 0.000000e+00 | MAE: 0.000000e+00 | RMSE: 0.000000e+00 --
+Accuracy: MaxError: 0.000000e+00 | MAE: 0.000000e+00 | RMSE: 0.000000e+00 --
+Accuracy: MaxError: 0.000000e+00 | MAE: 0.000000e+00 | RMSE: 0.000000e+00 --
+Accuracy: MaxError: 0.000000e+00 | MAE: 0.000000e+00 | RMSE: 0.000000e+00 --
+Accuracy: MaxError: 0.000000e+00 | MAE: 0.000000e+00 | RMSE: 0.000000e+00 --
+Accuracy: MaxError: 0.000000e+00 | MAE: 0.000000e+00 | RMSE: 0.000000e+00 --
+Accuracy: MaxError: 0.000000e+00 | MAE: 0.000000e+00 | RMSE: 0.000000e+00 --
+Accuracy: MaxError: 0.000000e+00 | MAE: 0.000000e+00 | RMSE: 0.000000e+00 --
+Accuracy: MaxError: 0.000000e+00 | MAE: 0.000000e+00 | RMSE: 0.000000e+00 --
