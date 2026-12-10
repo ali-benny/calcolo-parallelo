@@ -84,11 +84,13 @@ void read_signal(FILE *f)
  */
 void autocorrelate( void )
 {
-    coef = (float*)malloc(maxshifts * sizeof(*coef));
-    // assert(coef != NULL);
-    if (coef == NULL)
-        MPI_Abort(MPI_COMM_WORLD, EXIT_FAILURE);
-    
+    if (rank == 0){
+        coef = (float*)malloc(maxshifts * sizeof(*coef));
+        // assert(coef != NULL);
+        if (coef == NULL)
+            MPI_Abort(MPI_COMM_WORLD, EXIT_FAILURE);
+    }
+
     /* Compute the mean. */
     float mean = 0.0f;
     for (int i=0; i<nvalues; i++) {
@@ -103,36 +105,43 @@ void autocorrelate( void )
     }
 
     /* Compute the lag-h autocorrelation. */
-    int local_shifts = maxshifts / size;
-    int h_start = rank * local_shifts;
-    int h_end = (rank == size - 1) ? maxshifts : h_start + local_shifts;
     int *recvcounts = (int*)malloc(size * sizeof(int));
+    if (recvcounts == NULL)
+        MPI_Abort(MPI_COMM_WORLD, EXIT_FAILURE);
     int *displs = (int*)malloc(size * sizeof(int));
+    if (displs == NULL)
+        MPI_Abort(MPI_COMM_WORLD, EXIT_FAILURE);
 
+    for (int k = 0; k < size; k++) {
+        recvcounts[k] = maxshifts / size;
+        recvcounts[k] += k < maxshifts % size ? 1 : 0; // distribute the remainder
+        displs[k] = (k == 0) ? 0 : displs[k-1] + recvcounts[k-1];
+    }
+    int local_shifts = recvcounts[rank];
+    int h_start = displs[rank];
+    float *local_coef = (float*)malloc(local_shifts * sizeof(float));  /* partial coef with results for a rank [0, local_shifts) */
+    if (local_coef == NULL && local_shifts > 0)     // malloc(0) can return NULL, but we don't want to abort in that case
+        MPI_Abort(MPI_COMM_WORLD, EXIT_FAILURE);
     // for (int h=0; h<maxshifts; h++) {
-    for (int h = h_start; h < h_end; h++) { 
+    for (int j = 0; j < local_shifts; j++) { 
         float ac = 0.0f; /* autocovariance */
+        int h = h_start + j;
         for (int i=0; i < nvalues; i++) {
             int idx = i + h;
             if (idx >= nvalues) idx -= nvalues;
             ac += (signal[i] - mean)*(signal[idx] - mean) / nvalues;
             // ac += (signal[i] - mean)*(signal[(i+h)%nvalues] - mean) / nvalues;  // todo: meglio togliere la % è molto costosa
         }
-        coef[h] = ac / var;
+        local_coef[j] = ac / var;
+        // coef[h] = ac / var;
     }
 
-    for (int k = 0; k < size; k++) {
-        int k_start = k * local_shifts;
-        int k_end = (k == size - 1) ? maxshifts : k_start + local_shifts;
-        recvcounts[k] = k_end - k_start;
-        displs[k] = k_start;
-    }
-    int my_count = h_end - h_start;
     // int MPI_Gatherv(const void *sendbuf, int sendcount, MPI_Datatype sendtype,
     //             void *recvbuf, const int recvcounts[], const int displs[],
     //             MPI_Datatype recvtype, int root, MPI_Comm comm);
-    MPI_Gatherv(coef + h_start, my_count, MPI_FLOAT, coef, recvcounts, displs, MPI_FLOAT, 0, MPI_COMM_WORLD);
+    MPI_Gatherv(local_coef, local_shifts, MPI_FLOAT, coef, recvcounts, displs, MPI_FLOAT, 0, MPI_COMM_WORLD);
 
+    free(local_coef);
     free(recvcounts);
     free(displs);
 }
@@ -158,7 +167,6 @@ int main( int argc, char *argv[] )
 
     if (argc < 2 || argc > 4) {
         fprintf(stderr, "Usage: %s input_file [output_file [max_shifts]]\n", argv[0]);
-        // return EXIT_FAILURE; // todo: mettere MPI_Abort è meglio non si sa mai
         MPI_Abort(MPI_COMM_WORLD, EXIT_FAILURE);
     }
 
@@ -168,44 +176,56 @@ int main( int argc, char *argv[] )
 
     if (argc > 3) {
         maxshifts = atoi(argv[3]);
+        if (maxshifts <= 0) {
+            fprintf(stderr, "FATAL: max_shifts must be a positive integer\n");
+            MPI_Abort(MPI_COMM_WORLD, EXIT_FAILURE);
+        }
     }
 
     if(rank == 0) {
         if ((inputf = fopen(argv[1], "r")) == NULL) {
             fprintf(stderr, "FATAL: can not open \"%s\"\n", argv[1]);
-            // return EXIT_FAILURE; // todo: mettere MPI_Abort è meglio non si sa mai
             MPI_Abort(MPI_COMM_WORLD, EXIT_FAILURE);
         }
 
         if ((outputf = fopen(outputf_name, "w")) == NULL) {
             fprintf(stderr, "FATAL: can not create \"%s\"", outputf_name);
-            // return EXIT_FAILURE; // todo: mettere MPI_Abort è meglio non si sa mai
             MPI_Abort(MPI_COMM_WORLD, EXIT_FAILURE);
         }
         read_signal(inputf);
     }
+
     MPI_Bcast(&nvalues, 1, MPI_INT, 0, MPI_COMM_WORLD);
+
+    if (maxshifts <= 0 || maxshifts > nvalues) {
+        fprintf(stderr, "FATAL: max_shifts must be a positive integer\n");
+        MPI_Abort(MPI_COMM_WORLD, EXIT_FAILURE);
+    }
 
     if(rank != 0) {
         signal = (float*)malloc(nvalues * sizeof(*signal));
         if (signal == NULL)
             MPI_Abort(MPI_COMM_WORLD, EXIT_FAILURE);
     }
-    MPI_Bcast(signal, nvalues, MPI_FLOAT, 0, MPI_COMM_WORLD);
 
+    MPI_Bcast(signal, nvalues, MPI_FLOAT, 0, MPI_COMM_WORLD);
     
     double tstart, elapsed; 
-    if (rank == 0) tstart = hpc_gettime();
+    MPI_Barrier(MPI_COMM_WORLD);
+    tstart = hpc_gettime();
+
     autocorrelate();
+    double local_elapsed = hpc_gettime() - tstart;
+    MPI_Reduce(&local_elapsed, &elapsed, 1, MPI_DOUBLE, MPI_MAX, 0, MPI_COMM_WORLD);
+
     if (rank == 0) {
-        elapsed = hpc_gettime() - tstart;
         printf("Execution time %.3f\n", elapsed);
         store(outputf);
         fclose(inputf);
         fclose(outputf);
+        free(coef);
     }
     free(signal);
-    free(coef);
     
     MPI_Finalize();
         
