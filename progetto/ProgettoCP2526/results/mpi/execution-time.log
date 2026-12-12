@@ -1,32 +1,32 @@
 
 -----* Test mpi with 1 threads completed *-----
 Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
--- Compiling mpi10 -- Execution time 1.339
-Processes 4
+-- Compiling mpi10 -- Execution time 5.132
+Processes 1
 Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
--- Compiling mpi11 -- Execution time 1.361
-Processes 4
+-- Compiling mpi11 -- Execution time 5.098
+Processes 1
 Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
--- Compiling mpi12 -- Execution time 1.374
-Processes 4
+-- Compiling mpi12 -- Execution time 5.087
+Processes 1
 Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
--- Compiling mpi13 -- Execution time 1.373
-Processes 4
+-- Compiling mpi13 -- Execution time 5.180
+Processes 1
 Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
--- Compiling mpi14 -- Execution time 1.343
-Processes 4
+-- Compiling mpi14 -- Execution time 5.093
+Processes 1
 Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
--- Compiling mpi15 -- Execution time 1.398
-Processes 4
+-- Compiling mpi15 -- Execution time 5.144
+Processes 1
 Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
--- Compiling mpi16 -- Execution time 1.385
-Processes 4
+-- Compiling mpi16 -- Execution time 5.090
+Processes 1
 Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
--- Compiling mpi17 -- Execution time 1.377
-Processes 4
+-- Compiling mpi17 -- Execution time 5.093
+Processes 1
 Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
--- Compiling mpi18 -- Execution time 1.362
-Processes 4
+-- Compiling mpi18 -- Execution time 5.094
+Processes 1
 Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
--- Compiling mpi19 -- Execution time 1.369
-Processes 4
+-- Compiling mpi19 -- Execution time 5.091
+Processes 1
