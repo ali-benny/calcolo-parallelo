@@ -1,132 +1,1172 @@
 
------* Test mpi with 1 threads completed *-----
-Accuracy: MaxError: 0.000000e+00 | MAE: 0.000000e+00 | RMSE: 0.000000e+00 --
--- Compiling mpi20 -- Execution time 7.155
-Accuracy: MaxError: 0.000000e+00 | MAE: 0.000000e+00 | RMSE: 0.000000e+00 --
--- Compiling mpi21 -- Execution time 7.320
-Accuracy: MaxError: 0.000000e+00 | MAE: 0.000000e+00 | RMSE: 0.000000e+00 --
--- Compiling mpi22 -- Execution time 7.151
-Accuracy: MaxError: 0.000000e+00 | MAE: 0.000000e+00 | RMSE: 0.000000e+00 --
--- Compiling mpi23 -- Execution time 7.133
-Accuracy: MaxError: 0.000000e+00 | MAE: 0.000000e+00 | RMSE: 0.000000e+00 --
--- Compiling mpi24 -- Execution time 7.122
-Accuracy: MaxError: 0.000000e+00 | MAE: 0.000000e+00 | RMSE: 0.000000e+00 --
--- Compiling mpi25 -- Execution time 7.143
-Accuracy: MaxError: 0.000000e+00 | MAE: 0.000000e+00 | RMSE: 0.000000e+00 --
--- Compiling mpi26 -- Execution time 7.179
-Accuracy: MaxError: 0.000000e+00 | MAE: 0.000000e+00 | RMSE: 0.000000e+00 --
--- Compiling mpi27 -- Execution time 7.232
-Accuracy: MaxError: 0.000000e+00 | MAE: 0.000000e+00 | RMSE: 0.000000e+00 --
--- Compiling mpi28 -- Execution time 7.130
-Accuracy: MaxError: 0.000000e+00 | MAE: 0.000000e+00 | RMSE: 0.000000e+00 --
--- Compiling mpi29 -- Execution time 7.102
-
------* Test mpi with 2 threads completed *-----
-Accuracy: MaxError: 0.000000e+00 | MAE: 0.000000e+00 | RMSE: 0.000000e+00 --
--- Compiling mpi20 -- Execution time 3.570
-Accuracy: MaxError: 0.000000e+00 | MAE: 0.000000e+00 | RMSE: 0.000000e+00 --
--- Compiling mpi21 -- Execution time 3.601
-Accuracy: MaxError: 0.000000e+00 | MAE: 0.000000e+00 | RMSE: 0.000000e+00 --
--- Compiling mpi22 -- Execution time 3.594
-Accuracy: MaxError: 0.000000e+00 | MAE: 0.000000e+00 | RMSE: 0.000000e+00 --
--- Compiling mpi23 -- Execution time 3.595
-Accuracy: MaxError: 0.000000e+00 | MAE: 0.000000e+00 | RMSE: 0.000000e+00 --
--- Compiling mpi24 -- Execution time 3.608
-Accuracy: MaxError: 0.000000e+00 | MAE: 0.000000e+00 | RMSE: 0.000000e+00 --
--- Compiling mpi25 -- Execution time 3.658
-Accuracy: MaxError: 0.000000e+00 | MAE: 0.000000e+00 | RMSE: 0.000000e+00 --
--- Compiling mpi26 -- Execution time 3.704
-Accuracy: MaxError: 0.000000e+00 | MAE: 0.000000e+00 | RMSE: 0.000000e+00 --
--- Compiling mpi27 -- Execution time 3.609
-Accuracy: MaxError: 0.000000e+00 | MAE: 0.000000e+00 | RMSE: 0.000000e+00 --
--- Compiling mpi28 -- Execution time 3.599
-Accuracy: MaxError: 0.000000e+00 | MAE: 0.000000e+00 | RMSE: 0.000000e+00 --
--- Compiling mpi29 -- Execution time 3.834
-
------* Test mpi with 4 threads completed *-----
-Accuracy: MaxError: 0.000000e+00 | MAE: 0.000000e+00 | RMSE: 0.000000e+00 --
--- Compiling mpi40 -- Execution time 2.082
-Accuracy: MaxError: 0.000000e+00 | MAE: 0.000000e+00 | RMSE: 0.000000e+00 --
--- Compiling mpi41 -- Execution time 2.067
-Accuracy: MaxError: 0.000000e+00 | MAE: 0.000000e+00 | RMSE: 0.000000e+00 --
--- Compiling mpi42 -- Execution time 2.059
-Accuracy: MaxError: 0.000000e+00 | MAE: 0.000000e+00 | RMSE: 0.000000e+00 --
--- Compiling mpi43 -- Execution time 1.988
-Accuracy: MaxError: 0.000000e+00 | MAE: 0.000000e+00 | RMSE: 0.000000e+00 --
--- Compiling mpi44 -- Execution time 2.103
-Accuracy: MaxError: 0.000000e+00 | MAE: 0.000000e+00 | RMSE: 0.000000e+00 --
--- Compiling mpi45 -- Execution time 1.951
-Accuracy: MaxError: 0.000000e+00 | MAE: 0.000000e+00 | RMSE: 0.000000e+00 --
--- Compiling mpi46 -- Execution time 2.088
-Accuracy: MaxError: 0.000000e+00 | MAE: 0.000000e+00 | RMSE: 0.000000e+00 --
--- Compiling mpi47 -- Execution time 2.108
-Accuracy: MaxError: 0.000000e+00 | MAE: 0.000000e+00 | RMSE: 0.000000e+00 --
--- Compiling mpi48 -- Execution time 2.122
-Accuracy: MaxError: 0.000000e+00 | MAE: 0.000000e+00 | RMSE: 0.000000e+00 --
--- Compiling mpi49 -- Execution time 2.103
-
 -----* Test mpi with 8 threads completed *-----
 Accuracy: MaxError: 0.000000e+00 | MAE: 0.000000e+00 | RMSE: 0.000000e+00 --
--- Compiling mpi80 -- Execution time 2.119
+-- Compiling mpi80 -- [ws2gpu1-ng:3547674:0:3547674] Caught signal 11 (Segmentation fault: address not mapped to object at address 0x7f540d3e41b4)
+[ws2gpu1-ng:3547675:0:3547675] Caught signal 11 (Segmentation fault: address not mapped to object at address 0x7f372f0c45c4)
+[ws2gpu1-ng:3547672:0:3547672] Caught signal 11 (Segmentation fault: address not mapped to object at address 0x7f01346dc5d4)
+[ws2gpu1-ng:3547673:0:3547673] Caught signal 11 (Segmentation fault: address not mapped to object at address 0x7fc6e4131824)
+==== backtrace (tid:3547673) ====
+==== backtrace (tid:3547672) ====
+ 0  /lib/x86_64-linux-gnu/libucs.so.0(ucs_handle_error+0x2bc) [0x7f06ce28864c]
+ 1  /lib/x86_64-linux-gnu/libucs.so.0(+0x3182f) [0x7f06ce28882f]
+ 2  /lib/x86_64-linux-gnu/libucs.so.0(+0x319fa) [0x7f06ce2889fa]
+ 3  /lib/x86_64-linux-gnu/libc.so.6(+0x3fd70) [0x7f06cdc4bd70]
+ 4  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_comm_create+0x2e6) [0x7f06cdf6be16]
+ 5  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_bcast_intra+0x3c) [0x7f06cdf5a3fc]
+ 6  /lib/x86_64-linux-gnu/libmpi.so.40(MPI_Bcast+0x140) [0x7f06cdea8d70]
+==== backtrace (tid:3547674) ====
+ 0  /lib/x86_64-linux-gnu/libucs.so.0(ucs_handle_error+0x2bc) [0x7f540166e64c]
+ 1  /lib/x86_64-linux-gnu/libucs.so.0(+0x3182f) [0x7f540166e82f]
+ 2  /lib/x86_64-linux-gnu/libucs.so.0(+0x319fa) [0x7f540166e9fa]
+ 3  /lib/x86_64-linux-gnu/libc.so.6(+0x3fd70) [0x7f5401a4bd70]
+ 4  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_comm_create+0x2e6) [0x7f5401d6be16]
+ 5  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_bcast_intra+0x3c) [0x7f5401d5a3fc]
+ 6  /lib/x86_64-linux-gnu/libmpi.so.40(MPI_Bcast+0x140) [0x7f5401ca8d70]
+ 7  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x1a95) [0x558a52feea95]
+ 8  /lib/x86_64-linux-gnu/libc.so.6(+0x29ca8) [0x7f5401a35ca8]
+ 9  /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x85) [0x7f5401a35d65]
+10  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x11a1) [0x558a52fee1a1]
+=================================
+ 7  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x1a95) [0x56122bea3a95]
+ 8  /lib/x86_64-linux-gnu/libc.so.6(+0x29ca8) [0x7f06cdc35ca8]
+ 9  /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x85) [0x7f06cdc35d65]
+10  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x11a1) [0x56122bea31a1]
+=================================
+==== backtrace (tid:3547675) ====
+ 0  /lib/x86_64-linux-gnu/libucs.so.0(ucs_handle_error+0x2bc) [0x7f30e510564c]
+ 1  /lib/x86_64-linux-gnu/libucs.so.0(+0x3182f) [0x7f30e510582f]
+ 2  /lib/x86_64-linux-gnu/libucs.so.0(+0x319fa) [0x7f30e51059fa]
+ 3  /lib/x86_64-linux-gnu/libc.so.6(+0x3fd70) [0x7f30e4a4bd70]
+ 4  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_comm_create+0x2e6) [0x7f30e4d6be16]
+ 5  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_bcast_intra+0x3c) [0x7f30e4d5a3fc]
+ 6  /lib/x86_64-linux-gnu/libmpi.so.40(MPI_Bcast+0x140) [0x7f30e4ca8d70]
+ 7  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x1a95) [0x55d3547b8a95]
+ 8  /lib/x86_64-linux-gnu/libc.so.6(+0x29ca8) [0x7f30e4a35ca8]
+ 9  /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x85) [0x7f30e4a35d65]
+10  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x11a1) [0x55d3547b81a1]
+=================================
+ 0  /lib/x86_64-linux-gnu/libucs.so.0(ucs_handle_error+0x2bc) [0x7fc1204e664c]
+ 1  /lib/x86_64-linux-gnu/libucs.so.0(+0x3182f) [0x7fc1204e682f]
+ 2  /lib/x86_64-linux-gnu/libucs.so.0(+0x319fa) [0x7fc1204e69fa]
+ 3  /lib/x86_64-linux-gnu/libc.so.6(+0x3fd70) [0x7fc11fe4bd70]
+ 4  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_comm_create+0x2e6) [0x7fc12016be16]
+ 5  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_bcast_intra+0x3c) [0x7fc12015a3fc]
+ 6  /lib/x86_64-linux-gnu/libmpi.so.40(MPI_Bcast+0x140) [0x7fc1200a8d70]
+ 7  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x1a95) [0x5650c6650a95]
+ 8  /lib/x86_64-linux-gnu/libc.so.6(+0x29ca8) [0x7fc11fe35ca8]
+ 9  /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x85) [0x7fc11fe35d65]
+10  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x11a1) [0x5650c66501a1]
+=================================
+srun: error: ws2gpu1-ng.cs.unibo.it: tasks 4-7: Segmentation fault
+[ws1gpu2-ng:3522715:0:3522715] Caught signal 11 (Segmentation fault: address not mapped to object at address 0x7f02385d3b03)
+[ws1gpu2-ng:3522714:0:3522714] Caught signal 11 (Segmentation fault: address not mapped to object at address 0x7f02045efe53)
+[ws1gpu2-ng:3522716:0:3522716] Caught signal 11 (Segmentation fault: address not mapped to object at address 0x7fa9bee5fb11)
+[ws1gpu2-ng:3522717:0:3522717] Caught signal 11 (Segmentation fault: address not mapped to object at address 0x7faf8a86bad1)
+==== backtrace (tid:3522715) ====
+ 0  /lib/x86_64-linux-gnu/libucs.so.0(ucs_handle_error+0x2bc) [0x7f05d2c4664c]
+ 1  /lib/x86_64-linux-gnu/libucs.so.0(+0x3182f) [0x7f05d2c4682f]
+ 2  /lib/x86_64-linux-gnu/libucs.so.0(+0x319fa) [0x7f05d2c469fa]
+ 3  /lib/x86_64-linux-gnu/libc.so.6(+0x3fd70) [0x7f05d264bd70]
+ 4  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_comm_create+0x2e6) [0x7f05d296be16]
+==== backtrace (tid:3522717) ====
+ 5  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_bcast_intra+0x3c) [0x7f05d295a3fc]
+ 6  /lib/x86_64-linux-gnu/libmpi.so.40(MPI_Bcast+0x140) [0x7f05d28a8d70]
+ 7  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x1a95) [0x5652e820ea95]
+ 8  /lib/x86_64-linux-gnu/libc.so.6(+0x29ca8) [0x7f05d2635ca8]
+ 9  /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x85) [0x7f05d2635d65]
+10  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x11a1) [0x5652e820e1a1]
+=================================
+==== backtrace (tid:3522716) ====
+ 0  /lib/x86_64-linux-gnu/libucs.so.0(ucs_handle_error+0x2bc) [0x7fae4ca6e64c]
+ 1  /lib/x86_64-linux-gnu/libucs.so.0(+0x3182f) [0x7fae4ca6e82f]
+ 2  /lib/x86_64-linux-gnu/libucs.so.0(+0x319fa) [0x7fae4ca6e9fa]
+ 3  /lib/x86_64-linux-gnu/libc.so.6(+0x3fd70) [0x7fae4ce4bd70]
+ 4  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_comm_create+0x2e6) [0x7fae4d16be16]
+ 5  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_bcast_intra+0x3c) [0x7fae4d15a3fc]
+ 6  /lib/x86_64-linux-gnu/libmpi.so.40(MPI_Bcast+0x140) [0x7fae4d0a8d70]
+ 7  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x1a95) [0x560e297e4a95]
+ 8  /lib/x86_64-linux-gnu/libc.so.6(+0x29ca8) [0x7fae4ce35ca8]
+ 9  /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x85) [0x7fae4ce35d65]
+10  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x11a1) [0x560e297e41a1]
+==== backtrace (tid:3522714) ====
+ 0  /lib/x86_64-linux-gnu/libucs.so.0(ucs_handle_error+0x2bc) [0x7f05fd6e864c]
+ 1  /lib/x86_64-linux-gnu/libucs.so.0(+0x3182f) [0x7f05fd6e882f]
+ 2  /lib/x86_64-linux-gnu/libucs.so.0(+0x319fa) [0x7f05fd6e89fa]
+ 3  /lib/x86_64-linux-gnu/libc.so.6(+0x3fd70) [0x7f05fd04bd70]
+ 4  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_comm_create+0x2e6) [0x7f05fd36be16]
+ 5  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_bcast_intra+0x3c) [0x7f05fd35a3fc]
+ 6  /lib/x86_64-linux-gnu/libmpi.so.40(MPI_Bcast+0x140) [0x7f05fd2a8d70]
+ 7  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x1a95) [0x558d1ec44a95]
+ 8  /lib/x86_64-linux-gnu/libc.so.6(+0x29ca8) [0x7f05fd035ca8]
+ 9  /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x85) [0x7f05fd035d65]
+10  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x11a1) [0x558d1ec441a1]
+=================================
+=================================
+ 0  /lib/x86_64-linux-gnu/libucs.so.0(ucs_handle_error+0x2bc) [0x7fa87762564c]
+ 1  /lib/x86_64-linux-gnu/libucs.so.0(+0x3182f) [0x7fa87762582f]
+ 2  /lib/x86_64-linux-gnu/libucs.so.0(+0x319fa) [0x7fa8776259fa]
+ 3  /lib/x86_64-linux-gnu/libc.so.6(+0x3fd70) [0x7fa87704bd70]
+ 4  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_comm_create+0x2e6) [0x7fa87736be16]
+ 5  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_bcast_intra+0x3c) [0x7fa87735a3fc]
+ 6  /lib/x86_64-linux-gnu/libmpi.so.40(MPI_Bcast+0x140) [0x7fa8772a8d70]
+ 7  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x1a95) [0x55a76f014a95]
+ 8  /lib/x86_64-linux-gnu/libc.so.6(+0x29ca8) [0x7fa877035ca8]
+ 9  /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x85) [0x7fa877035d65]
+10  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x11a1) [0x55a76f0141a1]
+=================================
+srun: error: ws1gpu2-ng.cs.unibo.it: tasks 0-3: Segmentation fault
+-- Compiling mpi80 -- Execution time 3.029
+Processes 4
 Accuracy: MaxError: 0.000000e+00 | MAE: 0.000000e+00 | RMSE: 0.000000e+00 --
--- Compiling mpi81 -- Execution time 2.030
+-- Compiling mpi81 -- [ws2gpu1-ng:3547753:0:3547753] Caught signal 11 (Segmentation fault: address not mapped to object at address 0x7f27d2038674)
+[ws2gpu1-ng:3547754:0:3547754] Caught signal 11 (Segmentation fault: address not mapped to object at address 0x7fb9ffe1c704)
+[ws2gpu1-ng:3547755:0:3547755] Caught signal 11 (Segmentation fault: address not mapped to object at address 0x7f68daf34684)
+[ws2gpu1-ng:3547752:0:3547752] Caught signal 11 (Segmentation fault: address not mapped to object at address 0x7f8fbc85c704)
+==== backtrace (tid:3547754) ====
+ 0  /lib/x86_64-linux-gnu/libucs.so.0(ucs_handle_error+0x2bc) [0x7fbe0ae6e64c]
+ 1  /lib/x86_64-linux-gnu/libucs.so.0(+0x3182f) [0x7fbe0ae6e82f]
+ 2  /lib/x86_64-linux-gnu/libucs.so.0(+0x319fa) [0x7fbe0ae6e9fa]
+ 3  /lib/x86_64-linux-gnu/libc.so.6(+0x3fd70) [0x7fbe0b24bd70]
+ 4  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_comm_create+0x2e6) [0x7fbe0b56be16]
+ 5  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_bcast_intra+0x3c) [0x7fbe0b55a3fc]
+ 6  /lib/x86_64-linux-gnu/libmpi.so.40(MPI_Bcast+0x140) [0x7fbe0b4a8d70]
+ 7  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x1a95) [0x555f17c6fa95]
+ 8  /lib/x86_64-linux-gnu/libc.so.6(+0x29ca8) [0x7fbe0b235ca8]
+ 9  /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x85) [0x7fbe0b235d65]
+10  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x11a1) [0x555f17c6f1a1]
+=================================
+==== backtrace (tid:3547755) ====
+ 0  /lib/x86_64-linux-gnu/libucs.so.0(ucs_handle_error+0x2bc) [0x7f6f3266e64c]
+ 1  /lib/x86_64-linux-gnu/libucs.so.0(+0x3182f) [0x7f6f3266e82f]
+ 2  /lib/x86_64-linux-gnu/libucs.so.0(+0x319fa) [0x7f6f3266e9fa]
+ 3  /lib/x86_64-linux-gnu/libc.so.6(+0x3fd70) [0x7f6f32a4bd70]
+ 4  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_comm_create+0x2e6) [0x7f6f32d6be16]
+ 5  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_bcast_intra+0x3c) [0x7f6f32d5a3fc]
+ 6  /lib/x86_64-linux-gnu/libmpi.so.40(MPI_Bcast+0x140) [0x7f6f32ca8d70]
+ 7  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x1a95) [0x563e55003a95]
+ 8  /lib/x86_64-linux-gnu/libc.so.6(+0x29ca8) [0x7f6f32a35ca8]
+ 9  /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x85) [0x7f6f32a35d65]
+10  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x11a1) [0x563e550031a1]
+=================================
+==== backtrace (tid:3547753) ====
+ 0  /lib/x86_64-linux-gnu/libucs.so.0(ucs_handle_error+0x2bc) [0x7f20275f964c]
+ 1  /lib/x86_64-linux-gnu/libucs.so.0(+0x3182f) [0x7f20275f982f]
+ 2  /lib/x86_64-linux-gnu/libucs.so.0(+0x319fa) [0x7f20275f99fa]
+ 3  /lib/x86_64-linux-gnu/libc.so.6(+0x3fd70) [0x7f2027e10d70]
+ 4  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_comm_create+0x2e6) [0x7f2027b6be16]
+ 5  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_bcast_intra+0x3c) [0x7f2027b5a3fc]
+ 6  /lib/x86_64-linux-gnu/libmpi.so.40(MPI_Bcast+0x140) [0x7f2027aa8d70]
+ 7  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x1a95) [0x55acd7aefa95]
+ 8  /lib/x86_64-linux-gnu/libc.so.6(+0x29ca8) [0x7f2027dfaca8]
+ 9  /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x85) [0x7f2027dfad65]
+10  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x11a1) [0x55acd7aef1a1]
+=================================
+==== backtrace (tid:3547752) ====
+ 0  /lib/x86_64-linux-gnu/libucs.so.0(ucs_handle_error+0x2bc) [0x7f884eae464c]
+ 1  /lib/x86_64-linux-gnu/libucs.so.0(+0x3182f) [0x7f884eae482f]
+ 2  /lib/x86_64-linux-gnu/libucs.so.0(+0x319fa) [0x7f884eae49fa]
+ 3  /lib/x86_64-linux-gnu/libc.so.6(+0x3fd70) [0x7f884e44bd70]
+ 4  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_comm_create+0x2e6) [0x7f884e76be16]
+ 5  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_bcast_intra+0x3c) [0x7f884e75a3fc]
+ 6  /lib/x86_64-linux-gnu/libmpi.so.40(MPI_Bcast+0x140) [0x7f884e6a8d70]
+ 7  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x1a95) [0x5628644e9a95]
+ 8  /lib/x86_64-linux-gnu/libc.so.6(+0x29ca8) [0x7f884e435ca8]
+ 9  /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x85) [0x7f884e435d65]
+10  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x11a1) [0x5628644e91a1]
+=================================
+srun: error: ws2gpu1-ng.cs.unibo.it: tasks 4-7: Segmentation fault
+[ws1gpu2-ng:3522888:0:3522888] Caught signal 11 (Segmentation fault: address not mapped to object at address 0x7f0a64d8fbe1)
+[ws1gpu2-ng:3522889:0:3522889] Caught signal 11 (Segmentation fault: address not mapped to object at address 0x7f73bf453bc1)
+[ws1gpu2-ng:3522886:0:3522886] Caught signal 11 (Segmentation fault: address not mapped to object at address 0x7f2986e6ffc3)
+==== backtrace (tid:3522888) ====
+==== backtrace (tid:3522886) ====
+[ws1gpu2-ng:3522887:0:3522887] Caught signal 11 (Segmentation fault: address not mapped to object at address 0x7fe06a78fbd3)
+ 0  /lib/x86_64-linux-gnu/libucs.so.0(ucs_handle_error+0x2bc) [0x7f0d9e8a264c]
+ 1  /lib/x86_64-linux-gnu/libucs.so.0(+0x3182f) [0x7f0d9e8a282f]
+ 2  /lib/x86_64-linux-gnu/libucs.so.0(+0x319fa) [0x7f0d9e8a29fa]
+ 3  /lib/x86_64-linux-gnu/libc.so.6(+0x3fd70) [0x7f0d9e24bd70]
+ 4  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_comm_create+0x2e6) [0x7f0d9e56be16]
+ 5  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_bcast_intra+0x3c) [0x7f0d9e55a3fc]
+ 6  /lib/x86_64-linux-gnu/libmpi.so.40(MPI_Bcast+0x140) [0x7f0d9e4a8d70]
+ 7  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x1a95) [0x55c995085a95]
+ 8  /lib/x86_64-linux-gnu/libc.so.6(+0x29ca8) [0x7f0d9e235ca8]
+ 9  /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x85) [0x7f0d9e235d65]
+10  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x11a1) [0x55c9950851a1]
+=================================
+==== backtrace (tid:3522889) ====
+ 0  /lib/x86_64-linux-gnu/libucs.so.0(ucs_handle_error+0x2bc) [0x7f744f3f964c]
+ 1  /lib/x86_64-linux-gnu/libucs.so.0(+0x3182f) [0x7f744f3f982f]
+ 2  /lib/x86_64-linux-gnu/libucs.so.0(+0x319fa) [0x7f744f3f99fa]
+ 3  /lib/x86_64-linux-gnu/libc.so.6(+0x3fd70) [0x7f744fc12d70]
+ 4  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_comm_create+0x2e6) [0x7f744f96be16]
+ 5  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_bcast_intra+0x3c) [0x7f744f95a3fc]
+ 6  /lib/x86_64-linux-gnu/libmpi.so.40(MPI_Bcast+0x140) [0x7f744f8a8d70]
+ 7  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x1a95) [0x561d74647a95]
+ 8  /lib/x86_64-linux-gnu/libc.so.6(+0x29ca8) [0x7f744fbfcca8]
+ 9  /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x85) [0x7f744fbfcd65]
+10  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x11a1) [0x561d746471a1]
+=================================
+ 0  /lib/x86_64-linux-gnu/libucs.so.0(ucs_handle_error+0x2bc) [0x7f2e7c09264c]
+ 1  /lib/x86_64-linux-gnu/libucs.so.0(+0x3182f) [0x7f2e7c09282f]
+ 2  /lib/x86_64-linux-gnu/libucs.so.0(+0x319fa) [0x7f2e7c0929fa]
+==== backtrace (tid:3522887) ====
+ 0  /lib/x86_64-linux-gnu/libucs.so.0(ucs_handle_error+0x2bc) [0x7fe79e80b64c]
+ 1  /lib/x86_64-linux-gnu/libucs.so.0(+0x3182f) [0x7fe79e80b82f]
+ 2  /lib/x86_64-linux-gnu/libucs.so.0(+0x319fa) [0x7fe79e80b9fa]
+ 3  /lib/x86_64-linux-gnu/libc.so.6(+0x3fd70) [0x7fe79e24bd70]
+ 4  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_comm_create+0x2e6) [0x7fe79e56be16]
+ 5  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_bcast_intra+0x3c) [0x7fe79e55a3fc]
+ 6  /lib/x86_64-linux-gnu/libmpi.so.40(MPI_Bcast+0x140) [0x7fe79e4a8d70]
+ 7  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x1a95) [0x55cc07d5ca95]
+ 8  /lib/x86_64-linux-gnu/libc.so.6(+0x29ca8) [0x7fe79e235ca8]
+ 9  /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x85) [0x7fe79e235d65]
+10  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x11a1) [0x55cc07d5c1a1]
+=================================
+ 3  /lib/x86_64-linux-gnu/libc.so.6(+0x3fd70) [0x7f2e7ba4bd70]
+ 4  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_comm_create+0x2e6) [0x7f2e7bd6be16]
+ 5  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_bcast_intra+0x3c) [0x7f2e7bd5a3fc]
+ 6  /lib/x86_64-linux-gnu/libmpi.so.40(MPI_Bcast+0x140) [0x7f2e7bca8d70]
+ 7  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x1a95) [0x55d7c99e1a95]
+ 8  /lib/x86_64-linux-gnu/libc.so.6(+0x29ca8) [0x7f2e7ba35ca8]
+ 9  /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x85) [0x7f2e7ba35d65]
+10  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x11a1) [0x55d7c99e11a1]
+=================================
+srun: error: ws1gpu2-ng.cs.unibo.it: tasks 0-3: Segmentation fault
+-- Compiling mpi81 -- Execution time 2.893
+Processes 4
 Accuracy: MaxError: 0.000000e+00 | MAE: 0.000000e+00 | RMSE: 0.000000e+00 --
--- Compiling mpi82 -- Execution time 2.105
+-- Compiling mpi82 -- [ws2gpu1-ng:3547810:0:3547810] Caught signal 11 (Segmentation fault: address not mapped to object at address 0x7f77b305c5d4)
+[ws2gpu1-ng:3547811:0:3547811] Caught signal 11 (Segmentation fault: address not mapped to object at address 0x7fb9bfe6d824)
+[ws2gpu1-ng:3547813:0:3547813] Caught signal 11 (Segmentation fault: address not mapped to object at address 0x7f92b55545c4)
+==== backtrace (tid:3547810) ====
+ 0  /lib/x86_64-linux-gnu/libucs.so.0(ucs_handle_error+0x2bc) [0x7f704c26e64c]
+ 1  /lib/x86_64-linux-gnu/libucs.so.0(+0x3182f) [0x7f704c26e82f]
+ 2  /lib/x86_64-linux-gnu/libucs.so.0(+0x319fa) [0x7f704c26e9fa]
+ 3  /lib/x86_64-linux-gnu/libc.so.6(+0x3fd70) [0x7f704c64bd70]
+ 4  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_comm_create+0x2e6) [0x7f704c96be16]
+ 5  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_bcast_intra+0x3c) [0x7f704c95a3fc]
+ 6  /lib/x86_64-linux-gnu/libmpi.so.40(MPI_Bcast+0x140) [0x7f704c8a8d70]
+ 7  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x1a95) [0x56187c8d5a95]
+ 8  /lib/x86_64-linux-gnu/libc.so.6(+0x29ca8) [0x7f704c635ca8]
+ 9  /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x85) [0x7f704c635d65]
+10  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x11a1) [0x56187c8d51a1]
+=================================
+==== backtrace (tid:3547811) ====
+ 0  /lib/x86_64-linux-gnu/libucs.so.0(ucs_handle_error+0x2bc) [0x7fbe4bad664c]
+ 1  /lib/x86_64-linux-gnu/libucs.so.0(+0x3182f) [0x7fbe4bad682f]
+ 2  /lib/x86_64-linux-gnu/libucs.so.0(+0x319fa) [0x7fbe4bad69fa]
+ 3  /lib/x86_64-linux-gnu/libc.so.6(+0x3fd70) [0x7fbe4b44bd70]
+ 4  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_comm_create+0x2e6) [0x7fbe4b76be16]
+ 5  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_bcast_intra+0x3c) [0x7fbe4b75a3fc]
+ 6  /lib/x86_64-linux-gnu/libmpi.so.40(MPI_Bcast+0x140) [0x7fbe4b6a8d70]
+ 7  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x1a95) [0x55723cb6aa95]
+ 8  /lib/x86_64-linux-gnu/libc.so.6(+0x29ca8) [0x7fbe4b435ca8]
+ 9  /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x85) [0x7fbe4b435d65]
+10  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x11a1) [0x55723cb6a1a1]
+=================================
+[ws2gpu1-ng:3547812:0:3547812] Caught signal 11 (Segmentation fault: address not mapped to object at address 0x7ff6671841b4)
+==== backtrace (tid:3547812) ====
+ 0  /lib/x86_64-linux-gnu/libucs.so.0(ucs_handle_error+0x2bc) [0x7ff1a06cc64c]
+ 1  /lib/x86_64-linux-gnu/libucs.so.0(+0x3182f) [0x7ff1a06cc82f]
+ 2  /lib/x86_64-linux-gnu/libucs.so.0(+0x319fa) [0x7ff1a06cc9fa]
+ 3  /lib/x86_64-linux-gnu/libc.so.6(+0x3fd70) [0x7ff1a004bd70]
+ 4  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_comm_create+0x2e6) [0x7ff1a036be16]
+ 5  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_bcast_intra+0x3c) [0x7ff1a035a3fc]
+ 6  /lib/x86_64-linux-gnu/libmpi.so.40(MPI_Bcast+0x140) [0x7ff1a02a8d70]
+ 7  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x1a95) [0x5592b87baa95]
+ 8  /lib/x86_64-linux-gnu/libc.so.6(+0x29ca8) [0x7ff1a0035ca8]
+ 9  /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x85) [0x7ff1a0035d65]
+10  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x11a1) [0x5592b87ba1a1]
+=================================
+==== backtrace (tid:3547813) ====
+ 0  /lib/x86_64-linux-gnu/libucs.so.0(ucs_handle_error+0x2bc) [0x7f9553d1164c]
+ 1  /lib/x86_64-linux-gnu/libucs.so.0(+0x3182f) [0x7f9553d1182f]
+ 2  /lib/x86_64-linux-gnu/libucs.so.0(+0x319fa) [0x7f9553d119fa]
+ 3  /lib/x86_64-linux-gnu/libc.so.6(+0x3fd70) [0x7f955364bd70]
+ 4  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_comm_create+0x2e6) [0x7f955396be16]
+ 5  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_bcast_intra+0x3c) [0x7f955395a3fc]
+ 6  /lib/x86_64-linux-gnu/libmpi.so.40(MPI_Bcast+0x140) [0x7f95538a8d70]
+ 7  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x1a95) [0x557eded82a95]
+ 8  /lib/x86_64-linux-gnu/libc.so.6(+0x29ca8) [0x7f9553635ca8]
+ 9  /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x85) [0x7f9553635d65]
+10  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x11a1) [0x557eded821a1]
+=================================
+srun: error: ws2gpu1-ng.cs.unibo.it: tasks 4-7: Segmentation fault
+[ws1gpu2-ng:3523047:0:3523047] Caught signal 11 (Segmentation fault: address not mapped to object at address 0x7f86481abe53)
+[ws1gpu2-ng:3523049:0:3523049] Caught signal 11 (Segmentation fault: address not mapped to object at address 0x7fec32bd7b11)
+[ws1gpu2-ng:3523048:0:3523048] Caught signal 11 (Segmentation fault: address not mapped to object at address 0x7f546138fb03)
+[ws1gpu2-ng:3523050:0:3523050] Caught signal 11 (Segmentation fault: address not mapped to object at address 0x7fc1286cfad1)
+==== backtrace (tid:3523047) ====
+==== backtrace (tid:3523048) ====
+ 0  /lib/x86_64-linux-gnu/libucs.so.0(ucs_handle_error+0x2bc) [0x7f539d40564c]
+ 1  /lib/x86_64-linux-gnu/libucs.so.0(+0x3182f) [0x7f539d40582f]
+ 2  /lib/x86_64-linux-gnu/libucs.so.0(+0x319fa) [0x7f539d4059fa]
+ 3  /lib/x86_64-linux-gnu/libc.so.6(+0x3fd70) [0x7f539d84bd70]
+ 4  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_comm_create+0x2e6) [0x7f539db6be16]
+ 5  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_bcast_intra+0x3c) [0x7f539db5a3fc]
+ 6  /lib/x86_64-linux-gnu/libmpi.so.40(MPI_Bcast+0x140) [0x7f539daa8d70]
+ 7  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x1a95) [0x55f40f94ca95]
+ 8  /lib/x86_64-linux-gnu/libc.so.6(+0x29ca8) [0x7f539d835ca8]
+ 9  /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x85) [0x7f539d835d65]
+10  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x11a1) [0x55f40f94c1a1]
+=================================
+ 0  /lib/x86_64-linux-gnu/libucs.so.0(ucs_handle_error+0x2bc) [0x7f81b6cb864c]
+==== backtrace (tid:3523049) ====
+ 0  /lib/x86_64-linux-gnu/libucs.so.0(ucs_handle_error+0x2bc) [0x7febd323f64c]
+ 1  /lib/x86_64-linux-gnu/libucs.so.0(+0x3182f) [0x7f81b6cb882f]
+ 2  /lib/x86_64-linux-gnu/libucs.so.0(+0x319fa) [0x7f81b6cb89fa]
+ 3  /lib/x86_64-linux-gnu/libc.so.6(+0x3fd70) [0x7f81b664bd70]
+ 4  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_comm_create+0x2e6) [0x7f81b696be16]
+ 5  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_bcast_intra+0x3c) [0x7f81b695a3fc]
+ 6  /lib/x86_64-linux-gnu/libmpi.so.40(MPI_Bcast+0x140) [0x7f81b68a8d70]
+ 7  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x1a95) [0x55a9c64dea95]
+ 8  /lib/x86_64-linux-gnu/libc.so.6(+0x29ca8) [0x7f81b6635ca8]
+ 9  /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x85) [0x7f81b6635d65]
+10  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x11a1) [0x55a9c64de1a1]
+=================================
+==== backtrace (tid:3523050) ====
+ 1  /lib/x86_64-linux-gnu/libucs.so.0(+0x3182f) [0x7febd323f82f]
+ 2  /lib/x86_64-linux-gnu/libucs.so.0(+0x319fa) [0x7febd323f9fa]
+ 3  /lib/x86_64-linux-gnu/libc.so.6(+0x3fd70) [0x7febd2c4bd70]
+ 4  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_comm_create+0x2e6) [0x7febd2f6be16]
+ 5  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_bcast_intra+0x3c) [0x7febd2f5a3fc]
+ 6  /lib/x86_64-linux-gnu/libmpi.so.40(MPI_Bcast+0x140) [0x7febd2ea8d70]
+ 7  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x1a95) [0x55c468990a95]
+ 8  /lib/x86_64-linux-gnu/libc.so.6(+0x29ca8) [0x7febd2c35ca8]
+ 9  /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x85) [0x7febd2c35d65]
+10  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x11a1) [0x55c4689901a1]
+=================================
+ 0  /lib/x86_64-linux-gnu/libucs.so.0(ucs_handle_error+0x2bc) [0x7fc6de20564c]
+ 1  /lib/x86_64-linux-gnu/libucs.so.0(+0x3182f) [0x7fc6de20582f]
+ 2  /lib/x86_64-linux-gnu/libucs.so.0(+0x319fa) [0x7fc6de2059fa]
+ 3  /lib/x86_64-linux-gnu/libc.so.6(+0x3fd70) [0x7fc6de64bd70]
+ 4  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_comm_create+0x2e6) [0x7fc6de96be16]
+ 5  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_bcast_intra+0x3c) [0x7fc6de95a3fc]
+ 6  /lib/x86_64-linux-gnu/libmpi.so.40(MPI_Bcast+0x140) [0x7fc6de8a8d70]
+ 7  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x1a95) [0x555f7e0ada95]
+ 8  /lib/x86_64-linux-gnu/libc.so.6(+0x29ca8) [0x7fc6de635ca8]
+ 9  /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x85) [0x7fc6de635d65]
+10  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x11a1) [0x555f7e0ad1a1]
+=================================
+srun: error: ws1gpu2-ng.cs.unibo.it: tasks 0-3: Segmentation fault
+-- Compiling mpi82 -- Execution time 2.327
+Processes 4
 Accuracy: MaxError: 0.000000e+00 | MAE: 0.000000e+00 | RMSE: 0.000000e+00 --
--- Compiling mpi83 -- Execution time 2.072
+-- Compiling mpi83 -- [ws2gpu1-ng:3547868:0:3547868] Caught signal 11 (Segmentation fault: address not mapped to object at address 0x7f60427ac704)
+[ws2gpu1-ng:3547871:0:3547871] Caught signal 11 (Segmentation fault: address not mapped to object at address 0x7f5d55ab8684)
+[ws2gpu1-ng:3547870:0:3547870] Caught signal 11 (Segmentation fault: address not mapped to object at address 0x7f81406a0704)
+==== backtrace (tid:3547868) ====
+ 0  /lib/x86_64-linux-gnu/libucs.so.0(ucs_handle_error+0x2bc) [0x7f67bd6f964c]
+ 1  /lib/x86_64-linux-gnu/libucs.so.0(+0x3182f) [0x7f67bd6f982f]
+ 2  /lib/x86_64-linux-gnu/libucs.so.0(+0x319fa) [0x7f67bd6f99fa]
+ 3  /lib/x86_64-linux-gnu/libc.so.6(+0x3fd70) [0x7f67bd04bd70]
+ 4  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_comm_create+0x2e6) [0x7f67bd36be16]
+ 5  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_bcast_intra+0x3c) [0x7f67bd35a3fc]
+ 6  /lib/x86_64-linux-gnu/libmpi.so.40(MPI_Bcast+0x140) [0x7f67bd2a8d70]
+ 7  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x1a95) [0x56388ae46a95]
+ 8  /lib/x86_64-linux-gnu/libc.so.6(+0x29ca8) [0x7f67bd035ca8]
+ 9  /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x85) [0x7f67bd035d65]
+10  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x11a1) [0x56388ae461a1]
+=================================
+[ws2gpu1-ng:3547869:0:3547869] Caught signal 11 (Segmentation fault: address not mapped to object at address 0x7f3e0f9e4674)
+==== backtrace (tid:3547871) ====
+ 0  /lib/x86_64-linux-gnu/libucs.so.0(ucs_handle_error+0x2bc) [0x7f5aaa0af64c]
+ 1  /lib/x86_64-linux-gnu/libucs.so.0(+0x3182f) [0x7f5aaa0af82f]
+ 2  /lib/x86_64-linux-gnu/libucs.so.0(+0x319fa) [0x7f5aaa0af9fa]
+ 3  /lib/x86_64-linux-gnu/libc.so.6(+0x3fd70) [0x7f5aa9a4bd70]
+ 4  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_comm_create+0x2e6) [0x7f5aa9d6be16]
+ 5  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_bcast_intra+0x3c) [0x7f5aa9d5a3fc]
+ 6  /lib/x86_64-linux-gnu/libmpi.so.40(MPI_Bcast+0x140) [0x7f5aa9ca8d70]
+ 7  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x1a95) [0x55ef44fb0a95]
+ 8  /lib/x86_64-linux-gnu/libc.so.6(+0x29ca8) [0x7f5aa9a35ca8]
+ 9  /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x85) [0x7f5aa9a35d65]
+10  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x11a1) [0x55ef44fb01a1]
+=================================
+==== backtrace (tid:3547870) ====
+ 0  /lib/x86_64-linux-gnu/libucs.so.0(ucs_handle_error+0x2bc) [0x7f86c0c6e64c]
+ 1  /lib/x86_64-linux-gnu/libucs.so.0(+0x3182f) [0x7f86c0c6e82f]
+ 2  /lib/x86_64-linux-gnu/libucs.so.0(+0x319fa) [0x7f86c0c6e9fa]
+ 3  /lib/x86_64-linux-gnu/libc.so.6(+0x3fd70) [0x7f86c104bd70]
+ 4  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_comm_create+0x2e6) [0x7f86c136be16]
+ 5  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_bcast_intra+0x3c) [0x7f86c135a3fc]
+ 6  /lib/x86_64-linux-gnu/libmpi.so.40(MPI_Bcast+0x140) [0x7f86c12a8d70]
+ 7  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x1a95) [0x5652e4ce3a95]
+ 8  /lib/x86_64-linux-gnu/libc.so.6(+0x29ca8) [0x7f86c1035ca8]
+ 9  /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x85) [0x7f86c1035d65]
+10  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x11a1) [0x5652e4ce31a1]
+=================================
+==== backtrace (tid:3547869) ====
+ 0  /lib/x86_64-linux-gnu/libucs.so.0(ucs_handle_error+0x2bc) [0x7f3a04a2964c]
+ 1  /lib/x86_64-linux-gnu/libucs.so.0(+0x3182f) [0x7f3a04a2982f]
+ 2  /lib/x86_64-linux-gnu/libucs.so.0(+0x319fa) [0x7f3a04a299fa]
+ 3  /lib/x86_64-linux-gnu/libc.so.6(+0x3fd70) [0x7f3a0444bd70]
+ 4  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_comm_create+0x2e6) [0x7f3a0476be16]
+ 5  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_bcast_intra+0x3c) [0x7f3a0475a3fc]
+ 6  /lib/x86_64-linux-gnu/libmpi.so.40(MPI_Bcast+0x140) [0x7f3a046a8d70]
+ 7  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x1a95) [0x5570046d9a95]
+ 8  /lib/x86_64-linux-gnu/libc.so.6(+0x29ca8) [0x7f3a04435ca8]
+ 9  /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x85) [0x7f3a04435d65]
+10  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x11a1) [0x5570046d91a1]
+=================================
+srun: error: ws2gpu1-ng.cs.unibo.it: tasks 4-7: Segmentation fault
+[ws1gpu2-ng:3523211:0:3523211] Caught signal 11 (Segmentation fault: address not mapped to object at address 0x7f13ed407bd3)
+[ws1gpu2-ng:3523210:0:3523210] Caught signal 11 (Segmentation fault: address not mapped to object at address 0x7f2b0ece7fc3)
+[ws1gpu2-ng:3523213:0:3523213] Caught signal 11 (Segmentation fault: address not mapped to object at address 0x7fa11e6ffbc1)
+==== backtrace (tid:3523210) ====
+ 0  /lib/x86_64-linux-gnu/libucs.so.0(ucs_handle_error+0x2bc) [0x7f2d0246e64c]
+ 1  /lib/x86_64-linux-gnu/libucs.so.0(+0x3182f) [0x7f2d0246e82f]
+ 2  /lib/x86_64-linux-gnu/libucs.so.0(+0x319fa) [0x7f2d0246e9fa]
+ 3  /lib/x86_64-linux-gnu/libc.so.6(+0x3fd70) [0x7f2d0284bd70]
+ 4  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_comm_create+0x2e6) [0x7f2d02b6be16]
+ 5  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_bcast_intra+0x3c) [0x7f2d02b5a3fc]
+ 6  /lib/x86_64-linux-gnu/libmpi.so.40(MPI_Bcast+0x140) [0x7f2d02aa8d70]
+ 7  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x1a95) [0x56014f180a95]
+ 8  /lib/x86_64-linux-gnu/libc.so.6(+0x29ca8) [0x7f2d02835ca8]
+ 9  /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x85) [0x7f2d02835d65]
+10  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x11a1) [0x56014f1801a1]
+=================================
+==== backtrace (tid:3523211) ====
+ 0  /lib/x86_64-linux-gnu/libucs.so.0(ucs_handle_error+0x2bc) [0x7f142468d64c]
+ 1  /lib/x86_64-linux-gnu/libucs.so.0(+0x3182f) [0x7f142468d82f]
+ 2  /lib/x86_64-linux-gnu/libucs.so.0(+0x319fa) [0x7f142468d9fa]
+ 3  /lib/x86_64-linux-gnu/libc.so.6(+0x3fd70) [0x7f142404bd70]
+ 4  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_comm_create+0x2e6) [0x7f142436be16]
+ 5  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_bcast_intra+0x3c) [0x7f142435a3fc]
+ 6  /lib/x86_64-linux-gnu/libmpi.so.40(MPI_Bcast+0x140) [0x7f14242a8d70]
+ 7  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x1a95) [0x56531a324a95]
+ 8  /lib/x86_64-linux-gnu/libc.so.6(+0x29ca8) [0x7f1424035ca8]
+ 9  /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x85) [0x7f1424035d65]
+10  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x11a1) [0x56531a3241a1]
+=================================
+==== backtrace (tid:3523213) ====
+ 0  /lib/x86_64-linux-gnu/libucs.so.0(ucs_handle_error+0x2bc) [0x7fa6ea86e64c]
+ 1  /lib/x86_64-linux-gnu/libucs.so.0(+0x3182f) [0x7fa6ea86e82f]
+ 2  /lib/x86_64-linux-gnu/libucs.so.0(+0x319fa) [0x7fa6ea86e9fa]
+ 3  /lib/x86_64-linux-gnu/libc.so.6(+0x3fd70) [0x7fa6eac4bd70]
+ 4  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_comm_create+0x2e6) [0x7fa6eaf6be16]
+ 5  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_bcast_intra+0x3c) [0x7fa6eaf5a3fc]
+ 6  /lib/x86_64-linux-gnu/libmpi.so.40(MPI_Bcast+0x140) [0x7fa6eaea8d70]
+ 7  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x1a95) [0x55ec2faaaa95]
+ 8  /lib/x86_64-linux-gnu/libc.so.6(+0x29ca8) [0x7fa6eac35ca8]
+ 9  /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x85) [0x7fa6eac35d65]
+10  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x11a1) [0x55ec2faaa1a1]
+=================================
+[ws1gpu2-ng:3523212:0:3523212] Caught signal 11 (Segmentation fault: address not mapped to object at address 0x7f40e8707be1)
+==== backtrace (tid:3523212) ====
+ 0  /lib/x86_64-linux-gnu/libucs.so.0(ucs_handle_error+0x2bc) [0x7f4724f1664c]
+ 1  /lib/x86_64-linux-gnu/libucs.so.0(+0x3182f) [0x7f4724f1682f]
+ 2  /lib/x86_64-linux-gnu/libucs.so.0(+0x319fa) [0x7f4724f169fa]
+ 3  /lib/x86_64-linux-gnu/libc.so.6(+0x3fd70) [0x7f472484bd70]
+ 4  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_comm_create+0x2e6) [0x7f4724b6be16]
+ 5  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_bcast_intra+0x3c) [0x7f4724b5a3fc]
+ 6  /lib/x86_64-linux-gnu/libmpi.so.40(MPI_Bcast+0x140) [0x7f4724aa8d70]
+ 7  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x1a95) [0x56439dfffa95]
+ 8  /lib/x86_64-linux-gnu/libc.so.6(+0x29ca8) [0x7f4724835ca8]
+ 9  /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x85) [0x7f4724835d65]
+10  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x11a1) [0x56439dfff1a1]
+=================================
+srun: error: ws1gpu2-ng.cs.unibo.it: tasks 0-3: Segmentation fault
+-- Compiling mpi83 -- Execution time 3.214
+Processes 4
 Accuracy: MaxError: 0.000000e+00 | MAE: 0.000000e+00 | RMSE: 0.000000e+00 --
--- Compiling mpi84 -- Execution time 1.946
+-- Compiling mpi84 -- [ws2gpu1-ng:3547935:0:3547935] Caught signal 11 (Segmentation fault: address not mapped to object at address 0x7f327f594674)
+[ws2gpu1-ng:3547936:0:3547936] Caught signal 11 (Segmentation fault: address not mapped to object at address 0x7f50f5718704)
+[ws2gpu1-ng:3547937:0:3547937] Caught signal 11 (Segmentation fault: address not mapped to object at address 0x7f975d0bc684)
+[ws2gpu1-ng:3547934:0:3547934] Caught signal 11 (Segmentation fault: address not mapped to object at address 0x7f00107f8704)
+==== backtrace (tid:3547935) ====
+ 0  /lib/x86_64-linux-gnu/libucs.so.0(ucs_handle_error+0x2bc) [0x7f359308164c]
+ 1  /lib/x86_64-linux-gnu/libucs.so.0(+0x3182f) [0x7f359308182f]
+ 2  /lib/x86_64-linux-gnu/libucs.so.0(+0x319fa) [0x7f35930819fa]
+ 3  /lib/x86_64-linux-gnu/libc.so.6(+0x3fd70) [0x7f3592a4bd70]
+ 4  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_comm_create+0x2e6) [0x7f3592d6be16]
+ 5  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_bcast_intra+0x3c) [0x7f3592d5a3fc]
+ 6  /lib/x86_64-linux-gnu/libmpi.so.40(MPI_Bcast+0x140) [0x7f3592ca8d70]
+ 7  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x1a95) [0x5556d595aa95]
+ 8  /lib/x86_64-linux-gnu/libc.so.6(+0x29ca8) [0x7f3592a35ca8]
+ 9  /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x85) [0x7f3592a35d65]
+==== backtrace (tid:3547936) ====
+ 0  /lib/x86_64-linux-gnu/libucs.so.0(ucs_handle_error+0x2bc) [0x7f570860564c]
+ 1  /lib/x86_64-linux-gnu/libucs.so.0(+0x3182f) [0x7f570860582f]
+ 2  /lib/x86_64-linux-gnu/libucs.so.0(+0x319fa) [0x7f57086059fa]
+ 3  /lib/x86_64-linux-gnu/libc.so.6(+0x3fd70) [0x7f5708a4bd70]
+ 4  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_comm_create+0x2e6) [0x7f5708d6be16]
+ 5  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_bcast_intra+0x3c) [0x7f5708d5a3fc]
+ 6  /lib/x86_64-linux-gnu/libmpi.so.40(MPI_Bcast+0x140) [0x7f5708ca8d70]
+ 7  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x1a95) [0x55950d452a95]
+ 8  /lib/x86_64-linux-gnu/libc.so.6(+0x29ca8) [0x7f5708a35ca8]
+ 9  /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x85) [0x7f5708a35d65]
+10  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x11a1) [0x55950d4521a1]
+=================================
+10  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x11a1) [0x5556d595a1a1]
+=================================
+==== backtrace (tid:3547937) ====
+ 0  /lib/x86_64-linux-gnu/libucs.so.0(ucs_handle_error+0x2bc) [0x7f90ae50864c]
+ 1  /lib/x86_64-linux-gnu/libucs.so.0(+0x3182f) [0x7f90ae50882f]
+ 2  /lib/x86_64-linux-gnu/libucs.so.0(+0x319fa) [0x7f90ae5089fa]
+ 3  /lib/x86_64-linux-gnu/libc.so.6(+0x3fd70) [0x7f90ade4bd70]
+ 4  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_comm_create+0x2e6) [0x7f90ae16be16]
+ 5  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_bcast_intra+0x3c) [0x7f90ae15a3fc]
+ 6  /lib/x86_64-linux-gnu/libmpi.so.40(MPI_Bcast+0x140) [0x7f90ae0a8d70]
+ 7  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x1a95) [0x55ce5361ca95]
+ 8  /lib/x86_64-linux-gnu/libc.so.6(+0x29ca8) [0x7f90ade35ca8]
+ 9  /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x85) [0x7f90ade35d65]
+10  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x11a1) [0x55ce5361c1a1]
+=================================
+==== backtrace (tid:3547934) ====
+ 0  /lib/x86_64-linux-gnu/libucs.so.0(ucs_handle_error+0x2bc) [0x7f07e8a2d64c]
+ 1  /lib/x86_64-linux-gnu/libucs.so.0(+0x3182f) [0x7f07e8a2d82f]
+ 2  /lib/x86_64-linux-gnu/libucs.so.0(+0x319fa) [0x7f07e8a2d9fa]
+ 3  /lib/x86_64-linux-gnu/libc.so.6(+0x3fd70) [0x7f07e844bd70]
+ 4  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_comm_create+0x2e6) [0x7f07e876be16]
+ 5  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_bcast_intra+0x3c) [0x7f07e875a3fc]
+ 6  /lib/x86_64-linux-gnu/libmpi.so.40(MPI_Bcast+0x140) [0x7f07e86a8d70]
+ 7  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x1a95) [0x556e3a48fa95]
+ 8  /lib/x86_64-linux-gnu/libc.so.6(+0x29ca8) [0x7f07e8435ca8]
+ 9  /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x85) [0x7f07e8435d65]
+10  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x11a1) [0x556e3a48f1a1]
+=================================
+srun: error: ws2gpu1-ng.cs.unibo.it: tasks 4-7: Segmentation fault
+[ws1gpu2-ng:3523384:0:3523384] Caught signal 11 (Segmentation fault: address not mapped to object at address 0x7f83b0453bd3)
+[ws1gpu2-ng:3523386:0:3523386] Caught signal 11 (Segmentation fault: address not mapped to object at address 0x7f17a504fbc1)
+[ws1gpu2-ng:3523383:0:3523383] Caught signal 11 (Segmentation fault: address not mapped to object at address 0x7f202a7c3fc3)
+[ws1gpu2-ng:3523385:0:3523385] Caught signal 11 (Segmentation fault: address not mapped to object at address 0x7fa6ea10bbe1)
+==== backtrace (tid:3523383) ====
+ 0  /lib/x86_64-linux-gnu/libucs.so.0(ucs_handle_error+0x2bc) [0x7f27e100564c]
+ 1  /lib/x86_64-linux-gnu/libucs.so.0(+0x3182f) [0x7f27e100582f]
+ 2  /lib/x86_64-linux-gnu/libucs.so.0(+0x319fa) [0x7f27e10059fa]
+ 3  /lib/x86_64-linux-gnu/libc.so.6(+0x3fd70) [0x7f27e144bd70]
+==== backtrace (tid:3523384) ====
+ 4  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_comm_create+0x2e6) [0x7f27e176be16]
+ 5  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_bcast_intra+0x3c) [0x7f27e175a3fc]
+ 6  /lib/x86_64-linux-gnu/libmpi.so.40(MPI_Bcast+0x140) [0x7f27e16a8d70]
+ 7  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x1a95) [0x55e56da48a95]
+ 8  /lib/x86_64-linux-gnu/libc.so.6(+0x29ca8) [0x7f27e1435ca8]
+ 9  /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x85) [0x7f27e1435d65]
+10  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x11a1) [0x55e56da481a1]
+=================================
+ 0  /lib/x86_64-linux-gnu/libucs.so.0(ucs_handle_error+0x2bc) [0x7f8451e6e64c]
+ 1  /lib/x86_64-linux-gnu/libucs.so.0(+0x3182f) [0x7f8451e6e82f]
+==== backtrace (tid:3523386) ====
+ 0  /lib/x86_64-linux-gnu/libucs.so.0(ucs_handle_error+0x2bc) [0x7f105b06764c]
+ 1  /lib/x86_64-linux-gnu/libucs.so.0(+0x3182f) [0x7f105b06782f]
+ 2  /lib/x86_64-linux-gnu/libucs.so.0(+0x319fa) [0x7f105b0679fa]
+ 3  /lib/x86_64-linux-gnu/libc.so.6(+0x3fd70) [0x7f105aa4bd70]
+ 4  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_comm_create+0x2e6) [0x7f105ad6be16]
+ 5  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_bcast_intra+0x3c) [0x7f105ad5a3fc]
+==== backtrace (tid:3523385) ====
+ 0  /lib/x86_64-linux-gnu/libucs.so.0(ucs_handle_error+0x2bc) [0x7fa1194f664c]
+ 1  /lib/x86_64-linux-gnu/libucs.so.0(+0x3182f) [0x7fa1194f682f]
+ 6  /lib/x86_64-linux-gnu/libmpi.so.40(MPI_Bcast+0x140) [0x7f105aca8d70]
+ 7  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x1a95) [0x55ba53290a95]
+ 8  /lib/x86_64-linux-gnu/libc.so.6(+0x29ca8) [0x7f105aa35ca8]
+ 9  /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x85) [0x7f105aa35d65]
+10  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x11a1) [0x55ba532901a1]
+=================================
+ 2  /lib/x86_64-linux-gnu/libucs.so.0(+0x319fa) [0x7fa1194f69fa]
+ 3  /lib/x86_64-linux-gnu/libc.so.6(+0x3fd70) [0x7fa118e4bd70]
+ 4  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_comm_create+0x2e6) [0x7fa11916be16]
+ 5  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_bcast_intra+0x3c) [0x7fa11915a3fc]
+ 6  /lib/x86_64-linux-gnu/libmpi.so.40(MPI_Bcast+0x140) [0x7fa1190a8d70]
+ 7  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x1a95) [0x5620f71dfa95]
+ 8  /lib/x86_64-linux-gnu/libc.so.6(+0x29ca8) [0x7fa118e35ca8]
+ 9  /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x85) [0x7fa118e35d65]
+10  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x11a1) [0x5620f71df1a1]
+=================================
+ 2  /lib/x86_64-linux-gnu/libucs.so.0(+0x319fa) [0x7f8451e6e9fa]
+ 3  /lib/x86_64-linux-gnu/libc.so.6(+0x3fd70) [0x7f845224bd70]
+ 4  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_comm_create+0x2e6) [0x7f845256be16]
+ 5  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_bcast_intra+0x3c) [0x7f845255a3fc]
+ 6  /lib/x86_64-linux-gnu/libmpi.so.40(MPI_Bcast+0x140) [0x7f84524a8d70]
+ 7  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x1a95) [0x564267a87a95]
+ 8  /lib/x86_64-linux-gnu/libc.so.6(+0x29ca8) [0x7f8452235ca8]
+ 9  /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x85) [0x7f8452235d65]
+10  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x11a1) [0x564267a871a1]
+=================================
+srun: error: ws1gpu2-ng.cs.unibo.it: tasks 0-3: Segmentation fault
+-- Compiling mpi84 -- Execution time 3.237
+Processes 4
 Accuracy: MaxError: 0.000000e+00 | MAE: 0.000000e+00 | RMSE: 0.000000e+00 --
--- Compiling mpi85 -- Execution time 2.030
+-- Compiling mpi85 -- [ws2gpu1-ng:3547990:0:3547990] Caught signal 11 (Segmentation fault: address not mapped to object at address 0x7fcb30cd4674)
+[ws2gpu1-ng:3547991:0:3547991] Caught signal 11 (Segmentation fault: address not mapped to object at address 0x7f45d4238704)
+[ws2gpu1-ng:3547992:0:3547992] Caught signal 11 (Segmentation fault: address not mapped to object at address 0x7efaabd5c684)
+[ws2gpu1-ng:3547989:0:3547989] Caught signal 11 (Segmentation fault: address not mapped to object at address 0x7f260a1e0704)
+==== backtrace (tid:3547990) ====
+ 0  /lib/x86_64-linux-gnu/libucs.so.0(ucs_handle_error+0x2bc) [0x7fccd3c6e64c]
+ 1  /lib/x86_64-linux-gnu/libucs.so.0(+0x3182f) [0x7fccd3c6e82f]
+ 2  /lib/x86_64-linux-gnu/libucs.so.0(+0x319fa) [0x7fccd3c6e9fa]
+ 3  /lib/x86_64-linux-gnu/libc.so.6(+0x3fd70) [0x7fccd404bd70]
+ 4  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_comm_create+0x2e6) [0x7fccd436be16]
+ 5  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_bcast_intra+0x3c) [0x7fccd435a3fc]
+ 6  /lib/x86_64-linux-gnu/libmpi.so.40(MPI_Bcast+0x140) [0x7fccd42a8d70]
+ 7  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x1a95) [0x5609e58c0a95]
+ 8  /lib/x86_64-linux-gnu/libc.so.6(+0x29ca8) [0x7fccd4035ca8]
+ 9  /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x85) [0x7fccd4035d65]
+10  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x11a1) [0x5609e58c01a1]
+=================================
+==== backtrace (tid:3547991) ====
+ 0  /lib/x86_64-linux-gnu/libucs.so.0(ucs_handle_error+0x2bc) [0x7f4228e0d64c]
+ 1  /lib/x86_64-linux-gnu/libucs.so.0(+0x3182f) [0x7f4228e0d82f]
+ 2  /lib/x86_64-linux-gnu/libucs.so.0(+0x319fa) [0x7f4228e0d9fa]
+ 3  /lib/x86_64-linux-gnu/libc.so.6(+0x3fd70) [0x7f422884bd70]
+ 4  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_comm_create+0x2e6) [0x7f4228b6be16]
+ 5  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_bcast_intra+0x3c) [0x7f4228b5a3fc]
+ 6  /lib/x86_64-linux-gnu/libmpi.so.40(MPI_Bcast+0x140) [0x7f4228aa8d70]
+ 7  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x1a95) [0x561dd4014a95]
+ 8  /lib/x86_64-linux-gnu/libc.so.6(+0x29ca8) [0x7f4228835ca8]
+ 9  /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x85) [0x7f4228835d65]
+10  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x11a1) [0x561dd40141a1]
+=================================
+==== backtrace (tid:3547992) ====
+ 0  /lib/x86_64-linux-gnu/libucs.so.0(ucs_handle_error+0x2bc) [0x7efd4d0d064c]
+ 1  /lib/x86_64-linux-gnu/libucs.so.0(+0x3182f) [0x7efd4d0d082f]
+ 2  /lib/x86_64-linux-gnu/libucs.so.0(+0x319fa) [0x7efd4d0d09fa]
+ 3  /lib/x86_64-linux-gnu/libc.so.6(+0x3fd70) [0x7efd4ca4bd70]
+ 4  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_comm_create+0x2e6) [0x7efd4cd6be16]
+ 5  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_bcast_intra+0x3c) [0x7efd4cd5a3fc]
+ 6  /lib/x86_64-linux-gnu/libmpi.so.40(MPI_Bcast+0x140) [0x7efd4cca8d70]
+ 7  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x1a95) [0x5651e9eb8a95]
+ 8  /lib/x86_64-linux-gnu/libc.so.6(+0x29ca8) [0x7efd4ca35ca8]
+ 9  /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x85) [0x7efd4ca35d65]
+10  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x11a1) [0x5651e9eb81a1]
+=================================
+==== backtrace (tid:3547989) ====
+ 0  /lib/x86_64-linux-gnu/libucs.so.0(ucs_handle_error+0x2bc) [0x7f21ff46e64c]
+ 1  /lib/x86_64-linux-gnu/libucs.so.0(+0x3182f) [0x7f21ff46e82f]
+ 2  /lib/x86_64-linux-gnu/libucs.so.0(+0x319fa) [0x7f21ff46e9fa]
+ 3  /lib/x86_64-linux-gnu/libc.so.6(+0x3fd70) [0x7f21ff84bd70]
+ 4  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_comm_create+0x2e6) [0x7f21ffb6be16]
+ 5  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_bcast_intra+0x3c) [0x7f21ffb5a3fc]
+ 6  /lib/x86_64-linux-gnu/libmpi.so.40(MPI_Bcast+0x140) [0x7f21ffaa8d70]
+ 7  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x1a95) [0x55d130f30a95]
+ 8  /lib/x86_64-linux-gnu/libc.so.6(+0x29ca8) [0x7f21ff835ca8]
+ 9  /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x85) [0x7f21ff835d65]
+10  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x11a1) [0x55d130f301a1]
+=================================
+srun: error: ws2gpu1-ng.cs.unibo.it: tasks 4-7: Segmentation fault
+[ws1gpu2-ng:3523546:0:3523546] Caught signal 11 (Segmentation fault: address not mapped to object at address 0x7f2c7eb97be1)
+[ws1gpu2-ng:3523545:0:3523545] Caught signal 11 (Segmentation fault: address not mapped to object at address 0x7f77f301fbd3)
+[ws1gpu2-ng:3523547:0:3523547] Caught signal 11 (Segmentation fault: address not mapped to object at address 0x7f96291cbbc1)
+[ws1gpu2-ng:3523544:0:3523544] Caught signal 11 (Segmentation fault: address not mapped to object at address 0x7fed0aaeffc3)
+==== backtrace (tid:3523545) ====
+ 0  /lib/x86_64-linux-gnu/libucs.so.0(ucs_handle_error+0x2bc) [0x7f700de6e64c]
+ 1  /lib/x86_64-linux-gnu/libucs.so.0(+0x3182f) [0x7f700de6e82f]
+ 2  /lib/x86_64-linux-gnu/libucs.so.0(+0x319fa) [0x7f700de6e9fa]
+ 3  /lib/x86_64-linux-gnu/libc.so.6(+0x3fd70) [0x7f700e24bd70]
+ 4  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_comm_create+0x2e6) [0x7f700e56be16]
+ 5  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_bcast_intra+0x3c) [0x7f700e55a3fc]
+ 6  /lib/x86_64-linux-gnu/libmpi.so.40(MPI_Bcast+0x140) [0x7f700e4a8d70]
+ 7  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x1a95) [0x5570ec09fa95]
+ 8  /lib/x86_64-linux-gnu/libc.so.6(+0x29ca8) [0x7f700e235ca8]
+ 9  /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x85) [0x7f700e235d65]
+10  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x11a1) [0x5570ec09f1a1]
+=================================
+==== backtrace (tid:3523547) ====
+ 0  /lib/x86_64-linux-gnu/libucs.so.0(ucs_handle_error+0x2bc) [0x7f91d9ff964c]
+==== backtrace (tid:3523546) ====
+ 1  /lib/x86_64-linux-gnu/libucs.so.0(+0x3182f) [0x7f91d9ff982f]
+ 2  /lib/x86_64-linux-gnu/libucs.so.0(+0x319fa) [0x7f91d9ff99fa]
+ 3  /lib/x86_64-linux-gnu/libc.so.6(+0x3fd70) [0x7f91da811d70]
+ 4  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_comm_create+0x2e6) [0x7f91da56be16]
+ 5  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_bcast_intra+0x3c) [0x7f91da55a3fc]
+ 6  /lib/x86_64-linux-gnu/libmpi.so.40(MPI_Bcast+0x140) [0x7f91da4a8d70]
+ 7  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x1a95) [0x557280d39a95]
+ 8  /lib/x86_64-linux-gnu/libc.so.6(+0x29ca8) [0x7f91da7fbca8]
+ 9  /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x85) [0x7f91da7fbd65]
+10  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x11a1) [0x557280d391a1]
+==== backtrace (tid:3523544) ====
+ 0  /lib/x86_64-linux-gnu/libucs.so.0(ucs_handle_error+0x2bc) [0x7feafba0564c]
+ 1  /lib/x86_64-linux-gnu/libucs.so.0(+0x3182f) [0x7feafba0582f]
+ 2  /lib/x86_64-linux-gnu/libucs.so.0(+0x319fa) [0x7feafba059fa]
+ 3  /lib/x86_64-linux-gnu/libc.so.6(+0x3fd70) [0x7feafbe4bd70]
+ 4  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_comm_create+0x2e6) [0x7feafc16be16]
+ 5  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_bcast_intra+0x3c) [0x7feafc15a3fc]
+ 6  /lib/x86_64-linux-gnu/libmpi.so.40(MPI_Bcast+0x140) [0x7feafc0a8d70]
+ 7  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x1a95) [0x558411b39a95]
+=================================
+ 8  /lib/x86_64-linux-gnu/libc.so.6(+0x29ca8) [0x7feafbe35ca8]
+ 9  /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x85) [0x7feafbe35d65]
+10  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x11a1) [0x558411b391a1]
+=================================
+ 0  /lib/x86_64-linux-gnu/libucs.so.0(ucs_handle_error+0x2bc) [0x7f2b94a6e64c]
+ 1  /lib/x86_64-linux-gnu/libucs.so.0(+0x3182f) [0x7f2b94a6e82f]
+ 2  /lib/x86_64-linux-gnu/libucs.so.0(+0x319fa) [0x7f2b94a6e9fa]
+ 3  /lib/x86_64-linux-gnu/libc.so.6(+0x3fd70) [0x7f2b94e4bd70]
+ 4  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_comm_create+0x2e6) [0x7f2b9516be16]
+ 5  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_bcast_intra+0x3c) [0x7f2b9515a3fc]
+ 6  /lib/x86_64-linux-gnu/libmpi.so.40(MPI_Bcast+0x140) [0x7f2b950a8d70]
+ 7  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x1a95) [0x563551f8da95]
+ 8  /lib/x86_64-linux-gnu/libc.so.6(+0x29ca8) [0x7f2b94e35ca8]
+ 9  /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x85) [0x7f2b94e35d65]
+10  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x11a1) [0x563551f8d1a1]
+=================================
+srun: error: ws1gpu2-ng.cs.unibo.it: tasks 0-3: Segmentation fault
+-- Compiling mpi85 -- Execution time 3.253
+Processes 4
 Accuracy: MaxError: 0.000000e+00 | MAE: 0.000000e+00 | RMSE: 0.000000e+00 --
--- Compiling mpi86 -- Execution time 2.111
+-- Compiling mpi86 -- [ws2gpu1-ng:3548045:0:3548045] Caught signal 11 (Segmentation fault: address not mapped to object at address 0x7fb7df03c704)
+[ws2gpu1-ng:3548046:0:3548046] Caught signal 11 (Segmentation fault: address not mapped to object at address 0x7f2292578674)
+[ws2gpu1-ng:3548048:0:3548048] Caught signal 11 (Segmentation fault: address not mapped to object at address 0x7fb8eff0c684)
+[ws2gpu1-ng:3548047:0:3548047] Caught signal 11 (Segmentation fault: address not mapped to object at address 0x7f04443ac704)
+==== backtrace (tid:3548046) ====
+ 0  /lib/x86_64-linux-gnu/libucs.so.0(ucs_handle_error+0x2bc) [0x7f2569c5364c]
+ 1  /lib/x86_64-linux-gnu/libucs.so.0(+0x3182f) [0x7f2569c5382f]
+ 2  /lib/x86_64-linux-gnu/libucs.so.0(+0x319fa) [0x7f2569c539fa]
+ 3  /lib/x86_64-linux-gnu/libc.so.6(+0x3fd70) [0x7f256964bd70]
+ 4  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_comm_create+0x2e6) [0x7f256996be16]
+==== backtrace (tid:3548048) ====
+ 0  /lib/x86_64-linux-gnu/libucs.so.0(ucs_handle_error+0x2bc) [0x7fbf1adf764c]
+ 1  /lib/x86_64-linux-gnu/libucs.so.0(+0x3182f) [0x7fbf1adf782f]
+ 2  /lib/x86_64-linux-gnu/libucs.so.0(+0x319fa) [0x7fbf1adf79fa]
+ 3  /lib/x86_64-linux-gnu/libc.so.6(+0x3fd70) [0x7fbf1b60cd70]
+ 4  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_comm_create+0x2e6) [0x7fbf1b36be16]
+ 5  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_bcast_intra+0x3c) [0x7fbf1b35a3fc]
+ 6  /lib/x86_64-linux-gnu/libmpi.so.40(MPI_Bcast+0x140) [0x7fbf1b2a8d70]
+ 7  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x1a95) [0x557892674a95]
+ 8  /lib/x86_64-linux-gnu/libc.so.6(+0x29ca8) [0x7fbf1b5f6ca8]
+ 5  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_bcast_intra+0x3c) [0x7f256995a3fc]
+ 6  /lib/x86_64-linux-gnu/libmpi.so.40(MPI_Bcast+0x140) [0x7f25698a8d70]
+ 7  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x1a95) [0x561abfbf0a95]
+ 8  /lib/x86_64-linux-gnu/libc.so.6(+0x29ca8) [0x7f2569635ca8]
+ 9  /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x85) [0x7f2569635d65]
+10  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x11a1) [0x561abfbf01a1]
+=================================
+ 9  /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x85) [0x7fbf1b5f6d65]
+10  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x11a1) [0x5578926741a1]
+=================================
+==== backtrace (tid:3548045) ====
+ 0  /lib/x86_64-linux-gnu/libucs.so.0(ucs_handle_error+0x2bc) [0x7fb02da6e64c]
+ 1  /lib/x86_64-linux-gnu/libucs.so.0(+0x3182f) [0x7fb02da6e82f]
+ 2  /lib/x86_64-linux-gnu/libucs.so.0(+0x319fa) [0x7fb02da6e9fa]
+ 3  /lib/x86_64-linux-gnu/libc.so.6(+0x3fd70) [0x7fb02de4bd70]
+ 4  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_comm_create+0x2e6) [0x7fb02e16be16]
+ 5  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_bcast_intra+0x3c) [0x7fb02e15a3fc]
+ 6  /lib/x86_64-linux-gnu/libmpi.so.40(MPI_Bcast+0x140) [0x7fb02e0a8d70]
+ 7  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x1a95) [0x55f2049b5a95]
+ 8  /lib/x86_64-linux-gnu/libc.so.6(+0x29ca8) [0x7fb02de35ca8]
+ 9  /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x85) [0x7fb02de35d65]
+10  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x11a1) [0x55f2049b51a1]
+=================================
+==== backtrace (tid:3548047) ====
+ 0  /lib/x86_64-linux-gnu/libucs.so.0(ucs_handle_error+0x2bc) [0x7f03bacdb64c]
+ 1  /lib/x86_64-linux-gnu/libucs.so.0(+0x3182f) [0x7f03bacdb82f]
+ 2  /lib/x86_64-linux-gnu/libucs.so.0(+0x319fa) [0x7f03bacdb9fa]
+ 3  /lib/x86_64-linux-gnu/libc.so.6(+0x3fd70) [0x7f03ba64bd70]
+ 4  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_comm_create+0x2e6) [0x7f03ba96be16]
+ 5  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_bcast_intra+0x3c) [0x7f03ba95a3fc]
+ 6  /lib/x86_64-linux-gnu/libmpi.so.40(MPI_Bcast+0x140) [0x7f03ba8a8d70]
+ 7  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x1a95) [0x55ce8e01ea95]
+ 8  /lib/x86_64-linux-gnu/libc.so.6(+0x29ca8) [0x7f03ba635ca8]
+ 9  /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x85) [0x7f03ba635d65]
+10  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x11a1) [0x55ce8e01e1a1]
+=================================
+srun: error: ws2gpu1-ng.cs.unibo.it: tasks 4-7: Segmentation fault
+[ws1gpu2-ng:3523708:0:3523708] Caught signal 11 (Segmentation fault: address not mapped to object at address 0x7f628656bbd3)
+[ws1gpu2-ng:3523709:0:3523709] Caught signal 11 (Segmentation fault: address not mapped to object at address 0x7feb6ac8fbe1)
+[ws1gpu2-ng:3523710:0:3523710] Caught signal 11 (Segmentation fault: address not mapped to object at address 0x7ff35f4bbbc1)
+[ws1gpu2-ng:3523707:0:3523707] Caught signal 11 (Segmentation fault: address not mapped to object at address 0x7fee1a9fffc3)
+==== backtrace (tid:3523707) ====
+==== backtrace (tid:3523710) ====
+ 0  /lib/x86_64-linux-gnu/libucs.so.0(ucs_handle_error+0x2bc) [0x7ff4a740564c]
+ 1  /lib/x86_64-linux-gnu/libucs.so.0(+0x3182f) [0x7ff4a740582f]
+ 2  /lib/x86_64-linux-gnu/libucs.so.0(+0x319fa) [0x7ff4a74059fa]
+ 3  /lib/x86_64-linux-gnu/libc.so.6(+0x3fd70) [0x7ff4a784bd70]
+ 4  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_comm_create+0x2e6) [0x7ff4a7b6be16]
+==== backtrace (tid:3523708) ====
+ 0  /lib/x86_64-linux-gnu/libucs.so.0(ucs_handle_error+0x2bc) [0x7f657960564c]
+ 5  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_bcast_intra+0x3c) [0x7ff4a7b5a3fc]
+ 6  /lib/x86_64-linux-gnu/libmpi.so.40(MPI_Bcast+0x140) [0x7ff4a7aa8d70]
+ 7  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x1a95) [0x5559a8cffa95]
+ 8  /lib/x86_64-linux-gnu/libc.so.6(+0x29ca8) [0x7ff4a7835ca8]
+ 9  /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x85) [0x7ff4a7835d65]
+10  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x11a1) [0x5559a8cff1a1]
+=================================
+ 1  /lib/x86_64-linux-gnu/libucs.so.0(+0x3182f) [0x7f657960582f]
+ 2  /lib/x86_64-linux-gnu/libucs.so.0(+0x319fa) [0x7f65796059fa]
+ 3  /lib/x86_64-linux-gnu/libc.so.6(+0x3fd70) [0x7f6579a4bd70]
+ 4  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_comm_create+0x2e6) [0x7f6579d6be16]
+ 5  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_bcast_intra+0x3c) [0x7f6579d5a3fc]
+ 6  /lib/x86_64-linux-gnu/libmpi.so.40(MPI_Bcast+0x140) [0x7f6579ca8d70]
+ 7  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x1a95) [0x563bed742a95]
+ 8  /lib/x86_64-linux-gnu/libc.so.6(+0x29ca8) [0x7f6579a35ca8]
+ 9  /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x85) [0x7f6579a35d65]
+10  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x11a1) [0x563bed7421a1]
+=================================
+==== backtrace (tid:3523709) ====
+ 0  /lib/x86_64-linux-gnu/libucs.so.0(ucs_handle_error+0x2bc) [0x7fe9ebc9864c]
+ 1  /lib/x86_64-linux-gnu/libucs.so.0(+0x3182f) [0x7fe9ebc9882f]
+ 2  /lib/x86_64-linux-gnu/libucs.so.0(+0x319fa) [0x7fe9ebc989fa]
+ 3  /lib/x86_64-linux-gnu/libc.so.6(+0x3fd70) [0x7fe9eb64bd70]
+ 4  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_comm_create+0x2e6) [0x7fe9eb96be16]
+ 5  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_bcast_intra+0x3c) [0x7fe9eb95a3fc]
+ 6  /lib/x86_64-linux-gnu/libmpi.so.40(MPI_Bcast+0x140) [0x7fe9eb8a8d70]
+ 7  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x1a95) [0x558ce3047a95]
+ 8  /lib/x86_64-linux-gnu/libc.so.6(+0x29ca8) [0x7fe9eb635ca8]
+ 9  /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x85) [0x7fe9eb635d65]
+10  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x11a1) [0x558ce30471a1]
+=================================
+ 0  /lib/x86_64-linux-gnu/libucs.so.0(ucs_handle_error+0x2bc) [0x7fec9e24664c]
+ 1  /lib/x86_64-linux-gnu/libucs.so.0(+0x3182f) [0x7fec9e24682f]
+ 2  /lib/x86_64-linux-gnu/libucs.so.0(+0x319fa) [0x7fec9e2469fa]
+ 3  /lib/x86_64-linux-gnu/libc.so.6(+0x3fd70) [0x7fec9dc4bd70]
+ 4  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_comm_create+0x2e6) [0x7fec9df6be16]
+ 5  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_bcast_intra+0x3c) [0x7fec9df5a3fc]
+ 6  /lib/x86_64-linux-gnu/libmpi.so.40(MPI_Bcast+0x140) [0x7fec9dea8d70]
+ 7  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x1a95) [0x55d22a851a95]
+ 8  /lib/x86_64-linux-gnu/libc.so.6(+0x29ca8) [0x7fec9dc35ca8]
+ 9  /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x85) [0x7fec9dc35d65]
+10  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x11a1) [0x55d22a8511a1]
+=================================
+srun: error: ws1gpu2-ng.cs.unibo.it: tasks 0-3: Segmentation fault
+-- Compiling mpi86 -- Execution time 3.240
+Processes 4
 Accuracy: MaxError: 0.000000e+00 | MAE: 0.000000e+00 | RMSE: 0.000000e+00 --
--- Compiling mpi87 -- Execution time 2.145
+-- Compiling mpi87 -- [ws2gpu1-ng:3548111:0:3548111] Caught signal 11 (Segmentation fault: address not mapped to object at address 0x7f345b3b0704)
+[ws2gpu1-ng:3548113:0:3548113] Caught signal 11 (Segmentation fault: address not mapped to object at address 0x7f95c5224704)
+[ws2gpu1-ng:3548114:0:3548114] Caught signal 11 (Segmentation fault: address not mapped to object at address 0x7fe966e80684)
+==== backtrace (tid:3548111) ====
+ 0  /lib/x86_64-linux-gnu/libucs.so.0(ucs_handle_error+0x2bc) [0x7f33b210464c]
+ 1  /lib/x86_64-linux-gnu/libucs.so.0(+0x3182f) [0x7f33b210482f]
+ 2  /lib/x86_64-linux-gnu/libucs.so.0(+0x319fa) [0x7f33b21049fa]
+ 3  /lib/x86_64-linux-gnu/libc.so.6(+0x3fd70) [0x7f33b1a4bd70]
+ 4  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_comm_create+0x2e6) [0x7f33b1d6be16]
+ 5  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_bcast_intra+0x3c) [0x7f33b1d5a3fc]
+ 6  /lib/x86_64-linux-gnu/libmpi.so.40(MPI_Bcast+0x140) [0x7f33b1ca8d70]
+ 7  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x1a95) [0x55c7c0a64a95]
+ 8  /lib/x86_64-linux-gnu/libc.so.6(+0x29ca8) [0x7f33b1a35ca8]
+ 9  /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x85) [0x7f33b1a35d65]
+10  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x11a1) [0x55c7c0a641a1]
+=================================
+[ws2gpu1-ng:3548112:0:3548112] Caught signal 11 (Segmentation fault: address not mapped to object at address 0x7fb79f07c674)
+==== backtrace (tid:3548112) ====
+ 0  /lib/x86_64-linux-gnu/libucs.so.0(ucs_handle_error+0x2bc) [0x7fb06ac0564c]
+ 1  /lib/x86_64-linux-gnu/libucs.so.0(+0x3182f) [0x7fb06ac0582f]
+ 2  /lib/x86_64-linux-gnu/libucs.so.0(+0x319fa) [0x7fb06ac059fa]
+ 3  /lib/x86_64-linux-gnu/libc.so.6(+0x3fd70) [0x7fb06b04bd70]
+ 4  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_comm_create+0x2e6) [0x7fb06b36be16]
+ 5  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_bcast_intra+0x3c) [0x7fb06b35a3fc]
+ 6  /lib/x86_64-linux-gnu/libmpi.so.40(MPI_Bcast+0x140) [0x7fb06b2a8d70]
+ 7  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x1a95) [0x55b028c64a95]
+ 8  /lib/x86_64-linux-gnu/libc.so.6(+0x29ca8) [0x7fb06b035ca8]
+ 9  /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x85) [0x7fb06b035d65]
+10  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x11a1) [0x55b028c641a1]
+=================================
+==== backtrace (tid:3548113) ====
+ 0  /lib/x86_64-linux-gnu/libucs.so.0(ucs_handle_error+0x2bc) [0x7f924546e64c]
+ 1  /lib/x86_64-linux-gnu/libucs.so.0(+0x3182f) [0x7f924546e82f]
+ 2  /lib/x86_64-linux-gnu/libucs.so.0(+0x319fa) [0x7f924546e9fa]
+ 3  /lib/x86_64-linux-gnu/libc.so.6(+0x3fd70) [0x7f924584bd70]
+ 4  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_comm_create+0x2e6) [0x7f9245b6be16]
+ 5  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_bcast_intra+0x3c) [0x7f9245b5a3fc]
+ 6  /lib/x86_64-linux-gnu/libmpi.so.40(MPI_Bcast+0x140) [0x7f9245aa8d70]
+ 7  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x1a95) [0x55babff8fa95]
+ 8  /lib/x86_64-linux-gnu/libc.so.6(+0x29ca8) [0x7f9245835ca8]
+ 9  /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x85) [0x7f9245835d65]
+10  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x11a1) [0x55babff8f1a1]
+=================================
+==== backtrace (tid:3548114) ====
+ 0  /lib/x86_64-linux-gnu/libucs.so.0(ucs_handle_error+0x2bc) [0x7feea168564c]
+ 1  /lib/x86_64-linux-gnu/libucs.so.0(+0x3182f) [0x7feea168582f]
+ 2  /lib/x86_64-linux-gnu/libucs.so.0(+0x319fa) [0x7feea16859fa]
+ 3  /lib/x86_64-linux-gnu/libc.so.6(+0x3fd70) [0x7feea104bd70]
+ 4  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_comm_create+0x2e6) [0x7feea136be16]
+ 5  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_bcast_intra+0x3c) [0x7feea135a3fc]
+ 6  /lib/x86_64-linux-gnu/libmpi.so.40(MPI_Bcast+0x140) [0x7feea12a8d70]
+ 7  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x1a95) [0x55b97fe4ca95]
+ 8  /lib/x86_64-linux-gnu/libc.so.6(+0x29ca8) [0x7feea1035ca8]
+ 9  /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x85) [0x7feea1035d65]
+10  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x11a1) [0x55b97fe4c1a1]
+=================================
+srun: error: ws2gpu1-ng.cs.unibo.it: tasks 4-7: Segmentation fault
+[ws1gpu2-ng:3523878:0:3523878] Caught signal 11 (Segmentation fault: address not mapped to object at address 0x7fb78b06bbd3)
+[ws1gpu2-ng:3523879:0:3523879] Caught signal 11 (Segmentation fault: address not mapped to object at address 0x7f0a78d93be1)
+[ws1gpu2-ng:3523877:0:3523877] Caught signal 11 (Segmentation fault: address not mapped to object at address 0x7f773f0d3fc3)
+==== backtrace (tid:3523877) ====
+ 0  /lib/x86_64-linux-gnu/libucs.so.0(ucs_handle_error+0x2bc) [0x7f70d100564c]
+ 1  /lib/x86_64-linux-gnu/libucs.so.0(+0x3182f) [0x7f70d100582f]
+ 2  /lib/x86_64-linux-gnu/libucs.so.0(+0x319fa) [0x7f70d10059fa]
+ 3  /lib/x86_64-linux-gnu/libc.so.6(+0x3fd70) [0x7f70d144bd70]
+ 4  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_comm_create+0x2e6) [0x7f70d176be16]
+ 5  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_bcast_intra+0x3c) [0x7f70d175a3fc]
+ 6  /lib/x86_64-linux-gnu/libmpi.so.40(MPI_Bcast+0x140) [0x7f70d16a8d70]
+ 7  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x1a95) [0x562b33963a95]
+ 8  /lib/x86_64-linux-gnu/libc.so.6(+0x29ca8) [0x7f70d1435ca8]
+ 9  /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x85) [0x7f70d1435d65]
+10  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x11a1) [0x562b339631a1]
+=================================
+==== backtrace (tid:3523878) ====
+ 0  /lib/x86_64-linux-gnu/libucs.so.0(ucs_handle_error+0x2bc) [0x7fb07a8f864c]
+ 1  /lib/x86_64-linux-gnu/libucs.so.0(+0x3182f) [0x7fb07a8f882f]
+ 2  /lib/x86_64-linux-gnu/libucs.so.0(+0x319fa) [0x7fb07a8f89fa]
+ 3  /lib/x86_64-linux-gnu/libc.so.6(+0x3fd70) [0x7fb07a24bd70]
+ 4  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_comm_create+0x2e6) [0x7fb07a56be16]
+ 5  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_bcast_intra+0x3c) [0x7fb07a55a3fc]
+ 6  /lib/x86_64-linux-gnu/libmpi.so.40(MPI_Bcast+0x140) [0x7fb07a4a8d70]
+ 7  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x1a95) [0x558b86e11a95]
+ 8  /lib/x86_64-linux-gnu/libc.so.6(+0x29ca8) [0x7fb07a235ca8]
+ 9  /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x85) [0x7fb07a235d65]
+10  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x11a1) [0x558b86e111a1]
+=================================
+==== backtrace (tid:3523879) ====
+ 0  /lib/x86_64-linux-gnu/libucs.so.0(ucs_handle_error+0x2bc) [0x7f0d9220564c]
+ 1  /lib/x86_64-linux-gnu/libucs.so.0(+0x3182f) [0x7f0d9220582f]
+ 2  /lib/x86_64-linux-gnu/libucs.so.0(+0x319fa) [0x7f0d922059fa]
+ 3  /lib/x86_64-linux-gnu/libc.so.6(+0x3fd70) [0x7f0d9264bd70]
+ 4  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_comm_create+0x2e6) [0x7f0d9296be16]
+ 5  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_bcast_intra+0x3c) [0x7f0d9295a3fc]
+ 6  /lib/x86_64-linux-gnu/libmpi.so.40(MPI_Bcast+0x140) [0x7f0d928a8d70]
+ 7  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x1a95) [0x555b07d12a95]
+ 8  /lib/x86_64-linux-gnu/libc.so.6(+0x29ca8) [0x7f0d92635ca8]
+ 9  /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x85) [0x7f0d92635d65]
+10  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x11a1) [0x555b07d121a1]
+=================================
+[ws1gpu2-ng:3523880:0:3523880] Caught signal 11 (Segmentation fault: address not mapped to object at address 0x7f158d267bc1)
+==== backtrace (tid:3523880) ====
+ 0  /lib/x86_64-linux-gnu/libucs.so.0(ucs_handle_error+0x2bc) [0x7f12838e464c]
+ 1  /lib/x86_64-linux-gnu/libucs.so.0(+0x3182f) [0x7f12838e482f]
+ 2  /lib/x86_64-linux-gnu/libucs.so.0(+0x319fa) [0x7f12838e49fa]
+ 3  /lib/x86_64-linux-gnu/libc.so.6(+0x3fd70) [0x7f128324bd70]
+ 4  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_comm_create+0x2e6) [0x7f128356be16]
+ 5  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_bcast_intra+0x3c) [0x7f128355a3fc]
+ 6  /lib/x86_64-linux-gnu/libmpi.so.40(MPI_Bcast+0x140) [0x7f12834a8d70]
+ 7  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x1a95) [0x561d69eaaa95]
+ 8  /lib/x86_64-linux-gnu/libc.so.6(+0x29ca8) [0x7f1283235ca8]
+ 9  /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x85) [0x7f1283235d65]
+10  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x11a1) [0x561d69eaa1a1]
+=================================
+srun: error: ws1gpu2-ng.cs.unibo.it: tasks 0-3: Segmentation fault
+-- Compiling mpi87 -- Execution time 3.170
+Processes 4
 Accuracy: MaxError: 0.000000e+00 | MAE: 0.000000e+00 | RMSE: 0.000000e+00 --
--- Compiling mpi88 -- Execution time 1.995
+-- Compiling mpi88 -- [ws2gpu1-ng:3548166:0:3548166] Caught signal 11 (Segmentation fault: address not mapped to object at address 0x7f1855fbc704)
+[ws2gpu1-ng:3548167:0:3548167] Caught signal 11 (Segmentation fault: address not mapped to object at address 0x7f2e7a990674)
+[ws2gpu1-ng:3548168:0:3548168] Caught signal 11 (Segmentation fault: address not mapped to object at address 0x7fa93eedc704)
+==== backtrace (tid:3548167) ====
+ 0  /lib/x86_64-linux-gnu/libucs.so.0(ucs_handle_error+0x2bc) [0x7f299222e64c]
+ 1  /lib/x86_64-linux-gnu/libucs.so.0(+0x3182f) [0x7f299222e82f]
+ 2  /lib/x86_64-linux-gnu/libucs.so.0(+0x319fa) [0x7f299222e9fa]
+ 3  /lib/x86_64-linux-gnu/libc.so.6(+0x3fd70) [0x7f2991c4bd70]
+ 4  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_comm_create+0x2e6) [0x7f2991f6be16]
+ 5  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_bcast_intra+0x3c) [0x7f2991f5a3fc]
+ 6  /lib/x86_64-linux-gnu/libmpi.so.40(MPI_Bcast+0x140) [0x7f2991ea8d70]
+ 7  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x1a95) [0x561cbf759a95]
+ 8  /lib/x86_64-linux-gnu/libc.so.6(+0x29ca8) [0x7f2991c35ca8]
+ 9  /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x85) [0x7f2991c35d65]
+10  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x11a1) [0x561cbf7591a1]
+=================================
+[ws2gpu1-ng:3548169:0:3548169] Caught signal 11 (Segmentation fault: address not mapped to object at address 0x7fb943ea0684)
+==== backtrace (tid:3548166) ====
+ 0  /lib/x86_64-linux-gnu/libucs.so.0(ucs_handle_error+0x2bc) [0x7f1fab25664c]
+ 1  /lib/x86_64-linux-gnu/libucs.so.0(+0x3182f) [0x7f1fab25682f]
+ 2  /lib/x86_64-linux-gnu/libucs.so.0(+0x319fa) [0x7f1fab2569fa]
+==== backtrace (tid:3548168) ====
+ 0  /lib/x86_64-linux-gnu/libucs.so.0(ucs_handle_error+0x2bc) [0x7faece0c764c]
+ 1  /lib/x86_64-linux-gnu/libucs.so.0(+0x3182f) [0x7faece0c782f]
+ 2  /lib/x86_64-linux-gnu/libucs.so.0(+0x319fa) [0x7faece0c79fa]
+ 3  /lib/x86_64-linux-gnu/libc.so.6(+0x3fd70) [0x7faecda4bd70]
+ 3  /lib/x86_64-linux-gnu/libc.so.6(+0x3fd70) [0x7f1faac4bd70]
+ 4  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_comm_create+0x2e6) [0x7f1faaf6be16]
+ 5  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_bcast_intra+0x3c) [0x7f1faaf5a3fc]
+ 6  /lib/x86_64-linux-gnu/libmpi.so.40(MPI_Bcast+0x140) [0x7f1faaea8d70]
+ 7  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x1a95) [0x5588fb140a95]
+ 8  /lib/x86_64-linux-gnu/libc.so.6(+0x29ca8) [0x7f1faac35ca8]
+ 9  /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x85) [0x7f1faac35d65]
+10  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x11a1) [0x5588fb1401a1]
+=================================
+ 4  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_comm_create+0x2e6) [0x7faecdd6be16]
+ 5  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_bcast_intra+0x3c) [0x7faecdd5a3fc]
+ 6  /lib/x86_64-linux-gnu/libmpi.so.40(MPI_Bcast+0x140) [0x7faecdca8d70]
+ 7  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x1a95) [0x55601e98ba95]
+ 8  /lib/x86_64-linux-gnu/libc.so.6(+0x29ca8) [0x7faecda35ca8]
+ 9  /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x85) [0x7faecda35d65]
+10  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x11a1) [0x55601e98b1a1]
+=================================
+==== backtrace (tid:3548169) ====
+ 0  /lib/x86_64-linux-gnu/libucs.so.0(ucs_handle_error+0x2bc) [0x7fbec24dd64c]
+ 1  /lib/x86_64-linux-gnu/libucs.so.0(+0x3182f) [0x7fbec24dd82f]
+ 2  /lib/x86_64-linux-gnu/libucs.so.0(+0x319fa) [0x7fbec24dd9fa]
+ 3  /lib/x86_64-linux-gnu/libc.so.6(+0x3fd70) [0x7fbec1e4bd70]
+ 4  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_comm_create+0x2e6) [0x7fbec216be16]
+ 5  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_bcast_intra+0x3c) [0x7fbec215a3fc]
+ 6  /lib/x86_64-linux-gnu/libmpi.so.40(MPI_Bcast+0x140) [0x7fbec20a8d70]
+ 7  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x1a95) [0x55b9924cca95]
+ 8  /lib/x86_64-linux-gnu/libc.so.6(+0x29ca8) [0x7fbec1e35ca8]
+ 9  /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x85) [0x7fbec1e35d65]
+10  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x11a1) [0x55b9924cc1a1]
+=================================
+srun: error: ws2gpu1-ng.cs.unibo.it: tasks 4-7: Segmentation fault
+[ws1gpu2-ng:3524041:0:3524041] Caught signal 11 (Segmentation fault: address not mapped to object at address 0x7f55492a7be1)
+[ws1gpu2-ng:3524040:0:3524040] Caught signal 11 (Segmentation fault: address not mapped to object at address 0x7fd62d1cbbd3)
+[ws1gpu2-ng:3524042:0:3524042] Caught signal 11 (Segmentation fault: address not mapped to object at address 0x7f8858fbbbc1)
+[ws1gpu2-ng:3524039:0:3524039] Caught signal 11 (Segmentation fault: address not mapped to object at address 0x7fca40da7fc3)
+==== backtrace (tid:3524040) ====
+ 0  /lib/x86_64-linux-gnu/libucs.so.0(ucs_handle_error+0x2bc) [0x7fd1d95f764c]
+ 1  /lib/x86_64-linux-gnu/libucs.so.0(+0x3182f) [0x7fd1d95f782f]
+ 2  /lib/x86_64-linux-gnu/libucs.so.0(+0x319fa) [0x7fd1d95f79fa]
+ 3  /lib/x86_64-linux-gnu/libc.so.6(+0x3fd70) [0x7fd1d9e0cd70]
+ 4  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_comm_create+0x2e6) [0x7fd1d9b6be16]
+ 5  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_bcast_intra+0x3c) [0x7fd1d9b5a3fc]
+ 6  /lib/x86_64-linux-gnu/libmpi.so.40(MPI_Bcast+0x140) [0x7fd1d9aa8d70]
+ 7  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x1a95) [0x563d5ae6ea95]
+==== backtrace (tid:3524042) ====
+ 8  /lib/x86_64-linux-gnu/libc.so.6(+0x29ca8) [0x7fd1d9df6ca8]
+ 9  /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x85) [0x7fd1d9df6d65]
+10  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x11a1) [0x563d5ae6e1a1]
+=================================
+==== backtrace (tid:3524041) ====
+ 0  /lib/x86_64-linux-gnu/libucs.so.0(ucs_handle_error+0x2bc) [0x7f52c620564c]
+ 1  /lib/x86_64-linux-gnu/libucs.so.0(+0x3182f) [0x7f52c620582f]
+ 2  /lib/x86_64-linux-gnu/libucs.so.0(+0x319fa) [0x7f52c62059fa]
+ 3  /lib/x86_64-linux-gnu/libc.so.6(+0x3fd70) [0x7f52c664bd70]
+ 4  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_comm_create+0x2e6) [0x7f52c696be16]
+ 5  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_bcast_intra+0x3c) [0x7f52c695a3fc]
+ 6  /lib/x86_64-linux-gnu/libmpi.so.40(MPI_Bcast+0x140) [0x7f52c68a8d70]
+ 7  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x1a95) [0x560ba2b41a95]
+ 8  /lib/x86_64-linux-gnu/libc.so.6(+0x29ca8) [0x7f52c6635ca8]
+ 9  /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x85) [0x7f52c6635d65]
+10  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x11a1) [0x560ba2b411a1]
+=================================
+ 0  /lib/x86_64-linux-gnu/libucs.so.0(ucs_handle_error+0x2bc) [0x7f8fa906e64c]
+ 1  /lib/x86_64-linux-gnu/libucs.so.0(+0x3182f) [0x7f8fa906e82f]
+ 2  /lib/x86_64-linux-gnu/libucs.so.0(+0x319fa) [0x7f8fa906e9fa]
+ 3  /lib/x86_64-linux-gnu/libc.so.6(+0x3fd70) [0x7f8fa944bd70]
+==== backtrace (tid:3524039) ====
+ 0  /lib/x86_64-linux-gnu/libucs.so.0(ucs_handle_error+0x2bc) [0x7fcdc523264c]
+ 1  /lib/x86_64-linux-gnu/libucs.so.0(+0x3182f) [0x7fcdc523282f]
+ 2  /lib/x86_64-linux-gnu/libucs.so.0(+0x319fa) [0x7fcdc52329fa]
+ 3  /lib/x86_64-linux-gnu/libc.so.6(+0x3fd70) [0x7fcdc4c4bd70]
+ 4  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_comm_create+0x2e6) [0x7fcdc4f6be16]
+ 5  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_bcast_intra+0x3c) [0x7fcdc4f5a3fc]
+ 6  /lib/x86_64-linux-gnu/libmpi.so.40(MPI_Bcast+0x140) [0x7fcdc4ea8d70]
+ 7  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x1a95) [0x55b25e0f9a95]
+ 8  /lib/x86_64-linux-gnu/libc.so.6(+0x29ca8) [0x7fcdc4c35ca8]
+ 9  /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x85) [0x7fcdc4c35d65]
+10  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x11a1) [0x55b25e0f91a1]
+=================================
+ 4  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_comm_create+0x2e6) [0x7f8fa976be16]
+ 5  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_bcast_intra+0x3c) [0x7f8fa975a3fc]
+ 6  /lib/x86_64-linux-gnu/libmpi.so.40(MPI_Bcast+0x140) [0x7f8fa96a8d70]
+ 7  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x1a95) [0x55b80fddaa95]
+ 8  /lib/x86_64-linux-gnu/libc.so.6(+0x29ca8) [0x7f8fa9435ca8]
+ 9  /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x85) [0x7f8fa9435d65]
+10  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x11a1) [0x55b80fdda1a1]
+=================================
+srun: error: ws1gpu2-ng.cs.unibo.it: tasks 0-3: Segmentation fault
+-- Compiling mpi88 -- Execution time 2.808
+Processes 4
 Accuracy: MaxError: 0.000000e+00 | MAE: 0.000000e+00 | RMSE: 0.000000e+00 --
--- Compiling mpi89 -- Execution time 2.027
-
------* Test mpi with 16 threads completed *-----
-Accuracy: MaxError: 0.000000e+00 | MAE: 0.000000e+00 | RMSE: 0.000000e+00 --
--- Compiling mpi160 -- Execution time 2.052
-Accuracy: MaxError: 0.000000e+00 | MAE: 0.000000e+00 | RMSE: 0.000000e+00 --
--- Compiling mpi161 -- Execution time 2.497
-Accuracy: MaxError: 0.000000e+00 | MAE: 0.000000e+00 | RMSE: 0.000000e+00 --
--- Compiling mpi162 -- Execution time 2.057
-Accuracy: MaxError: 0.000000e+00 | MAE: 0.000000e+00 | RMSE: 0.000000e+00 --
--- Compiling mpi163 -- Execution time 2.073
-Accuracy: MaxError: 0.000000e+00 | MAE: 0.000000e+00 | RMSE: 0.000000e+00 --
--- Compiling mpi164 -- Execution time 2.036
-Accuracy: MaxError: 0.000000e+00 | MAE: 0.000000e+00 | RMSE: 0.000000e+00 --
--- Compiling mpi165 -- Execution time 2.033
-Accuracy: MaxError: 0.000000e+00 | MAE: 0.000000e+00 | RMSE: 0.000000e+00 --
--- Compiling mpi166 -- Execution time 3.047
-Accuracy: MaxError: 0.000000e+00 | MAE: 0.000000e+00 | RMSE: 0.000000e+00 --
--- Compiling mpi167 -- Execution time 2.498
-Accuracy: MaxError: 0.000000e+00 | MAE: 0.000000e+00 | RMSE: 0.000000e+00 --
--- Compiling mpi168 -- Execution time 2.938
-Accuracy: MaxError: 0.000000e+00 | MAE: 0.000000e+00 | RMSE: 0.000000e+00 --
--- Compiling mpi169 -- Execution time 2.085
-
------* Test mpi with 32 threads completed *-----
-Accuracy: MaxError: 0.000000e+00 | MAE: 0.000000e+00 | RMSE: 0.000000e+00 --
--- Compiling mpi320 -- Execution time 2.003
-Accuracy: MaxError: 0.000000e+00 | MAE: 0.000000e+00 | RMSE: 0.000000e+00 --
--- Compiling mpi321 -- Execution time 2.106
-Accuracy: MaxError: 0.000000e+00 | MAE: 0.000000e+00 | RMSE: 0.000000e+00 --
--- Compiling mpi322 -- Execution time 2.085
-Accuracy: MaxError: 0.000000e+00 | MAE: 0.000000e+00 | RMSE: 0.000000e+00 --
--- Compiling mpi323 -- Execution time 2.074
-Accuracy: MaxError: 0.000000e+00 | MAE: 0.000000e+00 | RMSE: 0.000000e+00 --
--- Compiling mpi324 -- Execution time 1.932
-Accuracy: MaxError: 0.000000e+00 | MAE: 0.000000e+00 | RMSE: 0.000000e+00 --
--- Compiling mpi325 -- Execution time 2.096
-Accuracy: MaxError: 0.000000e+00 | MAE: 0.000000e+00 | RMSE: 0.000000e+00 --
--- Compiling mpi326 -- Execution time 2.002
-Accuracy: MaxError: 0.000000e+00 | MAE: 0.000000e+00 | RMSE: 0.000000e+00 --
--- Compiling mpi327 -- Execution time 2.119
-Accuracy: MaxError: 0.000000e+00 | MAE: 0.000000e+00 | RMSE: 0.000000e+00 --
--- Compiling mpi328 -- Execution time 1.981
-Accuracy: MaxError: 0.000000e+00 | MAE: 0.000000e+00 | RMSE: 0.000000e+00 --
--- Compiling mpi329 -- Execution time 2.481
+-- Compiling mpi89 -- [ws2gpu1-ng:3548221:0:3548221] Caught signal 11 (Segmentation fault: address not mapped to object at address 0x7fd899f7c704)
+[ws2gpu1-ng:3548222:0:3548222] Caught signal 11 (Segmentation fault: address not mapped to object at address 0x7f30e770c674)
+[ws2gpu1-ng:3548224:0:3548224] Caught signal 11 (Segmentation fault: address not mapped to object at address 0x7fc1ec608684)
+[ws2gpu1-ng:3548223:0:3548223] Caught signal 11 (Segmentation fault: address not mapped to object at address 0x7fa3224c0704)
+==== backtrace (tid:3548221) ====
+ 0  /lib/x86_64-linux-gnu/libucs.so.0(ucs_handle_error+0x2bc) [0x7fdf6b70a64c]
+ 1  /lib/x86_64-linux-gnu/libucs.so.0(+0x3182f) [0x7fdf6b70a82f]
+ 2  /lib/x86_64-linux-gnu/libucs.so.0(+0x319fa) [0x7fdf6b70a9fa]
+ 3  /lib/x86_64-linux-gnu/libc.so.6(+0x3fd70) [0x7fdf6b04bd70]
+ 4  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_comm_create+0x2e6) [0x7fdf6b36be16]
+ 5  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_bcast_intra+0x3c) [0x7fdf6b35a3fc]
+ 6  /lib/x86_64-linux-gnu/libmpi.so.40(MPI_Bcast+0x140) [0x7fdf6b2a8d70]
+ 7  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x1a95) [0x55b412095a95]
+ 8  /lib/x86_64-linux-gnu/libc.so.6(+0x29ca8) [0x7fdf6b035ca8]
+ 9  /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x85) [0x7fdf6b035d65]
+10  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x11a1) [0x55b4120951a1]
+=================================
+==== backtrace (tid:3548222) ====
+ 0  /lib/x86_64-linux-gnu/libucs.so.0(ucs_handle_error+0x2bc) [0x7f371cabb64c]
+ 1  /lib/x86_64-linux-gnu/libucs.so.0(+0x3182f) [0x7f371cabb82f]
+ 2  /lib/x86_64-linux-gnu/libucs.so.0(+0x319fa) [0x7f371cabb9fa]
+ 3  /lib/x86_64-linux-gnu/libc.so.6(+0x3fd70) [0x7f371c44bd70]
+ 4  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_comm_create+0x2e6) [0x7f371c76be16]
+ 5  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_bcast_intra+0x3c) [0x7f371c75a3fc]
+ 6  /lib/x86_64-linux-gnu/libmpi.so.40(MPI_Bcast+0x140) [0x7f371c6a8d70]
+ 7  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x1a95) [0x556f9c191a95]
+ 8  /lib/x86_64-linux-gnu/libc.so.6(+0x29ca8) [0x7f371c435ca8]
+ 9  /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x85) [0x7f371c435d65]
+10  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x11a1) [0x556f9c1911a1]
+=================================
+==== backtrace (tid:3548224) ====
+ 0  /lib/x86_64-linux-gnu/libucs.so.0(ucs_handle_error+0x2bc) [0x7fc61709164c]
+ 1  /lib/x86_64-linux-gnu/libucs.so.0(+0x3182f) [0x7fc61709182f]
+ 2  /lib/x86_64-linux-gnu/libucs.so.0(+0x319fa) [0x7fc6170919fa]
+ 3  /lib/x86_64-linux-gnu/libc.so.6(+0x3fd70) [0x7fc616a4bd70]
+ 4  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_comm_create+0x2e6) [0x7fc616d6be16]
+ 5  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_bcast_intra+0x3c) [0x7fc616d5a3fc]
+ 6  /lib/x86_64-linux-gnu/libmpi.so.40(MPI_Bcast+0x140) [0x7fc616ca8d70]
+ 7  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x1a95) [0x559ad870ba95]
+ 8  /lib/x86_64-linux-gnu/libc.so.6(+0x29ca8) [0x7fc616a35ca8]
+ 9  /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x85) [0x7fc616a35d65]
+10  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x11a1) [0x559ad870b1a1]
+=================================
+==== backtrace (tid:3548223) ====
+ 0  /lib/x86_64-linux-gnu/libucs.so.0(ucs_handle_error+0x2bc) [0x7fa4df06e64c]
+ 1  /lib/x86_64-linux-gnu/libucs.so.0(+0x3182f) [0x7fa4df06e82f]
+ 2  /lib/x86_64-linux-gnu/libucs.so.0(+0x319fa) [0x7fa4df06e9fa]
+ 3  /lib/x86_64-linux-gnu/libc.so.6(+0x3fd70) [0x7fa4df44bd70]
+ 4  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_comm_create+0x2e6) [0x7fa4df76be16]
+ 5  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_bcast_intra+0x3c) [0x7fa4df75a3fc]
+ 6  /lib/x86_64-linux-gnu/libmpi.so.40(MPI_Bcast+0x140) [0x7fa4df6a8d70]
+ 7  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x1a95) [0x558e851d0a95]
+ 8  /lib/x86_64-linux-gnu/libc.so.6(+0x29ca8) [0x7fa4df435ca8]
+ 9  /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x85) [0x7fa4df435d65]
+10  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x11a1) [0x558e851d01a1]
+=================================
+srun: error: ws2gpu1-ng.cs.unibo.it: tasks 4-7: Segmentation fault
+[ws1gpu2-ng:3524203:0:3524203] Caught signal 11 (Segmentation fault: address not mapped to object at address 0x7f1a6dd87be1)
+[ws1gpu2-ng:3524204:0:3524204] Caught signal 11 (Segmentation fault: address not mapped to object at address 0x7f61166fbbc1)
+[ws1gpu2-ng:3524202:0:3524202] Caught signal 11 (Segmentation fault: address not mapped to object at address 0x7f87300d3bd3)
+[ws1gpu2-ng:3524201:0:3524201] Caught signal 11 (Segmentation fault: address not mapped to object at address 0x7f4824fcbfc3)
+==== backtrace (tid:3524202) ====
+ 0  /lib/x86_64-linux-gnu/libucs.so.0(ucs_handle_error+0x2bc) [0x7f80d220564c]
+ 1  /lib/x86_64-linux-gnu/libucs.so.0(+0x3182f) [0x7f80d220582f]
+ 2  /lib/x86_64-linux-gnu/libucs.so.0(+0x319fa) [0x7f80d22059fa]
+ 3  /lib/x86_64-linux-gnu/libc.so.6(+0x3fd70) [0x7f80d264bd70]
+ 4  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_comm_create+0x2e6) [0x7f80d296be16]
+ 5  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_bcast_intra+0x3c) [0x7f80d295a3fc]
+ 6  /lib/x86_64-linux-gnu/libmpi.so.40(MPI_Bcast+0x140) [0x7f80d28a8d70]
+ 7  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x1a95) [0x55a7d4e73a95]
+ 8  /lib/x86_64-linux-gnu/libc.so.6(+0x29ca8) [0x7f80d2635ca8]
+ 9  /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x85) [0x7f80d2635d65]
+10  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x11a1) [0x55a7d4e731a1]
+=================================
+==== backtrace (tid:3524203) ====
+ 0  /lib/x86_64-linux-gnu/libucs.so.0(ucs_handle_error+0x2bc) [0x7f1da2ead64c]
+ 1  /lib/x86_64-linux-gnu/libucs.so.0(+0x3182f) [0x7f1da2ead82f]
+ 2  /lib/x86_64-linux-gnu/libucs.so.0(+0x319fa) [0x7f1da2ead9fa]
+ 3  /lib/x86_64-linux-gnu/libc.so.6(+0x3fd70) [0x7f1da284bd70]
+ 4  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_comm_create+0x2e6) [0x7f1da2b6be16]
+ 5  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_bcast_intra+0x3c) [0x7f1da2b5a3fc]
+ 6  /lib/x86_64-linux-gnu/libmpi.so.40(MPI_Bcast+0x140) [0x7f1da2aa8d70]
+ 7  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x1a95) [0x55723315fa95]
+ 8  /lib/x86_64-linux-gnu/libc.so.6(+0x29ca8) [0x7f1da2835ca8]
+ 9  /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x85) [0x7f1da2835d65]
+10  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x11a1) [0x55723315f1a1]
+=================================
+==== backtrace (tid:3524204) ====
+ 0  /lib/x86_64-linux-gnu/libucs.so.0(ucs_handle_error+0x2bc) [0x7f66e8c0564c]
+ 1  /lib/x86_64-linux-gnu/libucs.so.0(+0x3182f) [0x7f66e8c0582f]
+ 2  /lib/x86_64-linux-gnu/libucs.so.0(+0x319fa) [0x7f66e8c059fa]
+ 3  /lib/x86_64-linux-gnu/libc.so.6(+0x3fd70) [0x7f66e904bd70]
+ 4  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_comm_create+0x2e6) [0x7f66e936be16]
+ 5  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_bcast_intra+0x3c) [0x7f66e935a3fc]
+ 6  /lib/x86_64-linux-gnu/libmpi.so.40(MPI_Bcast+0x140) [0x7f66e92a8d70]
+ 7  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x1a95) [0x5614d8034a95]
+ 8  /lib/x86_64-linux-gnu/libc.so.6(+0x29ca8) [0x7f66e9035ca8]
+ 9  /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x85) [0x7f66e9035d65]
+10  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x11a1) [0x5614d80341a1]
+=================================
+==== backtrace (tid:3524201) ====
+ 0  /lib/x86_64-linux-gnu/libucs.so.0(ucs_handle_error+0x2bc) [0x7f4fd9d0a64c]
+ 1  /lib/x86_64-linux-gnu/libucs.so.0(+0x3182f) [0x7f4fd9d0a82f]
+ 2  /lib/x86_64-linux-gnu/libucs.so.0(+0x319fa) [0x7f4fd9d0a9fa]
+ 3  /lib/x86_64-linux-gnu/libc.so.6(+0x3fd70) [0x7f4fd964bd70]
+ 4  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_comm_create+0x2e6) [0x7f4fd996be16]
+ 5  /lib/x86_64-linux-gnu/libmpi.so.40(mca_coll_han_bcast_intra+0x3c) [0x7f4fd995a3fc]
+ 6  /lib/x86_64-linux-gnu/libmpi.so.40(MPI_Bcast+0x140) [0x7f4fd98a8d70]
+ 7  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x1a95) [0x558eec796a95]
+ 8  /lib/x86_64-linux-gnu/libc.so.6(+0x29ca8) [0x7f4fd9635ca8]
+ 9  /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x85) [0x7f4fd9635d65]
+10  /home/students/alice.benatti4/calcolo-parallelo/progetto/ProgettoCP2526/src/./correlogramOut(+0x11a1) [0x558eec7961a1]
+=================================
+srun: error: ws1gpu2-ng.cs.unibo.it: tasks 0-3: Segmentation fault
+-- Compiling mpi89 -- Execution time 3.238
+Processes 4
