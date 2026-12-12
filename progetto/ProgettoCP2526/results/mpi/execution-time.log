@@ -190,3 +190,35 @@ Processes 6
 Accuracy: MaxError: 0.000000e+00 | MAE: 0.000000e+00 | RMSE: 0.000000e+00 --
 -- Compiling mpi69 -- Execution time 2.099
 Processes 6
+
+-----* Test mpi with 7 threads completed *-----
+Accuracy: MaxError: 0.000000e+00 | MAE: 0.000000e+00 | RMSE: 0.000000e+00 --
+-- Compiling mpi70 -- Execution time 3.024
+Processes 7
+Accuracy: MaxError: 0.000000e+00 | MAE: 0.000000e+00 | RMSE: 0.000000e+00 --
+-- Compiling mpi71 -- Execution time 1.869
+Processes 7
+Accuracy: MaxError: 0.000000e+00 | MAE: 0.000000e+00 | RMSE: 0.000000e+00 --
+-- Compiling mpi72 -- Execution time 1.408
+Processes 7
+Accuracy: MaxError: 0.000000e+00 | MAE: 0.000000e+00 | RMSE: 0.000000e+00 --
+-- Compiling mpi73 -- Execution time 1.872
+Processes 7
+Accuracy: MaxError: 0.000000e+00 | MAE: 0.000000e+00 | RMSE: 0.000000e+00 --
+-- Compiling mpi74 -- Execution time 1.608
+Processes 7
+Accuracy: MaxError: 0.000000e+00 | MAE: 0.000000e+00 | RMSE: 0.000000e+00 --
+-- Compiling mpi75 -- Execution time 1.743
+Processes 7
+Accuracy: MaxError: 0.000000e+00 | MAE: 0.000000e+00 | RMSE: 0.000000e+00 --
+-- Compiling mpi76 -- Execution time 1.861
+Processes 7
+Accuracy: MaxError: 0.000000e+00 | MAE: 0.000000e+00 | RMSE: 0.000000e+00 --
+-- Compiling mpi77 -- Execution time 1.742
+Processes 7
+Accuracy: MaxError: 0.000000e+00 | MAE: 0.000000e+00 | RMSE: 0.000000e+00 --
+-- Compiling mpi78 -- Execution time 1.854
+Processes 7
+Accuracy: MaxError: 0.000000e+00 | MAE: 0.000000e+00 | RMSE: 0.000000e+00 --
+-- Compiling mpi79 -- Execution time 1.862
+Processes 7
