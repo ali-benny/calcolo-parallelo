@@ -158,3 +158,14 @@ Processes 5
 Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
 -- Compiling mpi59 -- Execution time 1.421
 Processes 5
+
+-----* Test mpi with 6 threads completed *-----
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+-- Compiling mpi60 -- Execution time 1.179
+Processes 6
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+-- Compiling mpi61 -- Execution time 1.176
+Processes 6
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+-- Compiling mpi62 -- Execution time 1.182
+Processes 6
