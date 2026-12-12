@@ -49,11 +49,16 @@ for i in "${out[@]}"
 do
 	echo "-----* Test $i *-----"
 	\rm -f slurm-*.out
-	if [ "$3" = "--nodes" ] || [ "$3" = "-n" ]; then
-		sbatch --wait -N $4 -n $2 run-$1-program.sh $2 $i
+	if [ "$1" = "mpi" ]; then
+		sbatch --wait -n $2 ${4:+-N $4} run-mpi-program.sh $2 $i
 	else
 		sbatch --wait run-$1-program.sh $2 $i
 	fi
+	# if [ "$3" = "--nodes" ] || [ "$3" = "-n" ]; then
+	# 	sbatch --wait -N $4 -n $2 run-$1-program.sh $2 $i
+	# else
+	# 	sbatch --wait run-$1-program.sh $2 $i
+	# fi
 
 	# Calcolo accuratezza numerica rispetto ai risultati seriali
 	if [ -f "out1M.txt" ] && [ -f "$SERIAL_OUT" ]; then

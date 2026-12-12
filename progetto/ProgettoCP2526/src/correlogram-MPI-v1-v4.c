@@ -220,6 +220,7 @@ int main( int argc, char *argv[] )
 
     if (rank == 0) {
         printf("Execution time %.3f\n", elapsed);
+        printf("Processes %d\n", size);
         store(outputf);
         fclose(inputf);
         fclose(outputf);
