@@ -1,0 +1,323 @@
+
+-----* Test mpi with 1 threads completed *-----
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+-- Compiling mpi10 -- Execution time 5.132
+Processes 1
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+-- Compiling mpi11 -- Execution time 5.098
+Processes 1
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+-- Compiling mpi12 -- Execution time 5.087
+Processes 1
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+-- Compiling mpi13 -- Execution time 5.180
+Processes 1
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+-- Compiling mpi14 -- Execution time 5.093
+Processes 1
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+-- Compiling mpi15 -- Execution time 5.144
+Processes 1
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+-- Compiling mpi16 -- Execution time 5.090
+Processes 1
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+-- Compiling mpi17 -- Execution time 5.093
+Processes 1
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+-- Compiling mpi18 -- Execution time 5.094
+Processes 1
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+-- Compiling mpi19 -- Execution time 5.091
+Processes 1
+
+-----* Test mpi with 2 threads completed *-----
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+-- Compiling mpi20 -- Execution time 2.577
+Processes 2
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+-- Compiling mpi21 -- Execution time 2.591
+Processes 2
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+-- Compiling mpi22 -- Execution time 2.582
+Processes 2
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+-- Compiling mpi23 -- Execution time 2.571
+Processes 2
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+-- Compiling mpi24 -- Execution time 2.579
+Processes 2
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+-- Compiling mpi25 -- Execution time 2.602
+Processes 2
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+-- Compiling mpi26 -- Execution time 2.586
+Processes 2
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+-- Compiling mpi27 -- Execution time 2.627
+Processes 2
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+-- Compiling mpi28 -- Execution time 2.610
+Processes 2
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+-- Compiling mpi29 -- Execution time 2.583
+Processes 2
+
+-----* Test mpi with 3 threads completed *-----
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+-- Compiling mpi30 -- Execution time 1.746
+Processes 3
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+-- Compiling mpi31 -- Execution time 1.743
+Processes 3
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+-- Compiling mpi32 -- Execution time 1.725
+Processes 3
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+-- Compiling mpi33 -- Execution time 1.773
+Processes 3
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+-- Compiling mpi34 -- Execution time 1.826
+Processes 3
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+-- Compiling mpi35 -- Execution time 1.849
+Processes 3
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+-- Compiling mpi36 -- Execution time 1.730
+Processes 3
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+-- Compiling mpi37 -- Execution time 1.812
+Processes 3
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+-- Compiling mpi38 -- Execution time 1.785
+Processes 3
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+-- Compiling mpi39 -- Execution time 1.811
+Processes 3
+
+-----* Test mpi with 4 threads completed *-----
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+-- Compiling mpi40 -- Execution time 1.414
+Processes 4
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+-- Compiling mpi41 -- Execution time 1.402
+Processes 4
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+-- Compiling mpi42 -- Execution time 1.396
+Processes 4
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+-- Compiling mpi43 -- Execution time 1.405
+Processes 4
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+-- Compiling mpi44 -- Execution time 1.358
+Processes 4
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+-- Compiling mpi45 -- Execution time 1.396
+Processes 4
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+-- Compiling mpi46 -- Execution time 1.374
+Processes 4
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+-- Compiling mpi47 -- Execution time 1.378
+Processes 4
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+-- Compiling mpi48 -- Execution time 1.346
+Processes 4
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+-- Compiling mpi49 -- Execution time 1.350
+Processes 4
+
+-----* Test mpi with 5 threads completed *-----
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+-- Compiling mpi50 -- Execution time 1.501
+Processes 5
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+-- Compiling mpi51 -- Execution time 1.409
+Processes 5
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+-- Compiling mpi52 -- Execution time 1.404
+Processes 5
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+-- Compiling mpi53 -- Execution time 1.423
+Processes 5
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+-- Compiling mpi54 -- Execution time 1.684
+Processes 5
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+-- Compiling mpi55 -- Execution time 1.403
+Processes 5
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+-- Compiling mpi56 -- Execution time 1.412
+Processes 5
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+-- Compiling mpi57 -- Execution time 1.418
+Processes 5
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+-- Compiling mpi58 -- Execution time 1.407
+Processes 5
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+-- Compiling mpi59 -- Execution time 1.421
+Processes 5
+
+-----* Test mpi with 6 threads completed *-----
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+-- Compiling mpi60 -- Execution time 1.179
+Processes 6
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+-- Compiling mpi61 -- Execution time 1.176
+Processes 6
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+-- Compiling mpi62 -- Execution time 1.182
+Processes 6
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+-- Compiling mpi63 -- Execution time 1.176
+Processes 6
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+-- Compiling mpi64 -- Execution time 1.170
+Processes 6
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+-- Compiling mpi65 -- Execution time 1.177
+Processes 6
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+-- Compiling mpi66 -- Execution time 1.219
+Processes 6
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+-- Compiling mpi67 -- Execution time 1.175
+Processes 6
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+-- Compiling mpi68 -- Execution time 1.207
+Processes 6
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+-- Compiling mpi69 -- Execution time 1.179
+Processes 6
+
+-----* Test mpi with 7 threads completed *-----
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+-- Compiling mpi70 -- Execution time 1.129
+Processes 7
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+-- Compiling mpi71 -- Execution time 1.193
+Processes 7
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+-- Compiling mpi72 -- Execution time 1.127
+Processes 7
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+-- Compiling mpi73 -- Execution time 1.143
+Processes 7
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+-- Compiling mpi74 -- Execution time 1.118
+Processes 7
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+-- Compiling mpi75 -- Execution time 1.141
+Processes 7
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+-- Compiling mpi76 -- Execution time 0.812
+Processes 7
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+-- Compiling mpi77 -- Execution time 1.128
+Processes 7
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+-- Compiling mpi78 -- Execution time 1.128
+Processes 7
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+-- Compiling mpi79 -- Execution time 1.216
+Processes 7
+
+-----* Test mpi with 8 threads completed *-----
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+-- Compiling mpi80 -- Execution time 1.147
+Processes 8
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+-- Compiling mpi81 -- Execution time 1.151
+Processes 8
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+-- Compiling mpi82 -- Execution time 1.105
+Processes 8
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+-- Compiling mpi83 -- Execution time 1.090
+Processes 8
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+-- Compiling mpi84 -- Execution time 1.090
+Processes 8
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+-- Compiling mpi85 -- Execution time 1.243
+Processes 8
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+-- Compiling mpi86 -- Execution time 1.171
+Processes 8
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+-- Compiling mpi87 -- Execution time 1.098
+Processes 8
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+-- Compiling mpi88 -- Execution time 1.087
+Processes 8
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+-- Compiling mpi89 -- Execution time 1.114
+Processes 8
+
+-----* Test mpi with 5 threads completed *-----
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+-- Compiling mpi50 -- 0: cpu-bind=MASK - ws1gpu1-ng.cs.unibo.it, task  0  0 [3944386]: mask 0x1 set
+3: cpu-bind=MASK - ws1gpu2-ng.cs.unibo.it, task  3  0 [3545081]: mask 0x1 set
+0: cpu-bind=MASK - ws1gpu1-ng.cs.unibo.it, task  1  1 [3944387]: mask 0x2 set
+0: cpu-bind=MASK - ws1gpu1-ng.cs.unibo.it, task  2  2 [3944388]: mask 0x4 set
+3: cpu-bind=MASK - ws1gpu2-ng.cs.unibo.it, task  4  1 [3545082]: mask 0x2 set
+1: [ws1gpu1-ng][[19127,0],1][../../../../../../opal/mca/btl/tcp/btl_tcp_proc.c:266:mca_btl_tcp_proc_create_interface_graph] Unable to find reachable pairing between local and remote interfaces
+2: [ws1gpu1-ng][[19127,0],2][../../../../../../opal/mca/btl/tcp/btl_tcp_proc.c:266:mca_btl_tcp_proc_create_interface_graph] Unable to find reachable pairing between local and remote interfaces
+0: [ws1gpu1-ng][[19127,0],0][../../../../../../opal/mca/btl/tcp/btl_tcp_proc.c:266:mca_btl_tcp_proc_create_interface_graph] Unable to find reachable pairing between local and remote interfaces
+1: [ws1gpu1-ng][[19127,0],1][../../../../../../opal/mca/btl/tcp/btl_tcp_proc.c:266:mca_btl_tcp_proc_create_interface_graph] Unable to find reachable pairing between local and remote interfaces
+2: [ws1gpu1-ng][[19127,0],2][../../../../../../opal/mca/btl/tcp/btl_tcp_proc.c:266:mca_btl_tcp_proc_create_interface_graph] Unable to find reachable pairing between local and remote interfaces
+0: [ws1gpu1-ng][[19127,0],0][../../../../../../opal/mca/btl/tcp/btl_tcp_proc.c:266:mca_btl_tcp_proc_create_interface_graph] Unable to find reachable pairing between local and remote interfaces
+3: [ws1gpu2-ng][[19127,0],3][../../../../../../opal/mca/btl/tcp/btl_tcp_proc.c:266:mca_btl_tcp_proc_create_interface_graph] Unable to find reachable pairing between local and remote interfaces
+4: [ws1gpu2-ng][[19127,0],4][../../../../../../opal/mca/btl/tcp/btl_tcp_proc.c:266:mca_btl_tcp_proc_create_interface_graph] Unable to find reachable pairing between local and remote interfaces
+1: rank 1 su ws1gpu1-ng: calcolo 1.028 s
+0: rank 0 su ws1gpu1-ng: calcolo 1.034 s
+2: rank 2 su ws1gpu1-ng: calcolo 1.108 s
+4: rank 4 su ws1gpu2-ng: calcolo 1.526 s
+3: rank 3 su ws1gpu2-ng: calcolo 1.530 s
+0: Execution time 1.539
+0: Processes 5
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+-- Compiling mpi51 -- 3: cpu-bind=MASK - ws1gpu2-ng.cs.unibo.it, task  3  0 [3545129]: mask 0x1 set
+0: cpu-bind=MASK - ws1gpu1-ng.cs.unibo.it, task  0  0 [3944473]: mask 0x1 set
+3: cpu-bind=MASK - ws1gpu2-ng.cs.unibo.it, task  4  1 [3545130]: mask 0x2 set
+0: cpu-bind=MASK - ws1gpu1-ng.cs.unibo.it, task  1  1 [3944474]: mask 0x2 set
+0: cpu-bind=MASK - ws1gpu1-ng.cs.unibo.it, task  2  2 [3944475]: mask 0x4 set
+0: [ws1gpu1-ng][[33114,0],0][../../../../../../opal/mca/btl/tcp/btl_tcp_proc.c:266:mca_btl_tcp_proc_create_interface_graph] Unable to find reachable pairing between local and remote interfaces
+0: [ws1gpu1-ng][[33114,0],0][../../../../../../opal/mca/btl/tcp/btl_tcp_proc.c:266:mca_btl_tcp_proc_create_interface_graph] Unable to find reachable pairing between local and remote interfaces
+1: [ws1gpu1-ng][[33114,0],1][../../../../../../opal/mca/btl/tcp/btl_tcp_proc.c:266:mca_btl_tcp_proc_create_interface_graph] Unable to find reachable pairing between local and remote interfaces
+2: [ws1gpu1-ng][[33114,0],2][../../../../../../opal/mca/btl/tcp/btl_tcp_proc.c:266:mca_btl_tcp_proc_create_interface_graph] Unable to find reachable pairing between local and remote interfaces
+1: [ws1gpu1-ng][[33114,0],1][../../../../../../opal/mca/btl/tcp/btl_tcp_proc.c:266:mca_btl_tcp_proc_create_interface_graph] Unable to find reachable pairing between local and remote interfaces
+2: [ws1gpu1-ng][[33114,0],2][../../../../../../opal/mca/btl/tcp/btl_tcp_proc.c:266:mca_btl_tcp_proc_create_interface_graph] Unable to find reachable pairing between local and remote interfaces
+3: [ws1gpu2-ng][[33114,0],3][../../../../../../opal/mca/btl/tcp/btl_tcp_proc.c:266:mca_btl_tcp_proc_create_interface_graph] Unable to find reachable pairing between local and remote interfaces
+4: [ws1gpu2-ng][[33114,0],4][../../../../../../opal/mca/btl/tcp/btl_tcp_proc.c:266:mca_btl_tcp_proc_create_interface_graph] Unable to find reachable pairing between local and remote interfaces
+1: rank 1 su ws1gpu1-ng: calcolo 1.027 s
+2: rank 2 su ws1gpu1-ng: calcolo 1.035 s
+3: rank 3 su ws1gpu2-ng: calcolo 1.110 s
+4: rank 4 su ws1gpu2-ng: calcolo 1.525 s
+0: rank 0 su ws1gpu1-ng: calcolo 1.527 s
+0: Execution time 1.536
+0: Processes 5
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+-- Compiling mpi52 -- 3: cpu-bind=MASK - ws1gpu2-ng.cs.unibo.it, task  3  0 [3545252]: mask 0x1 set
+3: cpu-bind=MASK - ws1gpu2-ng.cs.unibo.it, task  4  1 [3545253]: mask 0x2 set
+0: cpu-bind=MASK - ws1gpu1-ng.cs.unibo.it, task  0  0 [3944557]: mask 0x1 set
+0: cpu-bind=MASK - ws1gpu1-ng.cs.unibo.it, task  1  1 [3944558]: mask 0x2 set
+0: cpu-bind=MASK - ws1gpu1-ng.cs.unibo.it, task  2  2 [3944559]: mask 0x4 set
+3: [ws1gpu2-ng][[4750,0],3][../../../../../../opal/mca/btl/tcp/btl_tcp_proc.c:266:mca_btl_tcp_proc_create_interface_graph] Unable to find reachable pairing between local and remote interfaces
+0: [ws1gpu1-ng][[4750,0],0][../../../../../../opal/mca/btl/tcp/btl_tcp_proc.c:266:mca_btl_tcp_proc_create_interface_graph] Unable to find reachable pairing between local and remote interfaces
+1: [ws1gpu1-ng][[4750,0],1][../../../../../../opal/mca/btl/tcp/btl_tcp_proc.c:266:mca_btl_tcp_proc_create_interface_graph] Unable to find reachable pairing between local and remote interfaces
+2: [ws1gpu1-ng][[4750,0],2][../../../../../../opal/mca/btl/tcp/btl_tcp_proc.c:266:mca_btl_tcp_proc_create_interface_graph] Unable to find reachable pairing between local and remote interfaces
+1: [ws1gpu1-ng][[4750,0],1][../../../../../../opal/mca/btl/tcp/btl_tcp_proc.c:266:mca_btl_tcp_proc_create_interface_graph] Unable to find reachable pairing between local and remote interfaces
+2: [ws1gpu1-ng][[4750,0],2][../../../../../../opal/mca/btl/tcp/btl_tcp_proc.c:266:mca_btl_tcp_proc_create_interface_graph] Unable to find reachable pairing between local and remote interfaces
+4: [ws1gpu2-ng][[4750,0],4][../../../../../../opal/mca/btl/tcp/btl_tcp_proc.c:266:mca_btl_tcp_proc_create_interface_graph] Unable to find reachable pairing between local and remote interfaces
+0: [ws1gpu1-ng][[4750,0],0][../../../../../../opal/mca/btl/tcp/btl_tcp_proc.c:266:mca_btl_tcp_proc_create_interface_graph] Unable to find reachable pairing between local and remote interfaces
+0: rank 0 su ws1gpu1-ng: calcolo 1.038 s
+4: rank 4 su ws1gpu2-ng: calcolo 1.062 s
+2: rank 2 su ws1gpu1-ng: calcolo 1.067 s
+3: rank 3 su ws1gpu2-ng: calcolo 1.524 s
+1: rank 1 su ws1gpu1-ng: calcolo 1.528 s
+0: Execution time 1.536
+0: Processes 5
+
+
