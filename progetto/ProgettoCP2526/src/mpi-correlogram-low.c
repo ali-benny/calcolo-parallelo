@@ -3,7 +3,7 @@
  * correlogram.c - Compute the correlogram of a time series
  *
  * Copyright (C) 2026 Moreno Marzolla
- * Copyright (C) 2026 Alice Benatti
+ * Copyright (C) 2026 Alice Benatti, matr. 0001241469
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU General Public License as published by
@@ -98,13 +98,11 @@ void autocorrelate( void )
     }
     mean /= nvalues;
 
-    /* Center the signal and compute the variance. */
+    /* Compute the variance. */
     float var = 0.0f;
     for (int i=0; i<nvalues; i++) {
-        signal[i] -= mean;
-        var += signal[i] * signal[i];
+        var += (signal[i] - mean)*(signal[i] - mean) / nvalues;
     }
-    var /= nvalues;
 
     /* Compute the lag-h autocorrelation. */
     int *recvcounts = (int*)malloc(size * sizeof(int));
@@ -125,22 +123,18 @@ void autocorrelate( void )
     if (local_coef == NULL && local_shifts > 0)     // malloc(0) can return NULL, but we don't want to abort in that case
         MPI_Abort(MPI_COMM_WORLD, EXIT_FAILURE);
     // for (int h=0; h<maxshifts; h++) {
-    double t0 = hpc_gettime();
-        for (int j = 0; j < local_shifts; j++) {
-        const int h = h_start + j;
-        const int limit = nvalues - h;
-        float ac = 0.0f;
-        for (int i=0; i < limit; i++)
-            ac += signal[i] * signal[i + h];
-        for (int i=limit; i < nvalues; i++)
-            ac += signal[i] * signal[i + h - nvalues];
-        local_coef[j] = (ac / nvalues) / var;
+    for (int j = 0; j < local_shifts; j++) { 
+        float ac = 0.0f; /* autocovariance */
+        int h = h_start + j;
+        for (int i=0; i < nvalues; i++) {
+            int idx = i + h;
+            if (idx >= nvalues) idx -= nvalues;
+            ac += (signal[i] - mean)*(signal[idx] - mean) / nvalues;
+            // ac += (signal[i] - mean)*(signal[(i+h)%nvalues] - mean) / nvalues;  // todo: meglio togliere la % è molto costosa
+        }
+        local_coef[j] = ac / var;
+        // coef[h] = ac / var;
     }
-    // fprintf(stderr, "rank %d: calcolo %.3f s\n", rank, hpc_gettime() - t0);
-char host[MPI_MAX_PROCESSOR_NAME];
-int len;
-MPI_Get_processor_name(host, &len);
-fprintf(stderr, "rank %d su %s: calcolo %.3f s\n", rank, host, hpc_gettime() - t0);
 
     // int MPI_Gatherv(const void *sendbuf, int sendcount, MPI_Datatype sendtype,
     //             void *recvbuf, const int recvcounts[], const int displs[],

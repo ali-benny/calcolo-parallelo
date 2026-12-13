@@ -3,6 +3,7 @@
  * correlogram.c - Compute the correlogram of a time series
  *
  * Copyright (C) 2026 Moreno Marzolla
+ * Copyright (C) 2026 Alice Benatti, matr. 0001241469
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU General Public License as published by

@@ -14,7 +14,7 @@
 
 = Introduzione
 // La sezione "Introduzione" conterrà una sintetica introduzione (indicativamente, 1-2 paragrafi) del lavoro che è stato svolto. Non serve ripetere le specifiche del progetto. È ovviamente possibile aggiungere altre sezioni oltre a quelle indicate qui.
-// 
+Il correlogramma è una funzione matematica che misura la correlazione tra un segnale e una sua versione ritardata nel tempo. In questo progetto, l'obiettivo principale è stato implementare un algoritmo per calcolare il correlogramma di un segnale utilizzando tecniche di parallelizzazione, al fine di migliorare le prestazioni computazionali. Sono state esplorate diverse strategie di parallelizzazione, tra cui OpenMP e MPI, per confrontare le loro efficienze e scalabilità.
 #include "intro-analisi.typ"
 #include "work-span.typ"
 
