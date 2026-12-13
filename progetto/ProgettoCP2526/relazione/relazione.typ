@@ -23,16 +23,11 @@
 
 = Versione MPI
 // Descrivere come il programma è stato parallelizzato sfruttando il parallelismo a memoria distribuita fornito da MPI, oppure il parallelismo massivo CUDA (solo uno dei due, a scelta). Analizzare le prestazioni della soluzione proposta.
-#lorem(100)
+#include "mpi.typ"
 
 = Conclusioni
 // Eventuali conclusioni, discussione generale dei risultati, discussione generale sul modello ecc.
-#lorem(150)
-== Confronto delle prestazioni e scalabilità
-
-== Overhead di memoria e comunicazione
-
-== Punti di forza e scelte architetturali
+#include "conclusioni.typ"
 
 = Riferimenti bibliografici
 // Nel caso in cui si sia consultata della documentazione, è utile indicarla nei riferimenti bibliografici. Ogni riferimento deve essere numerato, ed è necessario richiamarlo almeno una volta nel testo. Nel caso in cui non si sia consultata documentazione particolare, questa sezione può essere omessa.

@@ -22,7 +22,7 @@ Inoltre, è stato sostituito l'operatore di modulo (`%`) con un controllo condiz
 
 Per valutare l'effettivo impatto isolato dell'operatore di modulo rispetto al pattern di parallelizzazione, la versione `v3` riprende lo schema a grana fine della `v1` (parallelizzazione sul ciclo interno $i$ con `reduction` e `omp single`), applicando però l'ottimizzazione dell'indice tramite controllo condizionale `if` introdotta nella #link(<v2>)[`v2`].
 
-I test sperimentali confermano che la `v3` non apporta miglioramenti rispetto alla #link(<v2>)[`v2`] e in molti casi mostra prestazioni inferiori. Questo dimostra chiaramente come l'overhead dominante sia rappresentato dalle 2048 barriere di sincronizzazione e riduzioni di OpenMP, rendendo il modello a grana grossa della #link(<v2>)[`v2`] nettamente preferibile.
+I test sperimentali mostrano che la `v3` migliora la `v1` (1.82 s contro 2.76 s a 4 thread), ma resta di poco più lenta della `v2` (1.75 s), che ha speedup 3.54 contro 3.43. La differenza è compatibile con il maggior costo di sincronizzazione della grana fine.
 
 === `v4` | Pre-centramento dei dati ed eliminazione del branching <v4>
 
@@ -45,22 +45,25 @@ Questa versione combina la parallelizzazione a grana grossa sul ciclo esterno, l
 == Analisi e Confronto delle prestazioni
 Dall'evoluzione del codice emergono due concetti chiave per le prestazioni su architetture a memoria condivisa:
 
-1. *Superiorità della parallelizzazione Coarse-Grained:*
-   Nel problema del correlogramma, distribuire il ciclo esterno degli shift $h$ tra i thread azzera le comunicazioni e le barriere di sincronizzazione. Nella parallelizzazione Fine-Grained (ciclo $i$), sebbene il lavoro per iterazione sia elevato, l'overhead di 2048 sincronizzazioni `omp single` vanifica i benefici dei multi-core.
-2. *Rilevanza della Branch Elimination e Vettorializzazione:*
-   I processori moderni sfruttano la predizione delle diramazioni (_branch prediction_) e le uniche istruzioni SIMD/AVX per eseguire più operazioni in parallelo sullo stesso core. L'eliminazione degli `if` e del `%` nelle versioni `v4` e `v5` ha permesso al compilatore di generare codice vettoriale estremamente veloce.
+// 1. *Superiorità della parallelizzazione Coarse-Grained:*
+//    Nel problema del correlogramma, distribuire il ciclo esterno degli shift $h$ tra i thread azzera le comunicazioni e le barriere di sincronizzazione. Nella parallelizzazione Fine-Grained (ciclo $i$), sebbene il lavoro per iterazione sia elevato, l'overhead di 2048 sincronizzazioni `omp single` vanifica i benefici dei multi-core.
+// 2. *Rilevanza della Branch Elimination e Vettorializzazione:*
+//    I processori moderni sfruttano la predizione delle diramazioni (_branch prediction_) e le uniche istruzioni SIMD/AVX per eseguire più operazioni in parallelo sullo stesso core. L'eliminazione degli `if` e del `%` nelle versioni `v4` e `v5` ha permesso al compilatore di generare codice vettoriale estremamente veloce.
+
+1. *Grana grossa:* distribuendo il ciclo sugli shift $h$, i thread lavorano in modo indipendente e si sincronizzano solo alla fine del ciclo.
+2. *Ottimizzazione del ciclo interno:* la sostituzione del modulo e il centramento anticipato riducono il tempo con 1 thread da 8.93 s (`v1`) a 5.08 s (`v5`). Le misure sono state svolte senza ottimizzazioni del compilatore.
 
 Per confrontare le diverse versioni, sono stati effettuati dei test di scalabilità e prestazioni, confrontando i tempi di esecuzione e lo speedup ottenuto con diverse configurazioni di thread. I risultati sono ottenuti eseguendo il programma tramite uno script bash `test.sh` registrando i dati su $10$ esecuzioni indipendenti per ogni numero di thread ($p in {1, 2, 3, 4}$). È stata verificata la correttezza numerica monitorando l'errore massimo e il Root Mean Square Error (RMSE) rispetto alla versione seriale di riferimento.
 I risultati sono salvati in un file di log `execution-time.log` e successivamente elaborati tramite uno script Python `analytics.ipynb` per generare i grafici dei tempi di esecuzione e dello speedup.
 
 #figure(
-  image("../results/omp/output-exec-time.png", width: 80%),
+  image("plots_omp.pdf"),
   caption: [
    Diagramma di confronto dei tempi di esecuzione tra le versioni OpenMP testate.
   ],
 )<omp-time>
 
-Come mostrato nel grafico dei tempi @omp-time, si osserva una netta riduzione del tempo di calcolo nel passaggio da `v1` a `v5`. La versione finale `v5` registra il minor tempo assoluto sia ad $1$ thread ($5.09 text(" s")$) sia a $4$ thread ($1.50 text(" s")$), evidenziando l'impatto combinato dell'ottimizzazione sequenziale e del parallelismo.
+Come mostrato nel grafico dei tempi @omp-time, si osserva una netta riduzione del tempo di calcolo nel passaggio da `v1` a `v5`. La versione finale `v5` registra il minor tempo assoluto sia ad $1$ thread ($5.08 text("s")$) sia a $4$ thread ($1.42 text("s")$), evidenziando l'impatto combinato dell'ottimizzazione sequenziale e del parallelismo.
 
 // #figure(
 //   image("../results/omp/output-speedup.png", width: 80%),
@@ -73,34 +76,40 @@ Come mostrato nel grafico dei tempi @omp-time, si osserva una netta riduzione de
 // - *Effetti di Cache:* Con più thread attivi, il sottoproblema assegnato a ciascun core presenta un'impronta di memoria ridotta che trova posto interamente nelle cache di livello L1/L2 locali al core, azzerando i tempi di attesa per l'accesso alla memoria RAM principale.
 // - *Baseline di riferimento:* Lo Speedup è calcolato rispetto alla versione baseline sequenziale (`v1` ad $1$ thread, $T_1 = 8.90 text(" s")$). Le ottimizzazioni algoritmiche introdotte in `v4`/`v5` (rimozione del modulo e pre-centramento) riducono le istruzioni totali già a livello mono-thread, amplificando il rapporto $T_{1, text("v1")} / T_{p, text("vX")}$.
 
-// ==== Tabella Riassuntiva delle Prestazioni
+==== Tabella Riassuntiva delle Prestazioni
 
-// A seguire viene presentata la sintesi dei tempi di calcolo, dello Speedup e dell'Efficienza calcolati a $4$ thread per le cinque versioni sviluppate.
-// #align(center)[
-//   #table(
-//     columns: (auto, auto, auto, auto, auto, auto),
-//     align: (left, center, center, center, center, center),
-//     stroke: (x, y) => if y == 0 { (bottom: 1pt + black) } else { 0.5pt + gray },
-//     fill: (x, y) => if y == 0 { rgb("f0f0f0") } else { none },
+A seguire viene presentata la sintesi dei tempi di calcolo, dello Speedup e dell'Efficienza calcolati a $4$ thread per le cinque versioni sviluppate.
+#align(center)[
+  #table(
+    columns: (auto, auto, auto, auto, auto, auto),
+    align: (left, center, center, center, center, center),
+    stroke: (x, y) => if y == 0 { (bottom: 1pt + black) } else { 0.5pt + gray },
+    fill: (x, y) => if y == 0 { rgb("f0f0f0") } else { none },
     
-//     // Intestazioni
-//     [Versione], 
-//     [$T_"seq"$], 
-//     [$T_"par"$], 
-//     [Speedup], 
-//     [Efficienza], 
-//     [Mean Max Error],
+    // Intestazioni
+    [Versione], 
+    [$T_1$], 
+    [$T_4$], 
+    [Speedup], 
+    [Efficienza], 
+    [Mean Max Error],
 
-//     // Riga v1
-//     [v1], [8.90 s], [2.73 s], [3.26$times$], [81.5%],  [$approx 5.1 dot 10^(-5)$],
-//     // Riga v2
-//     [v2], [8.08 s], [1.77 s], [5.03$times$], [125.8%], [$approx 3.6 dot 10^(-4)$],
-//     // Riga v3
-//     [v3], [6.32 s], [2.04 s], [4.36$times$], [109.1%], [$approx 5.4 dot 10^(-5)$],
-//     // Riga v4
-//     [v4], [5.15 s], [1.54 s], [5.77$times$], [144.1%], [$approx 3.5 dot 10^(-4)$],
-//     // Riga v5
-//     [v5], [5.09 s], [1.50 s], [5.95$times$], [148.7%], [$approx 3.9 dot 10^(-4)$],
-//   )
-// ]
+    // Riga v1
+    [v1], [8.93 s], [2.76 s], [3.23$times$], [0.81],  [$approx 5.7 dot 10^(-5)$],
+    // Riga v2
+    [v2], [6.21 s], [1.75 s], [3.54$times$], [0.89], [$approx 3.9 dot 10^(-4)$],
+    // Riga v3
+    [v3], [6.22 s], [1.82 s], [3.43$times$], [0.86], [$approx 5.8 dot 10^(-5)$],
+    // Riga v4
+    [v4], [5.14 s], [1.42 s], [3.63$times$], [0.91], [$approx 3.9 dot 10^(-4)$],
+    // Riga v5
+    [v5], [5.08 s], [1.42 s], [3.58$times$], [0.90], [$approx 3.9 dot 10^(-4)$],
+  )
+]
 
+// Versione	T(1)	T(4)	Speedup	Efficienza	Errore max
+// v1	8.93	2.76	3.23	0.81	5.7·10⁻⁵
+// v2	6.21	1.75	3.54	0.89	3.9·10⁻⁴
+// v3	6.22	1.82	3.43	0.86	5.8·10⁻⁵
+// v4	5.14	1.42	3.63	0.91	3.9·10⁻⁴
+// v5	5.08	1.42	3.58	0.90	3.9·10⁻⁴
