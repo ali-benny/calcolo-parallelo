@@ -5,7 +5,7 @@
 #figure(
   image("plots_omp_mpi.pdf"),
   caption: [
-   Diagramma di confronto dei tempi di esecuzione tra le versioni OpenMP e MPI testate.
+   Diagramma di confronto dei tempi di esecuzione, speedup ed efficienza tra le versioni OpenMP e MPI testate.
   ],
 )<graphs>
 

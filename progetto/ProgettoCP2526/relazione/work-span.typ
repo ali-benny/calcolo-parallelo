@@ -17,7 +17,7 @@ for (h = 0; h < M; h++) {
 }
 ```
 
-=== Dipendenze
+== Dipendenze
 
 #let it(t, ..s) = box(stroke: 0.6pt + green.darken(20%), radius: 3pt, inset: 5pt,
   align(center, stack(spacing: 4pt, t, ..s)))
@@ -43,7 +43,7 @@ Come mostrato in @dip:
 - Le iterazioni su $h$ non dipendono tra loro (`ac` è privata): il ciclo esterno si parallelizza direttamente.
 - Tra i cicli, S2 richiede il valore finale di `mean`, S4 il segnale centrato e S5 il valore finale di `var`.
 
-=== Work e span
+== Work e span
 
 Si assume costo $Theta(1)$ per le operazioni elementari, riduzioni ad albero e costo trascurabile per la creazione dei thread.
 

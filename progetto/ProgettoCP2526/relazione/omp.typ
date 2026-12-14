@@ -10,13 +10,13 @@ Di seguito viene descritta l'evoluzione delle versioni sviluppate.
 
 L'approccio iniziale ha applicato direttamente le direttive OpenMP al codice sequenziale originale, parallelizzando il ciclo interno dell'indice $i$ tramite una `reduction` sulla somma dell'autocovarianza per ciascun $"lag" h$. Per evitare l'overhead dovuto alla frequente creazione e distruzione del pool di thread a ogni iterazione del ciclo esterno degli shift $h$, si è creata un'unica regione parallela all'esterno e si è fatto uso della direttiva `#pragma omp single` per le operazioni scalari, quali l'azzeramento dell'autocovarianza e il salvataggio dei coefficienti in `coef[h]`.
 
-Tuttavia, questo approccio a grana fine (_fine-grained_) introduce la clausola `single` a ogni spostamento $h$, generando 2048 barriere di sincronizzazione implicite che limitano fortemente la scalabilità. Inoltre, nel ciclo interno viene mantenuto l'operatore di modulo (`%`), operazione aritmetica estremamente onerosa ad ogni iterazione.
+Tuttavia, questo approccio a grana fine introduce la clausola `single` a ogni spostamento $h$, generando 2048 barriere di sincronizzazione implicite che limitano fortemente la scalabilità. Inoltre, nel ciclo interno viene mantenuto l'operatore di modulo, operazione aritmetica estremamente onerosa ad ogni iterazione.
 
 === `v2` | Parallelizzazione a grana grossa e ottimizzazione del modulo <v2>
 
-Per eliminare l'overhead di sincronizzazione, si è spostata la direttiva `#pragma omp parallel for` sul ciclo esterno degli shift $h$ (parallelizzazione a grana grossa, _coarse-grained_). In questo modo la regione parallela viene aperta e chiusa una sola volta e ciascun thread elabora in totale autonomia un blocco di shift. 
+Per eliminare l'overhead di sincronizzazione, si è spostata la direttiva `#pragma omp parallel for` sul ciclo esterno degli shift $h$. In questo modo la regione parallela viene aperta e chiusa una sola volta e ciascun thread elabora in totale autonomia un blocco di shift. 
 
-Inoltre, è stato sostituito l'operatore di modulo (`%`) con un controllo condizionale `if (idx >= nvalues)`, riducendo l'impatto computazionale delle divisioni intere nel ciclo critico.
+Inoltre, è stato sostituito l'operatore di modulo con un controllo condizionale `if (idx >= nvalues)`, riducendo l'impatto computazionale delle divisioni intere nel ciclo critico.
 
 === `v3` | Confronto a grana fine con ottimizzazione dell'indice <v3>
 
@@ -32,7 +32,7 @@ Per incrementare ulteriormente l'efficienza, si è eliminata del tutto la presen
 1. Un primo ciclo per $i in [0, "limit")$, che accede direttamente a `centered[i + h]` in memoria contigua;
 2. Un secondo ciclo per $i in ["limit", "nvalues")$, che gestisce il wrap-around circolare accedendo a `centered[i + h - nvalues]`.
 
-L'assenza di diramazioni condizionali (_branch elimination_) rende il flusso di esecuzione del tutto lineare e prevedibile. Questo diminuisce le penalità dovute alla predizione errata dei salti (_branch misprediction_) e consente all'hardware della CPU di sfruttare al massimo il pipelining delle istruzioni a livello di singolo core (ILP), riducendo drasticamente i cicli di clock necessari per completare le iterazioni.
+L'assenza di diramazioni condizionali (_branch elimination_) rende il flusso di esecuzione del tutto lineare e prevedibile.
 
 === `v5` | Centramento in-place del segnale <v5>
 
@@ -52,40 +52,41 @@ Dall'evoluzione del codice emergono due concetti chiave per le prestazioni su ar
 #figure(
   image("plots_omp.pdf"),
   caption: [
-   Diagramma di confronto dei tempi di esecuzione tra le versioni OpenMP testate.
+   Diagramma di confronto dei tempi di esecuzione, speedup ed efficienza tra le versioni OpenMP testate.
   ],
 )<omp-time>
 
 Come mostrato nel grafico dei tempi @omp-time, si osserva una netta riduzione del tempo di calcolo nel passaggio da `v1` a `v5`. La versione finale `v5` registra il minor tempo assoluto sia ad $1$ thread ($5.08 text("s")$) sia a $4$ thread ($1.42 text("s")$), evidenziando l'impatto combinato dell'ottimizzazione sequenziale e del parallelismo.
 
-// ==== Tabella Riassuntiva delle Prestazioni
 
-// A seguire viene presentata la sintesi dei tempi di calcolo, dello Speedup e dell'Efficienza calcolati a $4$ thread per le cinque versioni sviluppate.
-// #align(center)[
-//   #table(
-//     columns: (auto, auto, auto, auto, auto, auto),
-//     align: (left, center, center, center, center, center),
-//     stroke: (x, y) => if y == 0 { (bottom: 1pt + black) } else { 0.5pt + gray },
-//     fill: (x, y) => if y == 0 { rgb("f0f0f0") } else { none },
+==== Tabella Riassuntiva delle Prestazioni
+
+A seguire viene presentata la sintesi dei tempi di calcolo, dello Speedup e dell'Efficienza calcolati a $4$ thread per le cinque versioni sviluppate.
+#align(center)[
+  #table(
+    columns: (auto, auto, auto, auto, auto, auto),
+    align: (left, center, center, center, center, center),
+    stroke: (x, y) => if y == 0 { (bottom: 1pt + black) } else { 0.5pt + gray },
+    fill: (x, y) => if y == 0 { rgb("f0f0f0") } else { none },
     
-//     // Intestazioni
-//     [Versione], 
-//     [$T_1$], 
-//     [$T_4$], 
-//     [Speedup], 
-//     [Efficienza], 
-//     [Mean Max Error],
+    // Intestazioni
+    [Versione], 
+    [$T_1$], 
+    [$T_4$], 
+    [Speedup], 
+    [Efficienza], 
+    [Mean Max Error],
 
-//     // Riga v1
-//     [v1], [8.93 s], [2.76 s], [3.23$times$], [0.81],  [$approx 5.7 dot 10^(-5)$],
-//     // Riga v2
-//     [v2], [6.21 s], [1.75 s], [3.54$times$], [0.89], [$approx 3.9 dot 10^(-4)$],
-//     // Riga v3
-//     [v3], [6.22 s], [1.82 s], [3.43$times$], [0.86], [$approx 5.8 dot 10^(-5)$],
-//     // Riga v4
-//     [v4], [5.14 s], [1.42 s], [3.63$times$], [0.91], [$approx 3.9 dot 10^(-4)$],
-//     // Riga v5
-//     [v5], [5.08 s], [1.42 s], [3.58$times$], [0.90], [$approx 3.9 dot 10^(-4)$],
-//   )
-// ]
+    // Riga v1
+    [v1], [8.93 s], [2.76 s], [3.23$times$], [0.81],  [$approx 5.7 dot 10^(-5)$],
+    // Riga v2
+    [v2], [6.21 s], [1.75 s], [3.54$times$], [0.89], [$approx 3.9 dot 10^(-4)$],
+    // Riga v3
+    [v3], [6.22 s], [1.82 s], [3.43$times$], [0.86], [$approx 5.8 dot 10^(-5)$],
+    // Riga v4
+    [v4], [5.14 s], [1.42 s], [3.63$times$], [0.91], [$approx 3.9 dot 10^(-4)$],
+    // Riga v5
+    [v5], [5.08 s], [1.42 s], [3.58$times$], [0.90], [$approx 3.9 dot 10^(-4)$],
+  )
+]
 

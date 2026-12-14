@@ -24,11 +24,13 @@ Per quanto riguarda la decomposizione del lavoro, si è scelto di suddividere i 
 
 // Risultati: MPI base e ottimizzato, speedup ed efficienza, il calo a p = 5 e lo sbilanciamento tra rank, di causa non identificata. Le tre frasi che ci sono ora vanno scritte come paragrafo.
 
-Come spiegato nella #link(<omp-confronto>)[sezione di confronto delle versioni OpenMP], le due versioni base e ottimizzato di MPI sfruttano lo stesso approccio dei test e analisi dei risultati. In questo caso però, si è voluto testare anche con 5, 6, 7, 8 processi (enfatizzata dall'area azzurra nella @mpi-graphs di seguito), per valutare l'effetto della distribuzione dei lag tra un numero di processi non divisibile per il numero totale di lag. I risultati mostrano che la versione ottimizzata migliora le prestazioni rispetto alla versione base, con tempi di esecuzione più brevi e uno speedup maggiore. Tuttavia, si osserva un calo delle prestazioni quando si utilizzano 5 processi, dovuto a uno sbilanciamento nel carico di lavoro tra i processi dato dalle macchine del cluster HPC del dipartimento che hanno al massimo 2 nodi da 4 core.
+Come spiegato nella #link(<omp-confronto>)[sezione di confronto delle versioni OpenMP], le due versioni base e ottimizzato di MPI sfruttano lo stesso approccio dei test e analisi dei risultati. Si è testato anche con 5, 6, 7 e 8 processi per valutare la scalabilità oltre un nodo.
+
+I risultati mostrano che la versione ottimizzata migliora le prestazioni rispetto alla versione base. Si osserva un calo delle prestazioni con 5 processi, ma le misure non permettono di attribuirlo a una causa specifica. In alcune esecuzioni si sono rilevati rank più lenti degli altri anche usando 4 processi su un solo nodo; pertanto, lo sbilanciamento osservato non è spiegato dal numero di nodi disponibili e la sua causa resta da identificare.
 
 #figure(
   image("plots_mpi.pdf"),
   caption: [
-   Diagramma di confronto dei tempi di esecuzione tra le versioni MPI testate.
+   Diagramma di confronto dei tempi di esecuzione, speedup ed efficienza tra le versioni MPI testate.
   ],
 )<mpi-graphs>
