@@ -32,7 +32,7 @@ Per incrementare ulteriormente l'efficienza, si è eliminata del tutto la presen
 1. Un primo ciclo per $i in [0, "limit")$, che accede direttamente a `centered[i + h]` in memoria contigua;
 2. Un secondo ciclo per $i in ["limit", "nvalues")$, che gestisce il wrap-around circolare accedendo a `centered[i + h - nvalues]`.
 
-L'assenza di diramazioni condizionali (_branch elimination_) rende il flusso di esecuzione del tutto lineare e prevedibile. Questo azzera le penalità dovute alla predizione errata dei salti (_branch misprediction_) e consente all'hardware della CPU di sfruttare al massimo il pipelining delle istruzioni a livello di singolo core (ILP), riducendo drasticamente i cicli di clock necessari per completare le iterazioni.
+L'assenza di diramazioni condizionali (_branch elimination_) rende il flusso di esecuzione del tutto lineare e prevedibile. Questo diminuisce le penalità dovute alla predizione errata dei salti (_branch misprediction_) e consente all'hardware della CPU di sfruttare al massimo il pipelining delle istruzioni a livello di singolo core (ILP), riducendo drasticamente i cicli di clock necessari per completare le iterazioni.
 
 === `v5` | Centramento in-place del segnale <v5>
 
@@ -40,4 +40,52 @@ Basandosi sulla struttura ottimizzata della `v4`, la versione `v5` elimina l'all
 
 Questa versione combina la parallelizzazione a grana grossa sul ciclo esterno, l'assenza di branching e riduzioni nei cicli interni e un'impronta di memoria minima senza allocazioni aggiuntive, rappresentando la soluzione finale più efficiente.
 
-// TODO: perché la parallelizzazione coarse-grained sul ciclo dei lag $h$ batte quella fine-grained con reduction, e come il padding elimina i branch condizionali). 
+=== Analisi e Confronto delle versioni <omp-confronto>
+Per confrontare le diverse versioni, sono stati effettuati dei test di scalabilità e prestazioni, confrontando i tempi di esecuzione e lo speedup ottenuto con diverse configurazioni di thread. I risultati sono ottenuti eseguendo il programma tramite uno script bash `test.sh` registrando i dati su $10$ esecuzioni indipendenti per ogni numero di thread ($p in {1, 2, 3, 4}$). È stata verificata la correttezza numerica monitorando l'errore massimo e il Root Mean Square Error (RMSE) rispetto alla versione seriale di riferimento.
+I risultati sono salvati in un file di log `execution-time.log` e successivamente elaborati tramite uno script Python `analytics.ipynb` per generare i grafici dei tempi di esecuzione, dello speedup ed efficienza.
+
+Dall'evoluzione del codice emergono due concetti chiave per le prestazioni su architetture a memoria condivisa:
+
+1. *Grana grossa:* distribuendo il ciclo sugli shift $h$, i thread lavorano in modo indipendente e si sincronizzano solo alla fine del ciclo.
+2. *Ottimizzazione del ciclo interno:* la sostituzione del modulo e il centramento anticipato riducono il tempo con 1 thread da 8.93 s (`v1`) a 5.08 s (`v5`). Le misure sono state svolte senza ottimizzazioni del compilatore.
+
+#figure(
+  image("plots_omp.pdf"),
+  caption: [
+   Diagramma di confronto dei tempi di esecuzione tra le versioni OpenMP testate.
+  ],
+)<omp-time>
+
+Come mostrato nel grafico dei tempi @omp-time, si osserva una netta riduzione del tempo di calcolo nel passaggio da `v1` a `v5`. La versione finale `v5` registra il minor tempo assoluto sia ad $1$ thread ($5.08 text("s")$) sia a $4$ thread ($1.42 text("s")$), evidenziando l'impatto combinato dell'ottimizzazione sequenziale e del parallelismo.
+
+// ==== Tabella Riassuntiva delle Prestazioni
+
+// A seguire viene presentata la sintesi dei tempi di calcolo, dello Speedup e dell'Efficienza calcolati a $4$ thread per le cinque versioni sviluppate.
+// #align(center)[
+//   #table(
+//     columns: (auto, auto, auto, auto, auto, auto),
+//     align: (left, center, center, center, center, center),
+//     stroke: (x, y) => if y == 0 { (bottom: 1pt + black) } else { 0.5pt + gray },
+//     fill: (x, y) => if y == 0 { rgb("f0f0f0") } else { none },
+    
+//     // Intestazioni
+//     [Versione], 
+//     [$T_1$], 
+//     [$T_4$], 
+//     [Speedup], 
+//     [Efficienza], 
+//     [Mean Max Error],
+
+//     // Riga v1
+//     [v1], [8.93 s], [2.76 s], [3.23$times$], [0.81],  [$approx 5.7 dot 10^(-5)$],
+//     // Riga v2
+//     [v2], [6.21 s], [1.75 s], [3.54$times$], [0.89], [$approx 3.9 dot 10^(-4)$],
+//     // Riga v3
+//     [v3], [6.22 s], [1.82 s], [3.43$times$], [0.86], [$approx 5.8 dot 10^(-5)$],
+//     // Riga v4
+//     [v4], [5.14 s], [1.42 s], [3.63$times$], [0.91], [$approx 3.9 dot 10^(-4)$],
+//     // Riga v5
+//     [v5], [5.08 s], [1.42 s], [3.58$times$], [0.90], [$approx 3.9 dot 10^(-4)$],
+//   )
+// ]
+

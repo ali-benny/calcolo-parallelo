@@ -1,4 +1,4 @@
-== Analisi delle dipendenze, work e span
+= Analisi delle dipendenze, work e span
 
 L'analisi riguarda la versione più ottimizzata di OpenMP, escludendo l'I/O. $N$ è il numero di campioni (`nvalues`), $M$ il numero di lag (`maxshifts`, con $M <= N$). Si numerano le istruzioni dei cicli:
 
