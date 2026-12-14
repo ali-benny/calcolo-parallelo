@@ -1,18 +1,71 @@
-== Analisi Work e Span
-Siano $N$ il numero di campioni del segnale (`nvalues`) e $M$ il numero massimo di lag da calcolare (`maxshifts`, con $M <= N$). Per valutare la complessità asintotica dell'algoritmo parallelo nel modello Work-Span, 
-// + Ogni operazione aritmetica elementare, assegnamento o accesso in memoria ha costo costante $Theta(1)$.
-// + Le riduzioni parallele (`reduction(+:...)`) su $N$ elementi sono eseguite tramite alberi binari di sincronizzazione con profondità logaritmica $Theta(log N)$.
- operazioni di I/O (`read_signal` e `store`) sono eseguite sequenzialmente, vengono quindi escluse dall'analisi.
+== Analisi delle dipendenze, work e span
 
-- *Calcolo della media (`mean`):* ciclo parallelo con riduzione su $N$ elementi, da cui $W_("mean") = Theta(N)$ e $D_("mean") = Theta(log N)$.
-- *Centramento in-place e varianza (`var`):* ciclo parallelo su $N$ elementi con aggiornamento in-place di `signal` e riduzione finale, da cui $W_("var") = Theta(N)$ e $D_("var") = Theta(log N)$.
-- *Calcolo dei coefficienti (`coef`):* il ciclo esterno di $M$ iterazioni è completamente parallelo (`#pragma omp parallel for`), mentre il corpo interno esegue sequenzialmente $N$ iterazioni suddivise nei due cicli senza branch. Pertanto: $W_("corr") = Theta(M dot N)$ e $D_("corr") = Theta(N)$.
+L'analisi riguarda la versione più ottimizzata di OpenMP, escludendo l'I/O. $N$ è il numero di campioni (`nvalues`), $M$ il numero di lag (`maxshifts`, con $M <= N$). Si numerano le istruzioni dei cicli:
 
-Complessivamente si ottiene:
-$ W = Theta(N) + Theta(N) + Theta(M dot N) = Theta(M dot N) $
-$ D = Theta(log N) + Theta(log N) + Theta(N) = Theta(N) $
+```c
+for (i = 0; i < N; i++)
+    mean += signal[i];                        // S1
+for (i = 0; i < N; i++) {
+    signal[i] -= mean;                        // S2
+    var += signal[i] * signal[i];             // S3
+}
+for (h = 0; h < M; h++) {
+    float ac = 0.0f;
+    for (i = 0; i < N; i++)                   // diviso in due cicli nel codice
+        ac += signal[i] * signal[(i+h) % N];  // S4
+    coef[h] = (ac / N) / var;                 // S5
+}
+```
 
-Il grado di parallelismo disponibile è quindi:
-$ W / D = Theta(M dot N) / Theta(N) = Theta(M) $
+=== Dipendenze
 
-Sebbene la parallelizzazione a grana fine presenti uno span teorico inferiore nella sola fase di calcolo ($Theta(M log N)$ contro $Theta(N)$ quando $M log N << N$), su architetture reali in cui $P << M$ (nel nostro caso $P <= 4$ e $M = 2048$), il parallelismo $Theta(M)$ satura completamente i core disponibili evitando al contempo l'overhead delle $M$ barriere di sincronizzazione implicite.
+#let it(t, ..s) = box(stroke: 0.6pt + green.darken(20%), radius: 3pt, inset: 5pt,
+  align(center, stack(spacing: 4pt, t, ..s)))
+#let riga(..c) = grid(columns: c.pos().len(), column-gutter: 7pt, align: horizon, ..c)
+
+#figure(
+  stack(spacing: 10pt,
+    riga([Ciclo 1], it($i=0$, [S1]), [$arrow.l$], it($i=1$, [S1]), [$arrow.l$], it($i=2$, [S1])),
+    riga([Ciclo 2], it($i=0$, [S2], [$arrow.t$], [S3]), [$arrow.l$ #text(size: 8pt)[(S3)]],
+      it($i=1$, [S2], [$arrow.t$], [S3]), [$arrow.l$ #text(size: 8pt)[(S3)]],
+      it($i=2$, [S2], [$arrow.t$], [S3])),
+    riga([Ciclo 3],
+      it($h=0$, [S4 ($i=0$)], [$arrow.t$], [S4 ($i=1$)], [$arrow.t$], [$dots.v$], [S5]),
+      it($h=1$, [S4 ($i=0$)], [$arrow.t$], [S4 ($i=1$)], [$arrow.t$], [$dots.v$], [S5]),
+      [$dots.c$]),
+  ),
+  caption: [Dipendenze RAW. Ogni freccia punta all'istruzione da cui si dipende.],
+) <dip>
+
+Come mostrato in @dip:
+- S1, S3 e S4 hanno una dipendenza RAW _loop-carried_ sull'accumulatore (`mean`, `var`, `ac`). Per S1 e S3 si risolve con `reduction`.
+- S3 dipende da S2 nella stessa iterazione (_loop-independent_), quindi non impedisce la parallelizzazione.
+- Le iterazioni su $h$ non dipendono tra loro (`ac` è privata): il ciclo esterno si parallelizza direttamente.
+- Tra i cicli, S2 richiede il valore finale di `mean`, S4 il segnale centrato e S5 il valore finale di `var`.
+
+=== Work e span
+
+Si assume costo $Theta(1)$ per le operazioni elementari, riduzioni ad albero e costo trascurabile per la creazione dei thread.
+
+#align(center, table(
+  columns: 3, align: (left, center, center),
+	stroke: (x, y) => if y == 0 { (bottom: 1pt + black) } else { 0.5pt + gray },
+	fill: (x, y) => if y == 0 { rgb("f0f0f0") } else { none },
+  [*Fase*], [*Work*], [*Span*],
+  [Media], [$Theta(N)$], [$Theta(log N)$],
+  [Centramento e varianza], [$Theta(N)$], [$Theta(log N)$],
+  [Coefficienti], [$Theta(M N)$], [$Theta(N)$],
+  [*Totale*], [$Theta(M N)$], [$Theta(N)$],
+))
+
+Lo span dei coefficienti è $Theta(N)$ perché gli $M$ lag sono indipendenti, mentre ciascuno è una catena di $N$ accumuli eseguita da un solo thread. Il grado di parallelismo, cioè lo speedup massimo teorico, è
+$ W / D = Theta(M N) / Theta(N) = Theta(M) $
+
+Con $P = M$ processori il tempo è $T_P = Theta(N)$, da cui:
+- speedup $S = Theta(M N) \/ Theta(N) = Theta(M)$;
+- efficienza $E = S \/ P = Theta(1)$;
+- costo $P dot T_P = Theta(M N)$, dello stesso ordine del work: l'algoritmo è _cost-optimal_.
+
+Nelle misure $P <= 4 << M = 2048$, quindi ci si attende uno speedup quasi lineare, coerente con il valore 3.58 ottenuto con 4 thread.
+
+La versione a grana fine (`v1`) esegue gli $M$ lag in sequenza, ciascuno con una riduzione: lo span è $Theta(M log N)$. È minore di $Theta(N)$ se $M log N << N$, ma introduce una sincronizzazione per ogni lag.
