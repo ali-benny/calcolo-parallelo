@@ -1,23 +1,18 @@
 // a parità di carico, in alcune esecuzioni due processi impiegano molto più degli altri;
 // il tempo totale è deciso dai processi più lenti;
 // succede sia su uno sia su due nodi, e la causa non è stata identificata.
-
-La versione MPI del calcolo del correlogramma sfrutta l'analisi e il confronto delle evoluzioni della #link(<omp>)[versione OpenMP], adottando un approccio a memoria distribuita. In particolare, partendo dalla #link(<v2>)[v2] si implementa una versione base che replica il segnale su ogni processo e calcola i coefficienti di correlazione per un blocco di lag assegnato a ciascun processo. Successivamente, si introduce una versione ottimizzata, sfruttando e prendendo ispirazione dalle ottimizzazioni della #link(<v5>)[v5] che migliora l'efficienza complessiva del calcolo. 
+La versione MPI adotta un approccio a memoria distribuita. La versione _base_ parallelizza il ciclo sui lag, come la #link(<v2>)[`v2`], e sostituisce il modulo con un controllo condizionale. La versione _ottimizzata_ riusa il ciclo interno della #link(<v5>)[`v5`]\; le comunicazioni sono identiche nelle due versioni.
 
 Processo di calcolo:
 1. Il rank 0 legge il file di input e invia a tutti i processi il numero di campioni $N$ e l'intero segnale tramite due chiamate a `MPI_Bcast`.
 2. Ogni processo calcola localmente la media e la varianza del segnale, evitando la necessità di comunicare questi valori tra i processi.
 3. I coefficienti di autocorrelazione vengono calcolati in parallelo, con ciascun processo che elabora un blocco contiguo di lag. La divisione dei lag tra i processi è uniforme, con eventuali lag rimanenti assegnati ai primi processi.
-4. I coefficienti calcolati da ciascun processo vengono raccolti nel rank 0 tramite una chiamata a `MPI_Gatherv`, che consente di gestire blocchi di dimensioni diverse
+4. I coefficienti calcolati da ciascun processo vengono raccolti nel rank 0 tramite una chiamata a `MPI_Gatherv`, che consente di gestire blocchi di dimensioni diverse.
 
 == Scelte implementative
-Per quanto riguarda la decomposizione del lavoro, si è scelto di suddividere i lag tra i processi in modo uniforme, assegnando a ciascun processo un blocco contiguo di lag da calcolare. Questa scelta permette di bilanciare il carico di lavoro tra i processi e ridurre al minimo la comunicazione necessaria per raccogliere i risultati finali. In particolare, ogni processo calcola la media e la varianza del segnale localmente, questa scelta evita la necessità di comunicare questi valori tra i processi, riducendo ulteriormente il sovraccarico di comunicazione.
+Ogni processo possiede una copia completa del segnale (memoria $Theta(N)$ per processo), perché ogni lag lo usa per intero: distribuirlo richiederebbe ulteriori scambi di dati. Media e varianza sono ricalcolate da tutti: si evitano comunicazioni al costo di $Theta(N)$ operazioni ridondanti per processo.
 
-// misura del tempo (massimo con Reduce, Bcast esclusa)
-Il tempo di esecuzione totale del calcolo è misurato come il massimo tra i tempi di esecuzione dei singoli processi, ottenuto tramite una chiamata a `MPI_Reduce`. Le operazioni di broadcasting iniziale del segnale e del numero di campioni non sono incluse nella misura del tempo, in quanto rappresentano un overhead iniziale che non influisce direttamente sul calcolo dei coefficienti di autocorrelazione.
-
-// memoria Θ(N) per processo
-Il costo di memoria per ciascun processo è Θ(N), in quanto ogni processo mantiene una copia completa del segnale. Questa scelta è motivata dal fatto che ogni lag richiede l'accesso all'intero segnale per il calcolo dei coefficienti di autocorrelazione, rendendo impraticabile una decomposizione del segnale tra i processi.
+Il tempo misurato parte dopo una `MPI_Barrier`, comprende calcolo e `MPI_Gatherv` ed è il massimo tra i processi (`MPI_Reduce`). La `MPI_Bcast` iniziale è esclusa: poiché è un overhead della parallelizzazione, gli speedup riportati non ne tengono conto.
 
 == Analisi e Confronto delle versioni
 
@@ -25,7 +20,10 @@ Il costo di memoria per ciascun processo è Θ(N), in quanto ogni processo manti
 
 Come spiegato nella #link(<omp-confronto>)[sezione di confronto delle versioni OpenMP], le due versioni base e ottimizzato di MPI sfruttano lo stesso approccio dei test e analisi dei risultati. Si è testato anche con 5, 6, 7 e 8 processi per valutare la scalabilità oltre un nodo, dato che per i test si è utilizzato il Cluster HPC del dipartimento composto da due nodi da 4 core ciascuno.
 
-I risultati mostrano che la versione ottimizzata migliora le prestazioni rispetto alla versione base. Si osserva un calo delle prestazioni con 5 processi, ma le misure non permettono di attribuirlo a una causa specifica. In alcune esecuzioni si sono rilevati rank più lenti degli altri anche usando 4 processi su un solo nodo; pertanto, lo sbilanciamento osservato non è spiegato dal numero di nodi disponibili e la sua causa resta da identificare.
+Nella  @mpi-graphs si riporta la mediana di 10 esecuzioni. Con 1 processo l'ottimizzazione riduce il tempo da 7.25 s a 5.09 s. La versione ottimizzata raggiunge con 4 processi uno speedup di 3.70 (efficienza 0.92) e con 8 processi di 4.55 (efficienza 0.57).
+
+Passando da 4 a 5 processi il tempo aumenta da 1.38 s a 1.55 s. In prove dedicate, a parità di carico, alcuni processi hanno impiegato circa il 50% in più degli altri, determinando il tempo totale. Il fenomeno è comparso anche con 4 processi su un solo nodo; la causa non è stata identificata.
+// TODO: sarebbe carino fare un'analisi più approfondita del fenomeno, ma non è richiesto dal progetto. O almeno fare supposizioni plausibili, tipo che il processo più lento sia quello che riceve più dati da Gatherv, o che ci siano interferenze tra processi su uno stesso core.
 
 #figure(
   image("plots_mpi.pdf"),

@@ -1,4 +1,4 @@
-#set page(paper: "a4", margin: (x: 2cm, y: 2.5cm), numbering: "1")
+#set page(paper: "a4", margin: (x: 1.75cm, y: 2.2cm), numbering: "1")
 #set text(font: "Inter", lang: "it", size: 10.5pt)
 #set par(justify: true)
 #show heading: set text(font: ("Lora"),  lang: "it")
@@ -27,5 +27,5 @@ Il correlogramma è una funzione matematica che misura la correlazione tra un se
 // Eventuali conclusioni, discussione generale dei risultati, discussione generale sul modello ecc.
 #include "conclusioni.typ"
 
-= Riferimenti bibliografici
+// = Riferimenti bibliografici
 // Nel caso in cui si sia consultata della documentazione, è utile indicarla nei riferimenti bibliografici. Ogni riferimento deve essere numerato, ed è necessario richiamarlo almeno una volta nel testo. Nel caso in cui non si sia consultata documentazione particolare, questa sezione può essere omessa.

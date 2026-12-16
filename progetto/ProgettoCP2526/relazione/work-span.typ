@@ -19,7 +19,7 @@ for (h = 0; h < M; h++) {
 
 == Dipendenze
 
-#let it(t, ..s) = box(stroke: 0.6pt + green.darken(20%), radius: 3pt, inset: 5pt,
+#let it(t, ..s) = box(stroke: 0.6pt + gray.darken(20%), radius: 3pt, inset: 5pt,
   align(center, stack(spacing: 4pt, t, ..s)))
 #let riga(..c) = grid(columns: c.pos().len(), column-gutter: 7pt, align: horizon, ..c)
 
