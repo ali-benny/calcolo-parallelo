@@ -17,24 +17,35 @@ for (h = 0; h < M; h++) {
 }
 ```
 
-== Dipendenze
-
-#let it(t, ..s) = box(stroke: 0.6pt + gray.darken(20%), radius: 3pt, inset: 5pt,
-  align(center, stack(spacing: 4pt, t, ..s)))
-#let riga(..c) = grid(columns: c.pos().len(), column-gutter: 7pt, align: horizon, ..c)
+// == Dipendenze
+#let it(t, ..s) = box(
+  stroke: 0.6pt + gray.darken(20%),
+  radius: 3pt,
+  inset: 3pt,
+  align(center, stack(spacing: 2pt, t, ..s)),
+)
+#let riga(..c) = grid(columns: c.pos().len(), column-gutter: 5pt, align: horizon, ..c)
 
 #figure(
-  stack(spacing: 10pt,
-    riga([Ciclo 1], it($i=0$, [S1]), [$arrow.l$], it($i=1$, [S1]), [$arrow.l$], it($i=2$, [S1])),
-    riga([Ciclo 2], it($i=0$, [S2], [$arrow.t$], [S3]), [$arrow.l$ #text(size: 8pt)[(S3)]],
-      it($i=1$, [S2], [$arrow.t$], [S3]), [$arrow.l$ #text(size: 8pt)[(S3)]],
-      it($i=2$, [S2], [$arrow.t$], [S3])),
-    riga([Ciclo 3],
-      it($h=0$, [S4 ($i=0$)], [$arrow.t$], [S4 ($i=1$)], [$arrow.t$], [$dots.v$], [S5]),
-      it($h=1$, [S4 ($i=0$)], [$arrow.t$], [S4 ($i=1$)], [$arrow.t$], [$dots.v$], [S5]),
-      [$dots.c$]),
-  ),
-  caption: [Dipendenze RAW. Ogni freccia punta all'istruzione da cui si dipende.],
+  {
+    set text(size: 9pt)
+    grid(
+      columns: (auto, auto),
+      column-gutter: 12pt,
+      align: horizon,
+      stack(spacing: 8pt,
+        riga([Ciclo 1], it($i=0$, [S1]), [$arrow.l$], it($i=1$, [S1]), [$arrow.l$], it($i=2$, [S1])),
+        riga([Ciclo 2], it($i=0$, [S2], [$arrow.t$], [S3]), [$arrow.l$ #text(size: 0.85em)[(S3)]],
+          it($i=1$, [S2], [$arrow.t$], [S3]), [$arrow.l$ #text(size: 0.85em)[(S3)]],
+          it($i=2$, [S2], [$arrow.t$], [S3])),
+      ),
+      riga([Ciclo 3],
+        it($h=0$, [S4 ($i=0$)], [$arrow.t$], [S4 ($i=1$)], [$arrow.t$], [$dots.v$], [S5]),
+        it($h=1$, [S4 ($i=0$)], [$arrow.t$], [S4 ($i=1$)], [$arrow.t$], [$dots.v$], [S5]),
+        [$dots.c$]),
+    )
+  },
+  caption: [Dipendenze RAW.],
 ) <dip>
 
 Come mostrato in @dip:
@@ -47,7 +58,9 @@ Come mostrato in @dip:
 
 Si assume costo $Theta(1)$ per le operazioni elementari, riduzioni ad albero e costo trascurabile per la creazione dei thread.
 
-#align(center, table(
+#align(center, {
+  set text(size: 9pt)
+  table(
   columns: 3, align: (left, center, center),
 	stroke: (x, y) => if y == 0 { (bottom: 1pt + black) } else { 0.5pt + gray },
 	fill: (x, y) => if y == 0 { rgb("f0f0f0") } else { none },
@@ -56,10 +69,10 @@ Si assume costo $Theta(1)$ per le operazioni elementari, riduzioni ad albero e c
   [Centramento e varianza], [$Theta(N)$], [$Theta(log N)$],
   [Coefficienti], [$Theta(M N)$], [$Theta(N)$],
   [*Totale*], [$Theta(M N)$], [$Theta(N)$],
-))
+)})
 
 Lo span dei coefficienti è $Theta(N)$ perché gli $M$ lag sono indipendenti, mentre ciascuno è una catena di $N$ accumuli eseguita da un solo thread. Il grado di parallelismo, cioè lo speedup massimo teorico, è
-$ W / D = Theta(M N) / Theta(N) = Theta(M) $
+$ "Work" / "Span" = Theta(M N) / Theta(N) = Theta(M) $
 
 Con $P = M$ processori il tempo è $T_P = Theta(N)$, da cui:
 - speedup $S = Theta(M N) \/ Theta(N) = Theta(M)$;

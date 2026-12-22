@@ -197,7 +197,7 @@ int main( int argc, char *argv[] )
     MPI_Bcast(&nvalues, 1, MPI_INT, 0, MPI_COMM_WORLD);
 
     if (maxshifts <= 0 || maxshifts > nvalues) {
-        fprintf(stderr, "FATAL: max_shifts must be a positive integer\n");
+        fprintf(stderr, "FATAL: max_shifts must be between 1 and %d\n", nvalues);
         MPI_Abort(MPI_COMM_WORLD, EXIT_FAILURE);
     }
 

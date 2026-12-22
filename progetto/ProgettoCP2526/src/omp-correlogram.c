@@ -162,12 +162,10 @@ void autocorrelate( void )
 //     for (int h = 0; h < maxshifts; h++) {
 //         float ac = 0.0f;
 //         int limit = nvalues - h;
-//         /* Ciclo 1: senza wrap-around (vettorializzabile SIMD) */
 //         for (int i = 0; i < limit; i++) {
 //             ac += centered[i] * centered[i + h];
 //         }
 
-//         /* Ciclo 2: parte con wrap-around */
 //         for (int i = limit; i < nvalues; i++) {
 //             ac += centered[i] * centered[i + h - nvalues];
 //         }
@@ -185,7 +183,6 @@ void autocorrelate( void )
     }
     var /= nvalues;
 
-    /* 3. Calcolo dell'autocorrelazione circolare senza branch e senza extra malloc */
 #pragma omp parallel for schedule(static)
     for (int h = 0; h < maxshifts; h++) {
         float ac = 0.0f;
@@ -245,6 +242,14 @@ int main( int argc, char *argv[] )
     }
 
     read_signal(inputf);
+    
+    if (maxshifts <= 0 || maxshifts > nvalues) {
+        fprintf(stderr, "FATAL: max_shifts must be between 1 and %d\n", nvalues);
+        free(signal);
+        fclose(inputf);
+        fclose(outputf);
+        return EXIT_FAILURE;
+    }
     
     const double tstart = omp_get_wtime();
     autocorrelate();

@@ -1,0 +1,60 @@
+Molto meglio: le incoerenze su v1/v2/v3, MPI base, `MPI_Bcast` e la tabella degli errori sono sistemate. Restano alcune cose, tra cui due contraddizioni nuove. Ho riletto il PDF e ricontrollato i numeri sui log, senza rieseguire nulla.
+
+## Errori e contraddizioni
+
+1. **Efficienza OpenMP nelle conclusioni:** scrivi 0.90, ma la tabella dice 0.89 (5.078 / 1.419 / 4 = 0.895).
+2. **v5 "minor tempo assoluto a 4 thread" (pag. 3):** contraddice la tabella (v4 1.416 s, v5 1.419 s) e il tuo stesso paragrafo sulla v5.
+   - Anche "equivalenti entro il rumore" vale solo a p=4. A p=1 gli intervalli delle 10 misure non si sovrappongono (v5 5.068–5.107 s, v4 5.124–5.228 s), quindi v5 è davvero circa l'1.3% più veloce.
+3. **Pseudocodice del work-span:** mancano `mean /= N` e `var /= N`. Come scritto, S2 sottrae la somma e S5 divide per Σx².
+4. **"(-O)":** in gcc `-O` è `-O1`. Scrivi "nessun flag (equivalente a `-O0`)".
+5. **Vettorizzazione "possibile con -O2/-O3" (pag. 2):** non vale per una riduzione `float`. GCC la vettorizza solo con `-ffast-math`/`-fassociative-math` o `omp simd reduction`, perché la somma non è associativa. Correggi o togli.
+6. **Spiegazione degli errori numerici:** l'ipotesi (`var` ridotta in parallelo, `ac` sequenziale, quindi `coef[0]` ≠ 1) è plausibile. Nei tuoi log ci sono tre riscontri che non usi:
+   - MPI ottimizzato ha lo stesso kernel della v5 ma `var` sequenziale, e dà MaxError 1.6·10⁻⁵ a ogni p.
+   - Il MaxError di v2/v4/v5 cresce con p (v2: 5e-5, 3.1e-4, 3.7e-4, 3.9e-4), mentre v1/v3 restano circa 5e-5.
+   - MPI base ha errore 0 a ogni p.
+
+   Stampa anche l'indice del massimo e verifica che sia h=0. La frase "v2 su `var` con leggero riordino" invece non regge: v4/v5 hanno la stessa reduction su `var` ma metriche identiche in tutte le ripetizioni. Verificala o toglila.
+7. **"Soprattutto dal pre-centramento" (v4):** è un'inferenza presentata come fatto. Scrivi "plausibilmente", oppure isola l'effetto con una v4 che mantiene l'`if` (è un test breve).
+8. **v1, "creazione e distruzione del pool di thread":** il pool viene riusato. Il costo è il fork/join. Scrivi quello.
+9. **Work-span:**
+   - Su carta la v1 ha span Θ(M log N) ≪ Θ(N), cioè sembra migliore della v2, ma nelle misure è peggiore. Dichiara che il modello ignora il costo delle barriere (3 per lag, circa 6000 in totale).
+   - "Cost-optimal" vale rispetto all'algoritmo diretto Θ(MN). La correlazione circolare si calcola anche via FFT in Θ(N log N), e una riga lo chiarisce.
+   - Il modello prevede circa 4 a p=4 e misuri 3.58, ma la differenza non è commentata. A p=4 usi tutti i core del nodo e la deviazione standard è circa 10 volte quella di p=1 (0.139 contro 0.012), il che fa pensare a rumore del sistema operativo o a banda di memoria condivisa.
+
+## Sezione MPI
+
+- **"Prove dedicate… 50% in più":** non mostri dati. Inserisci i tempi per rank oppure ammorbidisci.
+- **L'anomalia ha una forma precisa.** Con T_p − T₁/p ottieni circa 0.09 s per p=2–4 e circa 0.4–0.5 s per p=5–8 (0.53, 0.44, 0.41, 0.48). È un salto a gradino, descrivibile con numeri.
+  - I dati non distinguono un costo fisso da un nodo più lento. Il rapporto col tempo ideale è circa 1.5 per p=5–7 ma 1.76 a p=8.
+  - Per distinguerli servirebbe misurare separatamente calcolo e `MPI_Gatherv` per rank.
+- **Nella MPI base:** il calo a p=4 non è commentato. Lo speedup a p=8 (4.9) supera quello dell'ottimizzata (4.55) solo perché parte da un T₁ più alto, e va detto.
+- **"4 core dello stesso nodo":** come lo hai verificato? Per p≤4 `test.sh` non passa `-N`. Stampa `hostname`.
+- **Spunto per le scelte implementative:** v1 → MPI base → v2 vale 8.93 → 7.25 → 6.21 s. Il passaggio v1 → MPI base (solo modulo → `if`) pesa circa 1.7 s, e MPI base → v2 (solo divisione) circa 1.0 s. Con il caveat che sono programmi diversi, quantifica meglio il contributo di ciascuna modifica.
+
+## Cosa manca ancora
+
+- **Ambiente di prova:** modello di CPU, versione di gcc, implementazione MPI. Manca anche una motivazione per `-O0`, dato che il README del corso usa `-O2`; è la scelta che un docente contesterebbe per prima. Nota infine che lo script OpenMP non ha `--exclusive` mentre quello MPI sì.
+- **Motivazione di `schedule(static)` e dei blocchi MPI:** ogni lag costa esattamente N prodotti, quindi il carico è uniforme.
+- **Vincoli di input:** la frase finale va riscritta, e il titolo "Punti di forza" non corrisponde al contenuto. Precisa che:
+  - OpenMP non controlla M ≤ N (con M > N c'è accesso fuori dai limiti), mentre MPI aborta.
+  - Servono N ≥ 1 e var ≠ 0.
+  - N + M deve stare in un `int`.
+- **Tabella riassuntiva per MPI** (T_p, speedup, efficienza per p=1…8), così i numeri citati sono verificabili.
+- **Costo della `MPI_Bcast`:** circa 4 MB, si misura in due righe.
+
+## Ripetizioni residue
+
+- "Causa non identificata" e "dettato dal processo più lento" compaiono sia in MPI sia nelle conclusioni.
+- "Senza ottimizzazioni" compare 3 volte (pag. 1, 2, 7).
+- I valori 4.55, 0.92 e 0.57 compaiono a pag. 5 e a pag. 6.
+- "Bcast esclusa" e "ricalcolo Θ(N) di media e varianza" compaiono sia in "Scelte implementative" sia in "Overhead".
+
+Tieni il dettaglio nelle sezioni e nelle conclusioni solo la sintesi.
+
+## Forma
+
+- **Refusi:** "grana grossav2" (manca lo spazio), "nel grafico dei tempi Figura 1", la data in testata (20/12), e il titolo v3 ("ottimizzazione dell'indice") non più esatto.
+- **Frase da riscrivere:** a pag. 5 "le due versioni base e ottimizzate… sfruttano lo stesso approccio dei test e analisi dei risultati" non ha ancora senso.
+- **Didascalie:** quelle dei grafici sono generiche, e la didascalia della Figura 2 ha perso la spiegazione delle frecce.
+
+Nel file `risposta.md` si dice che le specifiche non permettono testo generato da AI. Verificalo: per questo qui ti indico i problemi e non ti propongo frasi da incollare. Rispetto all'offerta di riscrittura che ti avevo fatto prima, nel dubbio scrivi tu i passaggi.
