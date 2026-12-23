@@ -34,6 +34,7 @@ echo -n "-- Compiling ${2} -- "
 gcc -std=c99 -Wall -Wpedantic -fopenmp omp-correlogram.c -o correlogramOut
 
 # echo "-- Running OpenMP program with $OMP_NUM_THREADS threads --"
-./correlogramOut data1M_noisy.txt out1M.txt 2048
+MAX_SHIFTS=${3:-2048}
+./correlogramOut data1M_noisy.txt out1M.txt "$MAX_SHIFTS"
 
 # echo "-- End of Job --"

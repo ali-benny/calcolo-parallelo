@@ -11,6 +11,7 @@ echo -n "-- Compiling ${2} -- "
 mpicc mpi-correlogram.c -o correlogramOut
 
 # echo "== Running MPI program with $SLURM_NTASKS tasks =="
-srun --mpi=pmix ./correlogramOut data1M_noisy.txt out1M.txt 2048
+MAX_SHIFTS=${3:-2048}
+srun --mpi=pmix ./correlogramOut data1M_noisy.txt out1M.txt "$MAX_SHIFTS"
 
 # echo "== End of Job =="
