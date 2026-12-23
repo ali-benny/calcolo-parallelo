@@ -1,0 +1,246 @@
+
+========== WEAK START | IMPL: mpi | PROCS: 1 | NODES: 1 | M: 2048 ==========
+-----* Test mpi1_m2048_0 *-----
+-- Compiling mpi1_m2048_0 -- Execution time 5.081
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+-----* Test mpi1_m2048_1 *-----
+-- Compiling mpi1_m2048_1 -- Execution time 5.081
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+-----* Test mpi1_m2048_2 *-----
+-- Compiling mpi1_m2048_2 -- Execution time 5.071
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+-----* Test mpi1_m2048_3 *-----
+-- Compiling mpi1_m2048_3 -- Execution time 5.075
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+-----* Test mpi1_m2048_4 *-----
+-- Compiling mpi1_m2048_4 -- Execution time 5.086
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+-----* Test mpi1_m2048_5 *-----
+-- Compiling mpi1_m2048_5 -- Execution time 5.097
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+-----* Test mpi1_m2048_6 *-----
+-- Compiling mpi1_m2048_6 -- Execution time 5.088
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+-----* Test mpi1_m2048_7 *-----
+-- Compiling mpi1_m2048_7 -- Execution time 5.078
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+-----* Test mpi1_m2048_8 *-----
+-- Compiling mpi1_m2048_8 -- Execution time 5.075
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+-----* Test mpi1_m2048_9 *-----
+-- Compiling mpi1_m2048_9 -- Execution time 5.084
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+========== WEAK END ==========
+
+========== WEAK START | IMPL: mpi | PROCS: 2 | NODES: 1 | M: 4096 ==========
+-----* Test mpi2_m4096_0 *-----
+-- Compiling mpi2_m4096_0 -- Execution time 5.119
+Accuracy: [SKIP] riferimento seriale mancante --
+-----* Test mpi2_m4096_1 *-----
+-- Compiling mpi2_m4096_1 -- Execution time 5.183
+Accuracy: [SKIP] riferimento seriale mancante --
+-----* Test mpi2_m4096_2 *-----
+-- Compiling mpi2_m4096_2 -- Execution time 5.109
+Accuracy: [SKIP] riferimento seriale mancante --
+-----* Test mpi2_m4096_3 *-----
+-- Compiling mpi2_m4096_3 -- Execution time 5.234
+Accuracy: [SKIP] riferimento seriale mancante --
+-----* Test mpi2_m4096_4 *-----
+-- Compiling mpi2_m4096_4 -- Execution time 5.168
+Accuracy: [SKIP] riferimento seriale mancante --
+-----* Test mpi2_m4096_5 *-----
+-- Compiling mpi2_m4096_5 -- Execution time 5.124
+Accuracy: [SKIP] riferimento seriale mancante --
+-----* Test mpi2_m4096_6 *-----
+-- Compiling mpi2_m4096_6 -- Execution time 5.114
+Accuracy: [SKIP] riferimento seriale mancante --
+-----* Test mpi2_m4096_7 *-----
+-- Compiling mpi2_m4096_7 -- Execution time 5.118
+Accuracy: [SKIP] riferimento seriale mancante --
+-----* Test mpi2_m4096_8 *-----
+-- Compiling mpi2_m4096_8 -- Execution time 5.149
+Accuracy: [SKIP] riferimento seriale mancante --
+-----* Test mpi2_m4096_9 *-----
+-- Compiling mpi2_m4096_9 -- Execution time 5.136
+Accuracy: [SKIP] riferimento seriale mancante --
+========== WEAK END ==========
+
+========== WEAK START | IMPL: mpi | PROCS: 4 | NODES: 1 | M: 8192 ==========
+-----* Test mpi4_m8192_0 *-----
+-- Compiling mpi4_m8192_0 -- Execution time 5.428
+Accuracy: [SKIP] riferimento seriale mancante --
+-----* Test mpi4_m8192_1 *-----
+-- Compiling mpi4_m8192_1 -- Execution time 5.352
+Accuracy: [SKIP] riferimento seriale mancante --
+-----* Test mpi4_m8192_2 *-----
+-- Compiling mpi4_m8192_2 -- Execution time 5.472
+Accuracy: [SKIP] riferimento seriale mancante --
+-----* Test mpi4_m8192_3 *-----
+-- Compiling mpi4_m8192_3 -- Execution time 5.391
+Accuracy: [SKIP] riferimento seriale mancante --
+-----* Test mpi4_m8192_4 *-----
+-- Compiling mpi4_m8192_4 -- Execution time 5.390
+Accuracy: [SKIP] riferimento seriale mancante --
+-----* Test mpi4_m8192_5 *-----
+-- Compiling mpi4_m8192_5 -- Execution time 5.378
+Accuracy: [SKIP] riferimento seriale mancante --
+-----* Test mpi4_m8192_6 *-----
+-- Compiling mpi4_m8192_6 -- Execution time 5.561
+Accuracy: [SKIP] riferimento seriale mancante --
+-----* Test mpi4_m8192_7 *-----
+-- Compiling mpi4_m8192_7 -- Execution time 5.426
+Accuracy: [SKIP] riferimento seriale mancante --
+-----* Test mpi4_m8192_8 *-----
+-- Compiling mpi4_m8192_8 -- Execution time 5.570
+Accuracy: [SKIP] riferimento seriale mancante --
+-----* Test mpi4_m8192_9 *-----
+-- Compiling mpi4_m8192_9 -- Execution time 5.306
+Accuracy: [SKIP] riferimento seriale mancante --
+========== WEAK END ==========
+
+========== WEAK START | IMPL: mpi | PROCS: 8 | NODES: 2 | M: 16384 ==========
+-----* Test mpi8_m16384_0 *-----
+-- Compiling mpi8_m16384_0 -- Execution time 8.667
+Accuracy: [SKIP] riferimento seriale mancante --
+-----* Test mpi8_m16384_1 *-----
+-- Compiling mpi8_m16384_1 -- Execution time 8.449
+Accuracy: [SKIP] riferimento seriale mancante --
+-----* Test mpi8_m16384_2 *-----
+-- Compiling mpi8_m16384_2 -- Execution time 8.602
+Accuracy: [SKIP] riferimento seriale mancante --
+-----* Test mpi8_m16384_3 *-----
+-- Compiling mpi8_m16384_3 -- Execution time 8.370
+Accuracy: [SKIP] riferimento seriale mancante --
+-----* Test mpi8_m16384_4 *-----
+
+========== WEAK START | IMPL: mpi | PROCS: 1 | NODES: 1 | M: 2048 ==========
+-----* Test mpi1_m2048_0 *-----
+-- Compiling mpi1_m2048_0 -- Execution time 5.092
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+-----* Test mpi1_m2048_1 *-----
+-- Compiling mpi1_m2048_1 -- Execution time 5.086
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+-----* Test mpi1_m2048_2 *-----
+-- Compiling mpi1_m2048_2 -- Execution time 5.106
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+-----* Test mpi1_m2048_3 *-----
+-- Compiling mpi1_m2048_3 -- Execution time 5.169
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+-----* Test mpi1_m2048_4 *-----
+-- Compiling mpi1_m2048_4 -- Execution time 5.108
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+-----* Test mpi1_m2048_5 *-----
+-- Compiling mpi1_m2048_5 -- Execution time 5.088
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+-----* Test mpi1_m2048_6 *-----
+-- Compiling mpi1_m2048_6 -- Execution time 5.085
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+-----* Test mpi1_m2048_7 *-----
+-- Compiling mpi1_m2048_7 -- Execution time 5.101
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+-----* Test mpi1_m2048_8 *-----
+-- Compiling mpi1_m2048_8 -- Execution time 5.098
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+-----* Test mpi1_m2048_9 *-----
+-- Compiling mpi1_m2048_9 -- Execution time 5.079
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+========== WEAK END ==========
+
+========== WEAK START | IMPL: mpi | PROCS: 2 | NODES: 1 | M: 4096 ==========
+-----* Test mpi2_m4096_0 *-----
+-- Compiling mpi2_m4096_0 -- Execution time 5.125
+Accuracy: [SKIP] riferimento seriale mancante --
+-----* Test mpi2_m4096_1 *-----
+-- Compiling mpi2_m4096_1 -- Execution time 5.137
+Accuracy: [SKIP] riferimento seriale mancante --
+-----* Test mpi2_m4096_2 *-----
+-- Compiling mpi2_m4096_2 -- Execution time 5.314
+Accuracy: [SKIP] riferimento seriale mancante --
+-----* Test mpi2_m4096_3 *-----
+-- Compiling mpi2_m4096_3 -- Execution time 5.126
+Accuracy: [SKIP] riferimento seriale mancante --
+-----* Test mpi2_m4096_4 *-----
+-- Compiling mpi2_m4096_4 -- Execution time 5.168
+Accuracy: [SKIP] riferimento seriale mancante --
+-----* Test mpi2_m4096_5 *-----
+-- Compiling mpi2_m4096_5 -- Execution time 5.133
+Accuracy: [SKIP] riferimento seriale mancante --
+-----* Test mpi2_m4096_6 *-----
+-- Compiling mpi2_m4096_6 -- Execution time 5.121
+Accuracy: [SKIP] riferimento seriale mancante --
+-----* Test mpi2_m4096_7 *-----
+-- Compiling mpi2_m4096_7 -- Execution time 5.179
+Accuracy: [SKIP] riferimento seriale mancante --
+-----* Test mpi2_m4096_8 *-----
+-- Compiling mpi2_m4096_8 -- Execution time 5.142
+Accuracy: [SKIP] riferimento seriale mancante --
+-----* Test mpi2_m4096_9 *-----
+-- Compiling mpi2_m4096_9 -- Execution time 5.269
+Accuracy: [SKIP] riferimento seriale mancante --
+========== WEAK END ==========
+
+========== WEAK START | IMPL: mpi | PROCS: 4 | NODES: 1 | M: 8192 ==========
+-----* Test mpi4_m8192_0 *-----
+-- Compiling mpi4_m8192_0 -- Execution time 6.588
+Accuracy: [SKIP] riferimento seriale mancante --
+-----* Test mpi4_m8192_1 *-----
+-- Compiling mpi4_m8192_1 -- Execution time 5.324
+Accuracy: [SKIP] riferimento seriale mancante --
+-----* Test mpi4_m8192_2 *-----
+-- Compiling mpi4_m8192_2 -- Execution time 5.394
+Accuracy: [SKIP] riferimento seriale mancante --
+-----* Test mpi4_m8192_3 *-----
+-- Compiling mpi4_m8192_3 -- Execution time 5.536
+Accuracy: [SKIP] riferimento seriale mancante --
+-----* Test mpi4_m8192_4 *-----
+-- Compiling mpi4_m8192_4 -- Execution time 5.489
+Accuracy: [SKIP] riferimento seriale mancante --
+-----* Test mpi4_m8192_5 *-----
+-- Compiling mpi4_m8192_5 -- Execution time 5.436
+Accuracy: [SKIP] riferimento seriale mancante --
+-----* Test mpi4_m8192_6 *-----
+-- Compiling mpi4_m8192_6 -- Execution time 5.376
+Accuracy: [SKIP] riferimento seriale mancante --
+-----* Test mpi4_m8192_7 *-----
+-- Compiling mpi4_m8192_7 -- Execution time 5.436
+Accuracy: [SKIP] riferimento seriale mancante --
+-----* Test mpi4_m8192_8 *-----
+-- Compiling mpi4_m8192_8 -- Execution time 5.550
+Accuracy: [SKIP] riferimento seriale mancante --
+-----* Test mpi4_m8192_9 *-----
+-- Compiling mpi4_m8192_9 -- Execution time 5.352
+Accuracy: [SKIP] riferimento seriale mancante --
+========== WEAK END ==========
+
+========== WEAK START | IMPL: mpi | PROCS: 8 | NODES: 2 | M: 16384 ==========
+-----* Test mpi8_m16384_0 *-----
+-- Compiling mpi8_m16384_0 -- Execution time 8.761
+Accuracy: [SKIP] riferimento seriale mancante --
+-----* Test mpi8_m16384_1 *-----
+-- Compiling mpi8_m16384_1 -- Execution time 8.521
+Accuracy: [SKIP] riferimento seriale mancante --
+-----* Test mpi8_m16384_2 *-----
+-- Compiling mpi8_m16384_2 -- Execution time 9.193
+Accuracy: [SKIP] riferimento seriale mancante --
+-----* Test mpi8_m16384_3 *-----
+-- Compiling mpi8_m16384_3 -- Execution time 10.640
+Accuracy: [SKIP] riferimento seriale mancante --
+-----* Test mpi8_m16384_4 *-----
+-- Compiling mpi8_m16384_4 -- Execution time 8.648
+Accuracy: [SKIP] riferimento seriale mancante --
+-----* Test mpi8_m16384_5 *-----
+-- Compiling mpi8_m16384_5 -- Execution time 8.364
+Accuracy: [SKIP] riferimento seriale mancante --
+-----* Test mpi8_m16384_6 *-----
+-- Compiling mpi8_m16384_6 -- Execution time 8.434
+Accuracy: [SKIP] riferimento seriale mancante --
+-----* Test mpi8_m16384_7 *-----
+-- Compiling mpi8_m16384_7 -- Execution time 8.617
+Accuracy: [SKIP] riferimento seriale mancante --
+-----* Test mpi8_m16384_8 *-----
+-- Compiling mpi8_m16384_8 -- Execution time 8.670
+Accuracy: [SKIP] riferimento seriale mancante --
+-----* Test mpi8_m16384_9 *-----
+-- Compiling mpi8_m16384_9 -- Execution time 8.468
+Accuracy: [SKIP] riferimento seriale mancante --
+========== WEAK END ==========

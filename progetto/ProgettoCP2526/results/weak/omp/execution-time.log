@@ -1,0 +1,198 @@
+
+========== WEAK START | IMPL: omp | PROCS: 1 | NODES: 1 | M: 2048 ==========
+-----* Test omp1_m2048_0 *-----
+-- Compiling omp1_m2048_0 -- Execution time 5.071
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+-----* Test omp1_m2048_1 *-----
+-- Compiling omp1_m2048_1 -- Execution time 5.085
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+-----* Test omp1_m2048_2 *-----
+-- Compiling omp1_m2048_2 -- Execution time 5.074
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+-----* Test omp1_m2048_3 *-----
+-- Compiling omp1_m2048_3 -- Execution time 5.086
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+-----* Test omp1_m2048_4 *-----
+-- Compiling omp1_m2048_4 -- Execution time 5.075
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+-----* Test omp1_m2048_5 *-----
+-- Compiling omp1_m2048_5 -- Execution time 5.078
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+-----* Test omp1_m2048_6 *-----
+-- Compiling omp1_m2048_6 -- Execution time 5.083
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+-----* Test omp1_m2048_7 *-----
+-- Compiling omp1_m2048_7 -- Execution time 5.062
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+-----* Test omp1_m2048_8 *-----
+-- Compiling omp1_m2048_8 -- Execution time 5.076
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+-----* Test omp1_m2048_9 *-----
+-- Compiling omp1_m2048_9 -- Execution time 5.082
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+========== WEAK END ==========
+
+========== WEAK START | IMPL: omp | PROCS: 2 | NODES: 1 | M: 4096 ==========
+-----* Test omp2_m4096_0 *-----
+-- Compiling omp2_m4096_0 -- Execution time 5.073
+Accuracy: [SKIP] riferimento seriale mancante --
+-----* Test omp2_m4096_1 *-----
+-- Compiling omp2_m4096_1 -- Execution time 5.083
+Accuracy: [SKIP] riferimento seriale mancante --
+-----* Test omp2_m4096_2 *-----
+-- Compiling omp2_m4096_2 -- Execution time 5.071
+Accuracy: [SKIP] riferimento seriale mancante --
+-----* Test omp2_m4096_3 *-----
+-- Compiling omp2_m4096_3 -- Execution time 5.069
+Accuracy: [SKIP] riferimento seriale mancante --
+-----* Test omp2_m4096_4 *-----
+-- Compiling omp2_m4096_4 -- Execution time 5.169
+Accuracy: [SKIP] riferimento seriale mancante --
+-----* Test omp2_m4096_5 *-----
+-- Compiling omp2_m4096_5 -- Execution time 5.085
+Accuracy: [SKIP] riferimento seriale mancante --
+-----* Test omp2_m4096_6 *-----
+-- Compiling omp2_m4096_6 -- Execution time 5.076
+Accuracy: [SKIP] riferimento seriale mancante --
+-----* Test omp2_m4096_7 *-----
+-- Compiling omp2_m4096_7 -- Execution time 5.081
+Accuracy: [SKIP] riferimento seriale mancante --
+-----* Test omp2_m4096_8 *-----
+-- Compiling omp2_m4096_8 -- Execution time 5.082
+Accuracy: [SKIP] riferimento seriale mancante --
+-----* Test omp2_m4096_9 *-----
+-- Compiling omp2_m4096_9 -- Execution time 5.077
+Accuracy: [SKIP] riferimento seriale mancante --
+========== WEAK END ==========
+
+========== WEAK START | IMPL: omp | PROCS: 4 | NODES: 1 | M: 8192 ==========
+-----* Test omp4_m8192_0 *-----
+-- Compiling omp4_m8192_0 -- Execution time 7.177
+Accuracy: [SKIP] riferimento seriale mancante --
+-----* Test omp4_m8192_1 *-----
+-- Compiling omp4_m8192_1 -- Execution time 5.477
+Accuracy: [SKIP] riferimento seriale mancante --
+-----* Test omp4_m8192_2 *-----
+-- Compiling omp4_m8192_2 -- Execution time 5.410
+Accuracy: [SKIP] riferimento seriale mancante --
+-----* Test omp4_m8192_3 *-----
+-- Compiling omp4_m8192_3 -- Execution time 5.347
+Accuracy: [SKIP] riferimento seriale mancante --
+-----* Test omp4_m8192_4 *-----
+-- Compiling omp4_m8192_4 -- Execution time 5.382
+Accuracy: [SKIP] riferimento seriale mancante --
+-----* Test omp4_m8192_5 *-----
+-- Compiling omp4_m8192_5 -- Execution time 5.421
+Accuracy: [SKIP] riferimento seriale mancante --
+-----* Test omp4_m8192_6 *-----
+-- Compiling omp4_m8192_6 -- Execution time 5.446
+Accuracy: [SKIP] riferimento seriale mancante --
+-----* Test omp4_m8192_7 *-----
+-- Compiling omp4_m8192_7 -- Execution time 5.296
+Accuracy: [SKIP] riferimento seriale mancante --
+-----* Test omp4_m8192_8 *-----
+-- Compiling omp4_m8192_8 -- Execution time 5.491
+Accuracy: [SKIP] riferimento seriale mancante --
+-----* Test omp4_m8192_9 *-----
+-- Compiling omp4_m8192_9 -- Execution time 5.373
+Accuracy: [SKIP] riferimento seriale mancante --
+========== WEAK END ==========
+
+========== WEAK START | IMPL: omp | PROCS: 1 | NODES: 1 | M: 2048 ==========
+-----* Test omp1_m2048_0 *-----
+-- Compiling omp1_m2048_0 -- Execution time 5.109
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+-----* Test omp1_m2048_1 *-----
+-- Compiling omp1_m2048_1 -- Execution time 5.088
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+-----* Test omp1_m2048_2 *-----
+-- Compiling omp1_m2048_2 -- Execution time 5.084
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+-----* Test omp1_m2048_3 *-----
+-- Compiling omp1_m2048_3 -- Execution time 5.096
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+-----* Test omp1_m2048_4 *-----
+-- Compiling omp1_m2048_4 -- Execution time 5.098
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+-----* Test omp1_m2048_5 *-----
+-- Compiling omp1_m2048_5 -- Execution time 5.086
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+-----* Test omp1_m2048_6 *-----
+-- Compiling omp1_m2048_6 -- Execution time 5.102
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+-----* Test omp1_m2048_7 *-----
+-- Compiling omp1_m2048_7 -- Execution time 5.084
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+-----* Test omp1_m2048_8 *-----
+-- Compiling omp1_m2048_8 -- Execution time 5.093
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+-----* Test omp1_m2048_9 *-----
+-- Compiling omp1_m2048_9 -- Execution time 5.108
+Accuracy: MaxError: 1.600000e-05 | MAE: 3.233887e-06 | RMSE: 4.313575e-06 --
+========== WEAK END ==========
+
+========== WEAK START | IMPL: omp | PROCS: 2 | NODES: 1 | M: 4096 ==========
+-----* Test omp2_m4096_0 *-----
+-- Compiling omp2_m4096_0 -- Execution time 5.083
+Accuracy: [SKIP] riferimento seriale mancante --
+-----* Test omp2_m4096_1 *-----
+-- Compiling omp2_m4096_1 -- Execution time 5.378
+Accuracy: [SKIP] riferimento seriale mancante --
+-----* Test omp2_m4096_2 *-----
+-- Compiling omp2_m4096_2 -- Execution time 5.090
+Accuracy: [SKIP] riferimento seriale mancante --
+-----* Test omp2_m4096_3 *-----
+-- Compiling omp2_m4096_3 -- Execution time 5.092
+Accuracy: [SKIP] riferimento seriale mancante --
+-----* Test omp2_m4096_4 *-----
+-- Compiling omp2_m4096_4 -- Execution time 5.216
+Accuracy: [SKIP] riferimento seriale mancante --
+-----* Test omp2_m4096_5 *-----
+-- Compiling omp2_m4096_5 -- Execution time 5.091
+Accuracy: [SKIP] riferimento seriale mancante --
+-----* Test omp2_m4096_6 *-----
+-- Compiling omp2_m4096_6 -- Execution time 5.244
+Accuracy: [SKIP] riferimento seriale mancante --
+-----* Test omp2_m4096_7 *-----
+-- Compiling omp2_m4096_7 -- Execution time 5.513
+Accuracy: [SKIP] riferimento seriale mancante --
+-----* Test omp2_m4096_8 *-----
+-- Compiling omp2_m4096_8 -- Execution time 5.105
+Accuracy: [SKIP] riferimento seriale mancante --
+-----* Test omp2_m4096_9 *-----
+-- Compiling omp2_m4096_9 -- Execution time 5.113
+Accuracy: [SKIP] riferimento seriale mancante --
+========== WEAK END ==========
+
+========== WEAK START | IMPL: omp | PROCS: 4 | NODES: 1 | M: 8192 ==========
+-----* Test omp4_m8192_0 *-----
+-- Compiling omp4_m8192_0 -- Execution time 6.649
+Accuracy: [SKIP] riferimento seriale mancante --
+-----* Test omp4_m8192_1 *-----
+-- Compiling omp4_m8192_1 -- Execution time 6.233
+Accuracy: [SKIP] riferimento seriale mancante --
+-----* Test omp4_m8192_2 *-----
+-- Compiling omp4_m8192_2 -- Execution time 5.279
+Accuracy: [SKIP] riferimento seriale mancante --
+-----* Test omp4_m8192_3 *-----
+-- Compiling omp4_m8192_3 -- Execution time 5.425
+Accuracy: [SKIP] riferimento seriale mancante --
+-----* Test omp4_m8192_4 *-----
+-- Compiling omp4_m8192_4 -- Execution time 5.328
+Accuracy: [SKIP] riferimento seriale mancante --
+-----* Test omp4_m8192_5 *-----
+-- Compiling omp4_m8192_5 -- Execution time 5.293
+Accuracy: [SKIP] riferimento seriale mancante --
+-----* Test omp4_m8192_6 *-----
+-- Compiling omp4_m8192_6 -- Execution time 5.345
+Accuracy: [SKIP] riferimento seriale mancante --
+-----* Test omp4_m8192_7 *-----
+-- Compiling omp4_m8192_7 -- Execution time 5.325
+Accuracy: [SKIP] riferimento seriale mancante --
+-----* Test omp4_m8192_8 *-----
+-- Compiling omp4_m8192_8 -- Execution time 5.287
+Accuracy: [SKIP] riferimento seriale mancante --
+-----* Test omp4_m8192_9 *-----
+-- Compiling omp4_m8192_9 -- Execution time 5.352
+Accuracy: [SKIP] riferimento seriale mancante --
+========== WEAK END ==========
