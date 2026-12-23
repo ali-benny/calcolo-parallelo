@@ -8,6 +8,6 @@
 #SBATCH --partition=rtx2080
 
 gcc -std=c99 -Wall -Wpedantic correlogram.c -o correlogramSerial -lm
-./correlogramSerial data1M_noisy.txt ../results/serial_out1M.txt 2048
+./correlogramSerial data1M_noisy.txt ../results/serial_out1M_${1:-2048}.txt ${1:-2048}
 \rm -f correlogramSerial
 
